@@ -43,7 +43,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     const item = button.getBoundingClientRect();
     const start = years.scrollLeft > 1 ? viewport.left + 20 : viewport.left;
     const end = years.scrollLeft + years.clientWidth < years.scrollWidth - 1 ? viewport.right - 20 : viewport.right;
-    const centerYear = timeline.dataset.viewStyle === 'spread' && years.scrollWidth > years.clientWidth;
+    const centerYear = years.scrollWidth > years.clientWidth;
     if (!centerYear && item.left >= start && item.right <= end) return;
     years.scrollBy({ left: (item.left + item.right - viewport.left - viewport.right) / 2, behavior: reduced.matches ? 'instant' : 'smooth' });
   }
@@ -142,6 +142,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     } else {
       const storyHeight = Math.ceil(Math.max(...stories.map((story) => story.getBoundingClientRect().height)));
       timeline.style.setProperty('--story-height', `${storyHeight}px`);
+      for (const story of stories) story.toggleAttribute('data-overflow', story.scrollHeight > story.clientHeight + 1);
     }
     schedule();
   }
@@ -161,7 +162,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
   dialog.addEventListener('wheel', (event) => {
     if (controls.hidden || event.ctrlKey || event.shiftKey) return;
     const story = event.target instanceof Element ? event.target.closest<HTMLElement>('.story') : null;
-    if (timeline.dataset.viewStyle === 'spread' && story && story.scrollHeight > story.clientHeight + 1) {
+    if (story && story.scrollHeight > story.clientHeight + 1) {
       if (event.deltaY < 0 ? story.scrollTop > 1 : story.scrollTop + story.clientHeight < story.scrollHeight - 1) return;
     }
     const vertical = Math.abs(event.deltaY) > Math.abs(event.deltaX);
@@ -181,7 +182,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
   dialog.addEventListener('touchstart', (event) => {
     const point = event.touches[0];
     const story = event.target instanceof Element ? event.target.closest<HTMLElement>('.story') : null;
-    if (timeline.dataset.viewStyle === 'spread' && story && story.scrollHeight > story.clientHeight + 1) {
+    if (story && story.scrollHeight > story.clientHeight + 1) {
       touchStart = undefined;
       return;
     }

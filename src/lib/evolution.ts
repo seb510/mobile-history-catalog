@@ -17,6 +17,7 @@ export interface EvolutionFrame {
   phone: CollectionEntry<'phones'>['data'];
   label?: string;
   description?: string;
+  innovation?: [string, string];
 }
 
 export const evolutionCopy = {

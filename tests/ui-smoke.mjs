@@ -86,7 +86,7 @@ try {
           await active.waitFor();
           const description = await active.locator('.description').boundingBox();
           const links = await active.locator('.scene-links').boundingBox();
-          const art = await active.locator('.artwork, [data-privacy]').boundingBox();
+          const art = await active.locator('.artwork').boundingBox();
           const controls = await page.locator('[data-evolution-controls]').boundingBox();
           assert.ok(art.height > 0 && art.y + art.height <= description.y, String(year));
           assert.ok(description.y + description.height <= links.y + 1 && links.y + links.height <= controls.y + 1, String(year));

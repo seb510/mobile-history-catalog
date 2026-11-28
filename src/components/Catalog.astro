@@ -1,5 +1,8 @@
 ---
 import Arrow from './Arrow.astro';
+import Evolution from './Evolution.astro';
+import EvolutionIcon from './EvolutionIcon.astro';
+import { evolutionCopy } from '../lib/evolution';
 import PhoneCard from './PhoneCard.astro';
 import FilterSelect from './FilterSelect.astro';
 import { getPhonesForLocale } from '../lib/phones';
@@ -31,6 +34,12 @@ const eraStarts = [1997, 2002, 2005, 2007, 2011, 2019];
 const eraForYear = (year: number) => eraStarts.findIndex((start, index) =>
   year === years.find((candidate) => candidate >= start && candidate < (eraStarts[index + 1] ?? Infinity)));
 ---
+
+<button type="button" hidden aria-haspopup="dialog" aria-controls="phone-evolution"
+  class="evolution-trigger primary-cta motion-ui mb-5">
+  {evolutionCopy[locale].title}<EvolutionIcon />
+</button>
+<Evolution locale={locale} phones={phones} allModels />
 
 <div class="catalog-layout">
 <section id="catalog-filters" class="catalog-tools mb-5 scroll-mt-20" data-filter-bar data-stories={JSON.stringify(stories)} aria-label={editorial.filters}>
