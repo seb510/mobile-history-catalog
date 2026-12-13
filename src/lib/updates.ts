@@ -5,14 +5,19 @@ export const UPDATES_COPY = {
 } as const;
 // Curated public changelog. Add completed changes only; no speculative release dates.
 export const UPDATES = [{
+  date: "2026-11-28", phones: [], changes: {
+    uk: ["«Еволюцію телефонів» тепер можна відкрити й з каталогу: там вона показує всі моделі архіву по черзі. Вікно має один спосіб перегляду, а пояснення «Інновація року» стоїть поруч з історією моделі."],
+    en: ["“Phone evolution” now opens from the catalogue too, where it steps through every model in the archive. The window has a single view, and the “Innovation of the year” note sits next to each model’s story."]
+  }
+}, {
   date: "2026-11-27", phones: ["sony-ericsson-z610i", "sony-ericsson-w350i", "sony-ericsson-satio", "sony-ericsson-w705", "sony-ericsson-c902", "sony-ericsson-xperia-play"], changes: {
     uk: ["До W705, C902 і Xperia PLAY приєдналися дзеркальна розкладачка Z610i, Walkman W350i і камерофон Satio. У галереї razr ultra (2026) з’явився вигляд спереду."],
     en: ["The mirrored Z610i, Walkman W350i and Satio camera phone join the W705, C902 and Xperia PLAY. The razr ultra (2026) gallery now includes a front view."]
   }
 }, {
   date: "2026-11-26", phones: ["sony-ericsson-p900", "nokia-n91", "motorola-aura"], changes: {
-    uk: ["До архіву додано P900 зі стилусом, музичну Nokia N91 і поворотну Motorola AURA.", "Усі три моделі отримали фото (зокрема знайдений для AURA реальний екземпляр замість заглушки), відеоогляди й повніші технічні портрети з офіційних і перевірених джерел."],
-    en: ["Added the stylus-driven P900, the music-focused Nokia N91 and the swivelling Motorola AURA.", "All three models gained photos (including a real AURA unit found to replace the placeholder), video reviews and fuller spec tables sourced from official and verified references."]
+    uk: ["До архіву додано P900 зі стилусом, музичну Nokia N91 і поворотну Motorola AURA.", "Усі три моделі отримали фото (зокрема знайдений для AURA реальний екземпляр замість заглушки), відеоогляди й повніші технічні портрети з офіційних і перевірених джерел.", "З’явилися приклади використання HarmonyOS на Huawei Mate XT і Mate XT 2. На вузьких екранах довгі хронології версій ОС згорнуто в список «Перейти до версії»."],
+    en: ["Added the stylus-driven P900, the music-focused Nokia N91 and the swivelling Motorola AURA.", "All three models gained photos (including a real AURA unit found to replace the placeholder), video reviews and fuller spec tables sourced from official and verified references.", "Added HarmonyOS usage examples on the Huawei Mate XT and Mate XT 2. On narrow screens, long OS version timelines collapse into a “Jump to a version” list."]
   }
 }, {
   date: "2026-11-22", phones: ["samsung-galaxy-z-flip", "apple-iphone-14", "fairphone-gen-6"], changes: {
