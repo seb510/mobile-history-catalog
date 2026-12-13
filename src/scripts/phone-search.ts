@@ -130,7 +130,8 @@ function initializeGlobalSearch(root: HTMLElement): void {
     panel.setAttribute('aria-hidden', String(!open));
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const motion = getComputedStyle(document.documentElement);
-    const duration = reduced ? 0 : parseFloat(motion.getPropertyValue('--motion-ui')) || 180;
+    const toMs = (value: string, fallback: number) => { const v = value.trim(); const n = parseFloat(v); if (!Number.isFinite(n)) return fallback; return v.endsWith('ms') ? n : v.endsWith('s') ? n * 1000 : n; };
+    const duration = reduced ? 0 : Math.max(toMs(motion.getPropertyValue('--motion-image'), 280), 240);
     const easing = motion.getPropertyValue('--motion-easing').trim() || 'ease-out';
     const animations = [panel, backdrop].filter((element): element is HTMLElement => !!element).map(element => {
       const wasHidden = element.hidden;

@@ -38,7 +38,7 @@
 }
 
 @utility motion-ui {
-  transition-duration: var(--motion-ui) !important;
+  transition-duration: var(--motion-image) !important;
   transition-timing-function: var(--motion-easing) !important;
 }
 

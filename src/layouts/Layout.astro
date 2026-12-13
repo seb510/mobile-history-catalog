@@ -9,6 +9,7 @@ import '../styles/archive-editions.css';
 import '../styles/paper-refresh.css';
 import '../styles/motion.css';
 import Feedback from '../components/Feedback.astro';
+import SiteExtras from '../components/SiteExtras.astro';
 import Header from '../components/Header.astro';
 import CardVideoDialog from '../components/CardVideoDialog.astro';
 import Footer from '../components/Footer.astro';
@@ -136,6 +137,7 @@ const schema = {
     <Footer locale={locale} />
     <PrivacyNotice locale={locale} path={path} />
     <Feedback locale={locale} />
+    <SiteExtras locale={locale} />
     <CardVideoDialog locale={locale} />
     <script is:inline>
       document.querySelectorAll('a[href]').forEach((link) => {

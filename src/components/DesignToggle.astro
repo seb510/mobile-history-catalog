@@ -36,7 +36,7 @@ const copy = {
       try { if (privacyChoice() === true) localStorage.setItem('mobile-history:design', design); } catch {}
       editionAnimation?.cancel();
       if (!reducedMotion.matches) {
-        editionAnimation = document.querySelector('main')?.animate([{ opacity: .75 }, { opacity: 1 }], { duration: parseFloat(getComputedStyle(root).getPropertyValue('--motion-ui')) || 180, easing: 'ease-out' });
+        editionAnimation = document.querySelector('main')?.animate([{ opacity: .75 }, { opacity: 1 }], { duration: (v => v.endsWith('ms') ? parseFloat(v) : parseFloat(v) * 1000 || 180)(getComputedStyle(root).getPropertyValue('--motion-ui').trim()), easing: 'ease-out' });
       }
     });
   });

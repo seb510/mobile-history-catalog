@@ -76,6 +76,12 @@ export const PRIVACY_COPY = {
         "Лише після згоди"
       ],
       [
+        "mobile-history:snow",
+        "Зимовий сніг: увімкнено чи вимкнено",
+        "До відкликання згоди чи очищення даних",
+        "Лише після згоди"
+      ],
+      [
         "mobile-history:favorites",
         "Старі слаги «Обраного» для окремого підтвердження володіння",
         "До видалення моделей чи очищення даних",
@@ -178,6 +184,12 @@ export const PRIVACY_COPY = {
         "Только после согласия"
       ],
       [
+        "mobile-history:snow",
+        "Зимний снег: включён или выключен",
+        "До отзыва согласия или очистки данных",
+        "Только после согласия"
+      ],
+      [
         "mobile-history:favorites",
         "Старые слаги «Избранного» для отдельного подтверждения владения",
         "До удаления моделей или очистки данных",
@@ -276,6 +288,12 @@ export const PRIVACY_COPY = {
       [
         "mobile-history:design",
         "Magazine or modern design style",
+        "Until consent is withdrawn or site data cleared",
+        "Only with consent"
+      ],
+      [
+        "mobile-history:snow",
+        "Winter snow on or off",
         "Until consent is withdrawn or site data cleared",
         "Only with consent"
       ],

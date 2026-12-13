@@ -1,0 +1,253 @@
+---
+// Global page extras: a "back to top" button and the seasonal winter mood
+// (garland under the header, gentle snowfall). The season is decided in the
+// browser by the visitor's local date, so the static build needs no rebuild.
+import type { Locale } from '../lib/locales';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const copy = locale === 'en'
+  ? { top: 'Back to top', snowOff: 'Stop the snow', snowOn: 'Let it snow' }
+  : { top: 'Догори', snowOff: 'Зупинити сніг', snowOn: 'Увімкнути сніг' };
+---
+<svg class="site-garland" data-garland aria-hidden="true" focusable="false"></svg>
+<canvas class="site-snow" data-snow aria-hidden="true"></canvas>
+
+<div class="site-float-actions">
+  <button type="button" class="site-float-button site-snow-toggle" data-snow-toggle hidden aria-pressed="true"
+    data-label-on={copy.snowOff} data-label-off={copy.snowOn} aria-label={copy.snowOff} title={copy.snowOff}>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9" />
+      <path d="m9.5 4.5 2.5 2 2.5-2M9.5 19.5l2.5-2 2.5 2M4.5 10.3l3-.8-.8-3M19.5 13.7l-3 .8.8 3M4.5 13.7l3 .8-.8 3M19.5 10.3l-3-.8.8-3" />
+    </svg>
+  </button>
+  <button type="button" class="site-float-button site-scroll-top" data-scroll-top hidden aria-label={copy.top} title={copy.top}>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" />
+    </svg>
+  </button>
+</div>
+
+<script>
+  import { privacyChoice } from '../lib/privacy';
+
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Back to top: appears after one and a half screens of scrolling.
+  const topButton = document.querySelector<HTMLButtonElement>('[data-scroll-top]');
+  if (topButton) {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const show = scrollY > innerHeight * 1.5;
+      if (topButton.hidden === !show) return;
+      topButton.hidden = !show;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+    topButton.addEventListener('click', () => {
+      scrollTo({ top: 0, behavior: reduced.matches ? 'auto' : 'smooth' });
+      // Keep keyboard users oriented: focus the skip target without another jump.
+      const target = document.querySelector<HTMLElement>('#site-header a, main');
+      target?.focus({ preventScroll: true });
+    });
+  }
+
+  // Garland: a wire sagging between hooks, with capped bulbs hanging along it,
+  // each tilted to follow the wire. Rebuilt for the viewport width.
+  const garland = document.querySelector<SVGSVGElement>('[data-garland]');
+  const COLORS = ['#e2463a', '#f4b63f', '#2f9e6e', '#3f83d6', '#f7e7c4'];
+  let garlandWidth = 0;
+  function buildGarland() {
+    if (!garland) return;
+    const width = Math.ceil(innerWidth);
+    if (width === garlandWidth) return;
+    garlandWidth = width;
+    const span = width < 640 ? 96 : 132;
+    const sag = width < 640 ? 9 : 12;
+    const hook = 3;
+    const segments = Math.max(2, Math.round(width / span));
+    const step = width / segments;
+    let path = `M 0 ${hook}`;
+    const bulbs: string[] = [];
+    let index = 0;
+    for (let s = 0; s < segments; s += 1) {
+      const x0 = s * step, x1 = x0 + step, cx = x0 + step / 2, cy = hook + sag * 2;
+      path += ` Q ${cx} ${cy} ${x1} ${hook}`;
+      for (const t of [.22, .5, .78]) {
+        const x = (1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t ** 2 * x1;
+        const y = (1 - t) ** 2 * hook + 2 * (1 - t) * t * cy + t ** 2 * hook;
+        const dx = 2 * (1 - t) * (cx - x0) + 2 * t * (x1 - cx);
+        const dy = 2 * (1 - t) * (cy - hook) + 2 * t * (hook - cy);
+        const angle = Math.atan2(dy, dx) * 180 / Math.PI;
+        const color = COLORS[index % COLORS.length];
+        const tone = index % COLORS.length;
+        // A wave of light runs along the string; each bulb also breathes at its own pace.
+        const wave = (index * .14).toFixed(2);
+        const pace = (2.4 + (index * 7 % 5) * .25).toFixed(2);
+        bulbs.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${angle.toFixed(1)})"><g class="garland-bulb" style="--wave:${wave}s;--pace:${pace}s"><circle class="garland-halo" cx="0" cy="8" r="13" fill="url(#halo-${tone})"/><rect x="-2.1" y="0" width="4.2" height="3.4" rx=".9" fill="#4a4035"/><ellipse class="garland-glass" cx="0" cy="8.2" rx="3.5" ry="5.4" fill="url(#glass-${tone})"/><ellipse cx="-1.15" cy="6.3" rx=".85" ry="1.9" fill="#fff" opacity=".7"/></g></g>`);
+        index += 1;
+      }
+    }
+    garland.setAttribute('viewBox', `0 0 ${width} 34`);
+    garland.setAttribute('width', String(width));
+    garland.setAttribute('height', '34');
+    const defs = COLORS.map((color, i) => `<radialGradient id="halo-${i}"><stop offset="0" stop-color="${color}" stop-opacity=".75"/><stop offset=".35" stop-color="${color}" stop-opacity=".32"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient><radialGradient id="glass-${i}" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fffbe8"/><stop offset=".35" stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity=".85"/></radialGradient>`).join('');
+    garland.innerHTML = `<defs>${defs}</defs><path d="${path}" fill="none" stroke="#3b342c" stroke-width="1.4" stroke-linecap="round"/>${bulbs.join('')}`;
+  }
+
+  // Winter season: 1 December – 14 January, by the visitor's local date.
+  const now = new Date();
+  const winter = (now.getMonth() === 11) || (now.getMonth() === 0 && now.getDate() <= 14);
+  const canvas = document.querySelector<HTMLCanvasElement>('[data-snow]');
+  const toggle = document.querySelector<HTMLButtonElement>('[data-snow-toggle]');
+  const SNOW_KEY = 'mobile-history:snow';
+
+  if (winter && canvas && toggle) {
+    root.dataset.season = 'winter';
+    const header = document.getElementById('site-header');
+    if (header) {
+      const place = () => root.style.setProperty('--garland-top', `${Math.max(0, header.getBoundingClientRect().bottom) - 2}px`);
+      new ResizeObserver(place).observe(header);
+      addEventListener('scroll', place, { passive: true });
+      place();
+    }
+    buildGarland();
+    addEventListener('resize', buildGarland, { passive: true });
+    const ctx = canvas.getContext('2d');
+    let stored: string | null = null;
+    try { stored = privacyChoice() === true ? localStorage.getItem(SNOW_KEY) : null; } catch {}
+    let enabled = stored !== 'off';
+    type Flake = { x: number; y: number; r: number; speed: number; drift: number; phase: number; alpha: number };
+    let flakes: Flake[] = [];
+    let frame = 0;
+    let width = 0;
+    let height = 0;
+    let last = 0;
+
+    const resize = () => {
+      const ratio = Math.min(devicePixelRatio || 1, 2);
+      width = innerWidth; height = innerHeight;
+      canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
+      ctx?.setTransform(ratio, 0, 0, ratio, 0, 0);
+      const count = Math.round(Math.min(70, Math.max(24, width / 22)));
+      flakes = Array.from({ length: count }, (_, i) => flakes[i] ?? {
+        x: Math.random() * width, y: Math.random() * height,
+        r: .8 + Math.random() * 2.2, speed: 14 + Math.random() * 28,
+        drift: 6 + Math.random() * 14, phase: Math.random() * Math.PI * 2, alpha: .45 + Math.random() * .45,
+      });
+    };
+
+    const draw = (time: number) => {
+      if (!ctx) return;
+      const dt = Math.min(.05, (time - (last || time)) / 1000);
+      last = time;
+      ctx.clearRect(0, 0, width, height);
+      const dark = root.dataset.theme === 'dark' || (!root.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+      for (const f of flakes) {
+        f.y += f.speed * dt;
+        f.phase += dt * .8;
+        const x = f.x + Math.sin(f.phase) * f.drift;
+        if (f.y - f.r > height) { f.y = -f.r; f.x = Math.random() * width; }
+        ctx.beginPath();
+        ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = dark ? `rgba(255,255,255,${f.alpha})` : `rgba(150,170,195,${f.alpha})`;
+        ctx.fill();
+      }
+      frame = requestAnimationFrame(draw);
+    };
+
+    const start = () => {
+      cancelAnimationFrame(frame);
+      const run = enabled && !reduced.matches && !document.hidden;
+      canvas.hidden = !run;
+      if (!run) { ctx?.clearRect(0, 0, width, height); return; }
+      last = 0;
+      frame = requestAnimationFrame(draw);
+    };
+
+    const sync = () => {
+      const label = enabled ? toggle.dataset.labelOn! : toggle.dataset.labelOff!;
+      toggle.setAttribute('aria-pressed', String(enabled));
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
+    };
+
+    toggle.hidden = reduced.matches;
+    toggle.addEventListener('click', () => {
+      enabled = !enabled;
+      try { if (privacyChoice() === true) localStorage.setItem(SNOW_KEY, enabled ? 'on' : 'off'); } catch {}
+      sync(); start();
+    });
+    reduced.addEventListener('change', () => { toggle.hidden = reduced.matches; start(); });
+    document.addEventListener('visibilitychange', start);
+    addEventListener('resize', resize, { passive: true });
+    resize(); sync(); start();
+  } else if (canvas) {
+    canvas.hidden = true;
+  }
+</script>
+
+<style>
+  .site-float-actions {
+    position: fixed; z-index: 34;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 3.6rem);
+    display: grid; gap: .6rem; justify-items: center;
+  }
+  .site-float-button {
+    display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
+    border: 1px solid var(--color-neutral-600); border-radius: 50%;
+    background: var(--color-neutral-950); color: var(--color-orange-500);
+    box-shadow: 0 2px 8px #0002; cursor: pointer;
+  }
+  .site-float-button[hidden] { display: none; }
+  .site-snow-toggle[aria-pressed="false"] { color: var(--color-neutral-500); }
+  .site-float-button:focus-visible { outline: 2px solid var(--color-orange-500); outline-offset: 3px; }
+  @media (hover: hover) and (pointer: fine) {
+    .site-float-button:hover { border-color: var(--color-orange-500); }
+  }
+  :global(body:has(.privacy-notice:not([hidden]), #mobile-menu:not([hidden]), dialog[open])) .site-float-actions { visibility: hidden; }
+  :global(html[data-design="modern"]) .site-float-button { background: var(--modern-surface, var(--color-neutral-950)); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .site-float-button { transition: border-color var(--motion-image) var(--motion-easing), color var(--motion-image) var(--motion-easing), opacity var(--motion-image) var(--motion-easing), translate var(--motion-image) var(--motion-easing), display var(--motion-image) allow-discrete; }
+    @starting-style { .site-float-button:not([hidden]) { opacity: 0; translate: 0 8px; } }
+  }
+
+  /* Snow: a fixed layer above the page, never catches clicks, under dialogs. */
+  .site-snow { position: fixed; inset: 0; z-index: 30; width: 100%; height: 100%; pointer-events: none; }
+  .site-snow[hidden] { display: none; }
+
+  /* Garland under the header: built in SVG by the script. */
+  .site-garland { display: none; }
+  :global(html[data-season="winter"]) .site-garland {
+    display: block; position: fixed; left: 0; z-index: 49; pointer-events: none; overflow: visible;
+    top: var(--garland-top, 55px);
+    transition: top var(--motion-image) var(--motion-easing), opacity var(--motion-image) var(--motion-easing);
+  }
+  :global(html[data-season="winter"][data-header-hidden="true"]) .site-garland { opacity: 0; }
+  /* Room for the hanging bulbs above the clock and weather row. */
+  :global(html[data-season="winter"] .global-info-bar) { padding-top: 1.35rem; }
+  :global(html[data-theme="dark"]) .site-garland :global(path) { stroke: #8a7d6c; }
+  .site-garland :global(.garland-halo) { opacity: .85; mix-blend-mode: normal; }
+  :global(html[data-theme="dark"]) .site-garland :global(.garland-halo) { mix-blend-mode: screen; }
+  @media (prefers-reduced-motion: no-preference) {
+    .site-garland :global(.garland-halo) {
+      transform-box: fill-box; transform-origin: center;
+      animation: garland-halo var(--pace) ease-in-out var(--wave) infinite alternate;
+    }
+    .site-garland :global(.garland-glass) { animation: garland-glass var(--pace) ease-in-out var(--wave) infinite alternate; }
+  }
+  @keyframes garland-halo {
+    0% { opacity: .25; transform: scale(.7); }
+    60% { opacity: .95; transform: scale(1.05); }
+    100% { opacity: .7; transform: scale(.95); }
+  }
+  @keyframes garland-glass {
+    0% { opacity: .78; }
+    60% { opacity: 1; }
+    100% { opacity: .9; }
+  }
+</style>

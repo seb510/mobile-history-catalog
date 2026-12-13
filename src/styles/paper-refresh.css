@@ -119,15 +119,17 @@ html:not([data-design="modern"]) .catalog-timeline [data-year-group] { border-to
 
 /* ── Легка анімація: лише з мишею, без руху для reduced-motion ── */
 @media (prefers-reduced-motion: no-preference) {
-  html:not([data-design="modern"]) :is(.phone-card-media, .recent-phone > div:first-child) img {
-    transition: transform var(--motion-image) var(--motion-easing);
+  /* Фото збільшується повільно й на окремому шарі, щоб не тремтіло при перерисовці. */
+  html:not([data-design="modern"]) :is(.phone-card-media, .recent-phone > div:first-child, .home-cover-media) img {
+    transition: transform 520ms cubic-bezier(.25, .1, .25, 1);
+    will-change: transform; backface-visibility: hidden; transform: translateZ(0);
   }
   html:not([data-design="modern"]) .phone-masthead { animation: paper-rise var(--motion-enter) var(--motion-easing) both; }
   html:not([data-design="modern"]) .phone-passport { animation: paper-rise var(--motion-enter) var(--motion-easing) 80ms both; }
   @keyframes paper-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
   @media (hover: hover) and (pointer: fine) {
-    html:not([data-design="modern"]) :is(.editorial-card, .recent-phone):hover :is(.phone-card-media, div:first-child) img { transform: scale(1.03); }
+    html:not([data-design="modern"]) :is(.editorial-card:hover .phone-card-media, .recent-phone:hover > div:first-child, .home-cover-feature:hover .home-cover-media) img { transform: translateZ(0) scale(1.025); }
     html:not([data-design="modern"]) .phone-magazine-nav .control-button:hover { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
     html:not([data-design="modern"]) :is(.favorite-toggle-icon, .phone-video-badge):hover { color: var(--color-orange-500); }
   }
@@ -193,9 +195,10 @@ html:not([data-design="modern"]) :is(.phone-audio, .phone-video) { background: v
 html:not([data-design="modern"]) .catalog-tools {
   background: transparent; border: 0; border-top: 3px solid var(--color-orange-500); border-radius: 0; box-shadow: none;
 }
-html:not([data-design="modern"]) .catalog-tools :is(input[type="search"], input[type="text"], .filter-select-trigger) {
+html:not([data-design="modern"]) .catalog-tools :is(.catalog-search-field, .filter-select-trigger) {
   background: var(--paper-stage); border-color: var(--paper-rule);
 }
+html:not([data-design="modern"]) .catalog-tools .catalog-search-field input { background: transparent; }
 html:not([data-design="modern"]) .catalog-year-index { background: transparent; border-color: var(--paper-rule); }
 
 /* Навігація тем на головній: рядок рубрик без плашок. */
@@ -248,3 +251,15 @@ html:not([data-design="modern"]) .phone-spec-table :is(th, td) { border-color: v
 html:not([data-design="modern"]) .phone-spec-table th { background: transparent; color: var(--color-neutral-500); }
 html:not([data-design="modern"]) .phone-spec-table tr:nth-child(even) > * { background: color-mix(in srgb, var(--paper-panel) 55%, transparent); }
 html:not([data-design="modern"]) .phone-spec-surface { background: var(--paper-stage); border-color: var(--paper-rule); }
+
+/* «Еволюція телефонів» у «Журналі»: тепла чорнильна сцена з мідним акцентом
+   замість бірюзової (бірюза лишається сучасній редакції). */
+html:not([data-design="modern"]) .evolution-dialog { background: #1a1713; }
+html:not([data-design="modern"]) .evolution-dialog .evolution {
+  --scene-bg: #1a1713; --scene-text: #f6f1e8; --scene-muted: #d4c9b8; --scene-accent: #f0a271; --scene-rule: #9a8a7466;
+}
+html:not([data-design="modern"]) .evolution-dialog .evolution .scene {
+  background: linear-gradient(118deg, #241f19, #17140f 63%, #2a221a);
+}
+html:not([data-design="modern"]) .evolution-dialog .evolution .photo-surface::after { background: #241f19; color: #f0a271; }
+html:not([data-design="modern"]) .evolution-dialog .evolution .photo-inspect svg { background: #241f19; }

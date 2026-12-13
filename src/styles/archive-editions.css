@@ -33,7 +33,7 @@ html:not([data-design="modern"]) .home-topic-nav ul { overflow:hidden; }
 html:not([data-design="modern"]) .home-cover-feature .card-copy { border-color:var(--paper-rule); }
 html:not([data-design="modern"]) .section-label { border-inline-start-color:var(--color-orange-500); }
 html:not([data-design="modern"]) :is(a.editorial-card,.editorial-card[data-phone-card],.recent-phone,.update-phone) {
-  transition:border-color var(--motion-ui) var(--motion-easing),background-color var(--motion-ui) var(--motion-easing);
+  transition:border-color var(--motion-image) var(--motion-easing),background-color var(--motion-image) var(--motion-easing),color var(--motion-image) var(--motion-easing),box-shadow var(--motion-image) var(--motion-easing);
 }
 @media (hover:hover) and (pointer:fine) {
   html:not([data-design="modern"]) :is(a.editorial-card,.editorial-card[data-phone-card],.recent-phone,.update-phone):hover { border-color:var(--color-orange-500); }

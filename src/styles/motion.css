@@ -48,13 +48,51 @@
     :is(a.editorial-card, .editorial-card, .recent-phone, .update-phone, .brand-index-card, .platform-link, .home-topic-nav a, .home-discovery a):hover { translate: none !important; }
   }
 
-  /* Діалоги з'являються з легким масштабом. */
-  :where(.period-dialog, .feedback-dialog)[open] {
-    animation: motion-dialog-in var(--motion-image) var(--motion-easing);
+  /* Вікна-діалоги: плавна поява й зникнення (масштаб + прозорість), тло згасає.
+     Закриття анімується там, де браузер підтримує transition для display/overlay. */
+  :is(.period-dialog, .feedback-dialog, .card-video-dialog) {
+    opacity: 0; scale: .96; translate: 0 8px;
+    transition: opacity var(--motion-image) var(--motion-easing), scale var(--motion-image) var(--motion-easing),
+      translate var(--motion-image) var(--motion-easing), overlay var(--motion-image) allow-discrete, display var(--motion-image) allow-discrete;
   }
-  :where(.period-dialog, .feedback-dialog)[open]::backdrop {
-    animation: motion-fade-in var(--motion-image) var(--motion-easing);
+  :is(.period-dialog, .feedback-dialog, .card-video-dialog)[open] { opacity: 1; scale: 1; translate: 0 0; }
+  @starting-style {
+    :is(.period-dialog, .feedback-dialog, .card-video-dialog)[open] { opacity: 0; scale: .96; translate: 0 8px; }
   }
+  :is(.period-dialog, .feedback-dialog, .card-video-dialog)::backdrop {
+    opacity: 0;
+    transition: opacity var(--motion-image) var(--motion-easing), overlay var(--motion-image) allow-discrete, display var(--motion-image) allow-discrete;
+  }
+  :is(.period-dialog, .feedback-dialog, .card-video-dialog)[open]::backdrop { opacity: 1; }
+  @starting-style {
+    :is(.period-dialog, .feedback-dialog, .card-video-dialog)[open]::backdrop { opacity: 0; }
+  }
+
+  /* Повноекранна галерея: лише згасання (масштаб відволікав би від фото). */
+  @starting-style { [data-gallery-dialog][open] { opacity: 0; } }
+  [data-gallery-dialog][open] { transition: opacity var(--motion-image) var(--motion-easing); }
+
+  /* Випадні панелі й списки: з'являються з легким зсувом униз і згасають. */
+  :is(.filter-select-popup, .global-search-suggestions, [id^="phone-results-"]) {
+    transition: opacity var(--motion-ui) var(--motion-easing), translate var(--motion-ui) var(--motion-easing),
+      display var(--motion-ui) allow-discrete;
+  }
+  @starting-style {
+    :is(.filter-select-popup, .global-search-suggestions, [id^="phone-results-"]):not([hidden]) { opacity: 0; translate: 0 -6px; }
+  }
+  :is(.filter-select-popup, .global-search-suggestions)[hidden] { opacity: 0; translate: 0 -6px; }
+  /* Мовний список живе в <details>: анімуємо сам слот вмісту, бо елемент не зникає з дерева стилів. */
+  .language-dropdown::details-content {
+    opacity: 0; translate: 0 -6px;
+    transition: opacity var(--motion-ui) var(--motion-easing), translate var(--motion-ui) var(--motion-easing),
+      content-visibility var(--motion-ui) allow-discrete;
+  }
+  .language-dropdown[open]::details-content { opacity: 1; translate: 0 0; }
+
+  /* Банер приватності виїжджає знизу. */
+  .privacy-notice { transition: opacity var(--motion-image) var(--motion-easing), translate var(--motion-image) var(--motion-easing), display var(--motion-image) allow-discrete; }
+  @starting-style { .privacy-notice:not([hidden]) { opacity: 0; translate: 0 16px; } }
+  .privacy-notice[hidden] { opacity: 0; translate: 0 16px; }
 
   /* Фото, які ще вантажаться, проявляються після завантаження (клас ставить motion.ts). */
   img.motion-img-pending { opacity: 0; }
@@ -63,5 +101,4 @@
 
 @keyframes motion-page-out { to { opacity: 0; } }
 @keyframes motion-page-in { from { opacity: 0; translate: 0 10px; } }
-@keyframes motion-dialog-in { from { opacity: 0; scale: .96; translate: 0 8px; } }
 @keyframes motion-fade-in { from { opacity: 0; } }
