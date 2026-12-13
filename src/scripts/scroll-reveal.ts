@@ -1,5 +1,5 @@
 // Animate meaningful page sections as they enter the viewport. Content remains
-// visible without JavaScript, and the magazine keeps its original quiet motion.
+// visible without JavaScript.
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 if ('IntersectionObserver' in window && !reducedMotion.matches) {
@@ -14,7 +14,10 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
-      const modern = document.documentElement.dataset.design === 'modern';
+      // Both editions now reveal cards and section markers individually;
+      // the modern edition adds a slight scale.
+      const modernEdition = document.documentElement.dataset.design === 'modern';
+      const modern = true;
       if (modern && entry.intersectionRatio < .12) continue;
       observer.unobserve(entry.target);
       if (reducedMotion.matches) continue;
@@ -33,7 +36,7 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
         const parentIndex = element.parentElement ? Array.from(element.parentElement.children).indexOf(element) : 0;
         delay = isCard ? Math.max(0, parentIndex % 4) * 55 : 0;
         keyframes = [
-          { opacity: 0, translate: `0 ${distance}px`, scale: isCard ? '.965' : '.985' },
+          { opacity: 0, translate: `0 ${distance}px`, scale: modernEdition ? (isCard ? '.965' : '.985') : '1' },
           { opacity: 1, translate: '0 0', scale: '1' },
         ];
       } else {

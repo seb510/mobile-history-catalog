@@ -186,3 +186,42 @@ html:not([data-design="modern"]) a.platform-link:not(.bg-neutral-900) { border-c
 html:not([data-design="modern"]) .brand-fact { background: transparent; border-left-width: 1px; border-left-color: var(--paper-rule); }
 html:not([data-design="modern"]) .brand-fact:first-child { border-left-color: var(--color-orange-500); }
 html:not([data-design="modern"]) :is(.phone-audio, .phone-video) { background: var(--paper-stage); border-color: var(--paper-rule); }
+
+/* ── Третій прохід (2026-12-13): каталог, головна, картки ── */
+
+/* Фільтри каталогу: рубрика з мідною лінією замість піщаної коробки; поля — білі. */
+html:not([data-design="modern"]) .catalog-tools {
+  background: transparent; border: 0; border-top: 3px solid var(--color-orange-500); border-radius: 0; box-shadow: none;
+}
+html:not([data-design="modern"]) .catalog-tools :is(input[type="search"], input[type="text"], .filter-select-trigger) {
+  background: var(--paper-stage); border-color: var(--paper-rule);
+}
+html:not([data-design="modern"]) .catalog-year-index { background: transparent; border-color: var(--paper-rule); }
+
+/* Навігація тем на головній: рядок рубрик без плашок. */
+html:not([data-design="modern"]) .home-topic-nav ul { background: transparent; border: 0; border-block: 1px solid var(--paper-rule); gap: 0; }
+html:not([data-design="modern"]) .home-topic-nav li { background: transparent; }
+html:not([data-design="modern"]) .home-topic-nav li + li { border-inline-start: 1px solid var(--paper-rule); }
+html:not([data-design="modern"]) .home-topic-nav a { background: transparent; }
+@media (max-width: 639px) {
+  html:not([data-design="modern"]) .home-topic-nav li + li { border-inline-start: 0; border-top: 1px solid var(--paper-rule); }
+}
+@media (hover: hover) and (pointer: fine) {
+  html:not([data-design="modern"]) .home-topic-nav a:hover { color: var(--color-orange-500); }
+}
+
+/* Пара епохи: ліва частина без тла, телефони на білих картках. */
+html:not([data-design="modern"]) .generation-feature { background: transparent; border-color: var(--paper-rule); }
+html:not([data-design="modern"]) .generation-feature-pair { background: var(--paper-panel); border-color: var(--paper-rule); }
+
+/* Віха на картці: тонша риска, спокійніший текст. */
+html:not([data-design="modern"]) .editorial-card .card-copy > p.border-l-2 { border-left-width: 1px; }
+html:not([data-design="modern"]) .catalog-video-filter { background: transparent; border-color: var(--paper-rule); }
+
+/* «Про проєкт»: зміст як тонкий список, візитівка на білому тлі з мідною рискою. */
+html:not([data-design="modern"]) .about-index a { background: transparent; border-color: var(--paper-rule); }
+html:not([data-design="modern"]) .about-index a[aria-current] { background: var(--paper-stage); }
+html:not([data-design="modern"]) .about-identity { background: var(--paper-stage); border-color: var(--paper-rule); border-top: 3px solid var(--color-orange-500); }
+
+/* Футер відкривається тією самою мідною рискою, що й рубрики сторінок. */
+html:not([data-design="modern"]) body > footer { border-top: 3px solid var(--color-orange-500); }

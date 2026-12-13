@@ -1,0 +1,55 @@
+/* Глобальна плавність (2026-12-13): обидві редакції, обидві теми.
+   Увесь рух вмикається лише за prefers-reduced-motion: no-preference;
+   без підтримки окремих можливостей браузер просто показує зміни миттєво. */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Плавний перехід між сторінками (cross-document View Transitions). */
+  @view-transition { navigation: auto; }
+
+  ::view-transition-old(root) { animation: motion-page-out 180ms var(--motion-easing) both; }
+  ::view-transition-new(root) { animation: motion-page-in 320ms var(--motion-easing) both; }
+
+  /* Шапка лишається на місці, поки змінюється сторінка. */
+  #site-header { view-transition-name: site-header; }
+  ::view-transition-group(site-header) { animation-duration: 0s; }
+
+  /* Розкривні списки (details) відкриваються плавно там, де це підтримується. */
+  :root { interpolate-size: allow-keywords; }
+  main details::details-content {
+    block-size: 0; overflow: clip;
+    transition: block-size var(--motion-image) var(--motion-easing), content-visibility var(--motion-image) allow-discrete;
+  }
+  main details[open]::details-content { block-size: auto; }
+
+  /* Інтерактивні елементи: м'яка зміна кольорів, ліній і тіней. */
+  :where(a, button, summary, input, select, textarea, label, [role="button"], .control-button, .filter-select-trigger, .editorial-card, .recent-phone, .update-phone, .platform-link) {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, box-shadow, opacity, translate, scale;
+    transition-duration: var(--motion-ui);
+    transition-timing-function: var(--motion-easing);
+  }
+
+  /* Тактильний відгук на натискання кнопок. */
+  :where(button, .control-button, .primary-cta, [role="button"]):not(:disabled):active { scale: .97; }
+
+  /* Картки трохи піднімаються під курсором. */
+  @media (hover: hover) and (pointer: fine) {
+    html:not([data-design="modern"]) :where(.editorial-card, .recent-phone, .update-phone, .platform-link.bg-neutral-900, .brand-index-card):hover { translate: 0 -2px; }
+  }
+
+  /* Діалоги з'являються з легким масштабом. */
+  :where(.period-dialog, .feedback-dialog)[open] {
+    animation: motion-dialog-in var(--motion-image) var(--motion-easing);
+  }
+  :where(.period-dialog, .feedback-dialog)[open]::backdrop {
+    animation: motion-fade-in var(--motion-image) var(--motion-easing);
+  }
+
+  /* Фото, які ще вантажаться, проявляються після завантаження (клас ставить motion.ts). */
+  img.motion-img-pending { opacity: 0; }
+  img.motion-img-loaded { animation: motion-fade-in var(--motion-image) var(--motion-easing); }
+}
+
+@keyframes motion-page-out { to { opacity: 0; } }
+@keyframes motion-page-in { from { opacity: 0; translate: 0 10px; } }
+@keyframes motion-dialog-in { from { opacity: 0; scale: .96; translate: 0 8px; } }
+@keyframes motion-fade-in { from { opacity: 0; } }
