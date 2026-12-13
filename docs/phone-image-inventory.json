@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "method": "Offline Ukrainian canonical inventory; attribution presence and local-file decoding, not remote availability or license verification",
   "summary": {
-    "models": 180,
-    "localPrimary": 113,
+    "models": 190,
+    "localPrimary": 123,
     "remotePrimary": 67,
     "missingPrimary": [],
     "issues": []
@@ -381,6 +381,13 @@
       "issues": []
     },
     {
+      "slug": "nokia-5140",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "nokia-5300-xpressmusic",
       "primary": "remote",
       "frames": 2,
@@ -423,10 +430,24 @@
       "issues": []
     },
     {
+      "slug": "nokia-6110-navigator",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "nokia-6110",
       "primary": "remote",
       "frames": 1,
       "remoteFrames": 1,
+      "issues": []
+    },
+    {
+      "slug": "nokia-6131",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -455,6 +476,13 @@
       "primary": "remote",
       "frames": 3,
       "remoteFrames": 3,
+      "issues": []
+    },
+    {
+      "slug": "nokia-6260",
+      "primary": "local",
+      "frames": 1,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -707,6 +735,13 @@
       "primary": "remote",
       "frames": 2,
       "remoteFrames": 2,
+      "issues": []
+    },
+    {
+      "slug": "nokia-n85",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -1130,6 +1165,20 @@
       "issues": []
     },
     {
+      "slug": "sony-ericsson-p990i",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-s500i",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "sony-ericsson-s700i",
       "primary": "remote",
       "frames": 3,
@@ -1228,6 +1277,20 @@
       "issues": []
     },
     {
+      "slug": "sony-ericsson-w960i",
+      "primary": "local",
+      "frames": 3,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-w980i",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "sony-ericsson-xperia-arc-s",
       "primary": "local",
       "frames": 1,
@@ -1253,6 +1316,13 @@
       "primary": "remote",
       "frames": 3,
       "remoteFrames": 3,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-z1010",
+      "primary": "local",
+      "frames": 3,
+      "remoteFrames": 0,
       "issues": []
     },
     {

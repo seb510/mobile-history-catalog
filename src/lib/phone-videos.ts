@@ -1,5 +1,45 @@
 import type { Localized } from './locales';
 export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: string; year?: number; retrospective?: boolean; demonstration?: boolean; promo?: boolean; walkthrough?: boolean; description: Localized<string> }> = {
+ 'nokia-6260': {
+   id: 'TX1ylTdVHCg', author: 'Mobile Memories', label: 'NOKIA · 6260', retrospective: true,
+   description: { uk: 'Ретроспектива першої розкладачки Nokia на Symbian і її поворотної кришки.', en: 'A retrospective of Nokia’s first Symbian flip phone and its swivelling lid.' },
+ },
+ 'nokia-5140': {
+   id: '4CsFuTx9o1c', author: 'Giedphoto Nokia', label: 'NOKIA · 5140', demonstration: true,
+   description: { uk: 'Усі вбудовані мелодії Nokia 5140.', en: 'All the built-in ringtones of the Nokia 5140.' },
+ },
+ 'nokia-6131': {
+   id: 'Dc9sw_uc3PA', author: 'PhoneArena', label: 'NOKIA · 6131', year: 2006,
+   description: { uk: 'Огляд PhoneArena часів виходу 6131.', en: 'PhoneArena’s review from the 6131’s launch period.' },
+ },
+ 'nokia-6110-navigator': {
+   id: 'AORHNUGC29A', author: 'Retro phones & stuff', label: 'NOKIA · 6110 NAVIGATOR', retrospective: true,
+   description: { uk: 'Знайомство з 6110 Navigator: слайдер, меню й навігація.', en: 'A hands-on look at the 6110 Navigator: the slider, menus and navigation.' },
+ },
+ 'nokia-n85': {
+   id: 'nOszu2itUmo', author: 'NokiaNostalgia', label: 'NOKIA · N85', retrospective: true,
+   description: { uk: 'Розпакування N85 і погляд на двосторонній слайдер та OLED-екран.', en: 'Unboxing the N85, with a look at the two-way slider and OLED screen.' },
+ },
+ 'sony-ericsson-z1010': {
+   id: '-2LO8d2twBk', author: 'Throwback Reviews', label: 'SONY ERICSSON · Z1010', retrospective: true,
+   description: { uk: 'Ретроспектива Z1010 поруч із невиданим прототипом UMTS-телефона.', en: 'A retrospective of the Z1010 alongside an unreleased UMTS prototype.' },
+ },
+ 'sony-ericsson-p990i': {
+   id: '1lCVq2dyQE0', author: 'NokiaNostalgia', label: 'SONY ERICSSON · P990i', retrospective: true,
+   description: { uk: 'Як P990i поєднував сенсорний екран і дві клавіатури ще до iPhone.', en: 'How the P990i combined a touchscreen and two keyboards before the iPhone.' },
+ },
+ 'sony-ericsson-s500i': {
+   id: 'IV4CA8ud5IY', author: 'Bill Perry', label: 'SONY ERICSSON · S500i', demonstration: true,
+   description: { uk: 'Теми Flash Lite, що змінюються з часом доби й порою року.', en: 'The Flash Lite themes that change with the time of day and season.' },
+ },
+ 'sony-ericsson-w960i': {
+   id: '8GY9CAjtBQA', author: 'Stuff', label: 'SONY ERICSSON · W960i',
+   description: { uk: 'Короткий відеоогляд Stuff.tv часів виходу W960i.', en: 'A short Stuff.tv video review from the W960i’s launch period.' },
+ },
+ 'sony-ericsson-w980i': {
+   id: '2OHaKct1b3U', author: 'Retro phones & stuff', label: 'SONY ERICSSON · W980', retrospective: true,
+   description: { uk: 'Огляд W980: кнопки плеєра на кришці й 8 ГБ пам’яті.', en: 'A look at the W980: player keys on the lid and 8 GB of storage.' },
+ },
  'sony-ericsson-z610i': {
    id: 'RRdPXA41wnk', author: 'SmerFon', label: 'SONY ERICSSON · Z610i', retrospective: true,
    description: { uk: 'Меню, ігри й мелодії Z610i.', en: 'The menus, games and ringtones of the Z610i.' },

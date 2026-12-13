@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-13",
+  "note": "WebP quality 90, fitted within 1440 px without upscaling, cropping, retouching or AI. Videos checked via YouTube oEmbed (HTTP 200) on 2026-12-13.",
+  "images": [
+    {
+      "slug": "nokia-6260",
+      "file": "public/images/phones/nokia-6260/front.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_6260.jpg",
+      "commonsFile": "Nokia 6260.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Jason",
+      "originalSize": "1188x1746"
+    },
+    {
+      "slug": "nokia-5140",
+      "file": "public/images/phones/nokia-5140/front.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_5140_1.jpg",
+      "commonsFile": "Nokia 5140 1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vander",
+      "originalSize": "2252x4136"
+    },
+    {
+      "slug": "nokia-5140",
+      "file": "public/images/phones/nokia-5140/back.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_5140_2.jpg",
+      "commonsFile": "Nokia 5140 2.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vander",
+      "originalSize": "2431x4608"
+    },
+    {
+      "slug": "nokia-6131",
+      "file": "public/images/phones/nokia-6131/gold-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_6131_(Gold)_-_Front_(Open).jpg",
+      "commonsFile": "Nokia 6131 (Gold) - Front (Open).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "4144x5528"
+    },
+    {
+      "slug": "nokia-6131",
+      "file": "public/images/phones/nokia-6131/gold-closed.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_6131_(Gold)_-_Front_(Closed).jpg",
+      "commonsFile": "Nokia 6131 (Gold) - Front (Closed).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "4144x5528"
+    },
+    {
+      "slug": "nokia-6110-navigator",
+      "file": "public/images/phones/nokia-6110-navigator/front.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_6110_Navigator_(2).jpg",
+      "commonsFile": "Nokia 6110 Navigator (2).jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Julien1978",
+      "originalSize": "1458x2791"
+    },
+    {
+      "slug": "nokia-6110-navigator",
+      "file": "public/images/phones/nokia-6110-navigator/route66.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_6110_Navigator_R66.JPG",
+      "commonsFile": "Nokia 6110 Navigator R66.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Ulfb",
+      "originalSize": "1024x768"
+    },
+    {
+      "slug": "nokia-n85",
+      "file": "public/images/phones/nokia-n85/landscape.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:N85_Landscape_(3416812094).jpg",
+      "commonsFile": "N85 Landscape (3416812094).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "William J Sisti from Morristown, NJ, USA",
+      "originalSize": "2048x1536"
+    },
+    {
+      "slug": "nokia-n85",
+      "file": "public/images/phones/nokia-n85/front.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:N85_-_Front_(3416812402).jpg",
+      "commonsFile": "N85 - Front (3416812402).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "William J Sisti from Morristown, NJ, USA",
+      "originalSize": "2048x1536"
+    },
+    {
+      "slug": "sony-ericsson-p990i",
+      "file": "public/images/phones/sony-ericsson-p990i/wikipedia.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:SE_P990i_quer_Wikipedia.jpg",
+      "commonsFile": "SE P990i quer Wikipedia.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Matti Blume (MB-one)",
+      "originalSize": "2816x2112"
+    },
+    {
+      "slug": "sony-ericsson-p990i",
+      "file": "public/images/phones/sony-ericsson-p990i/open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:P990i-open.JPG",
+      "commonsFile": "P990i-open.JPG",
+      "license": "Public domain",
+      "author": "No machine-readable author provided. Soulkeeper assumed (based on copyright claims).",
+      "originalSize": "550x894"
+    },
+    {
+      "slug": "sony-ericsson-s500i",
+      "file": "public/images/phones/sony-ericsson-s500i/green-closed.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_S500i_(Mysterious_Green)_-_Front_(Closed).jpg",
+      "commonsFile": "Sony Ericsson S500i (Mysterious Green) - Front (Closed).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "4080x5440"
+    },
+    {
+      "slug": "sony-ericsson-s500i",
+      "file": "public/images/phones/sony-ericsson-s500i/green-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_S500i_(Mysterious_Green)_-_Front_(Open).jpg",
+      "commonsFile": "Sony Ericsson S500i (Mysterious Green) - Front (Open).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "4080x5440"
+    },
+    {
+      "slug": "sony-ericsson-w980i",
+      "file": "public/images/phones/sony-ericsson-w980i/red-closed.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W980_(Violin_Red)_-_Front_(Closed).jpg",
+      "commonsFile": "Sony Ericsson W980 (Violin Red) - Front (Closed).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "4120x5496"
+    },
+    {
+      "slug": "sony-ericsson-w980i",
+      "file": "public/images/phones/sony-ericsson-w980i/red-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W980_(Violin_Red)_-_Front_(Open).jpg",
+      "commonsFile": "Sony Ericsson W980 (Violin Red) - Front (Open).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "4120x5496"
+    },
+    {
+      "slug": "sony-ericsson-z1010",
+      "file": "public/images/phones/sony-ericsson-z1010/museum-front.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010",
+      "license": "Mobile Phone Museum — permission reported by the archive owner (see mobile-phone-museum-permission.md)",
+      "originalSize": "800x1200"
+    },
+    {
+      "slug": "sony-ericsson-z1010",
+      "file": "public/images/phones/sony-ericsson-z1010/museum-open.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010",
+      "license": "Mobile Phone Museum — permission reported by the archive owner (see mobile-phone-museum-permission.md)",
+      "originalSize": "800x1200"
+    },
+    {
+      "slug": "sony-ericsson-z1010",
+      "file": "public/images/phones/sony-ericsson-z1010/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010",
+      "license": "Mobile Phone Museum — permission reported by the archive owner (see mobile-phone-museum-permission.md)",
+      "originalSize": "800x1200"
+    },
+    {
+      "slug": "sony-ericsson-w960i",
+      "file": "public/images/phones/sony-ericsson-w960i/museum-front.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i",
+      "license": "Mobile Phone Museum — permission reported by the archive owner (see mobile-phone-museum-permission.md)",
+      "originalSize": "800x1200"
+    },
+    {
+      "slug": "sony-ericsson-w960i",
+      "file": "public/images/phones/sony-ericsson-w960i/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i",
+      "license": "Mobile Phone Museum — permission reported by the archive owner (see mobile-phone-museum-permission.md)",
+      "originalSize": "800x1200"
+    },
+    {
+      "slug": "sony-ericsson-w960i",
+      "file": "public/images/phones/sony-ericsson-w960i/museum-side.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i",
+      "license": "Mobile Phone Museum — permission reported by the archive owner (see mobile-phone-museum-permission.md)",
+      "originalSize": "800x1200"
+    }
+  ],
+  "videos": {
+    "nokia-6260": "TX1ylTdVHCg",
+    "nokia-5140": "4CsFuTx9o1c",
+    "nokia-6131": "Dc9sw_uc3PA",
+    "nokia-6110-navigator": "AORHNUGC29A",
+    "nokia-n85": "nOszu2itUmo",
+    "sony-ericsson-z1010": "-2LO8d2twBk",
+    "sony-ericsson-p990i": "1lCVq2dyQE0",
+    "sony-ericsson-s500i": "IV4CA8ud5IY",
+    "sony-ericsson-w960i": "8GY9CAjtBQA",
+    "sony-ericsson-w980i": "2OHaKct1b3U"
+  }
+}
