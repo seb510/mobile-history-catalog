@@ -225,26 +225,26 @@ export default function CompareIsland({ phones, locale, strings }: Props) {
             title={strings.compare.swap}
             aria-label={strings.compare.swap}
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
               <path d="M4 7h15l-3-3M20 17H5l3 3" />
             </svg>
             <span>{strings.compare.swap}</span>
           </button>
           <button type="button" className="control-button compare-action-icon" title={editorial.differences} aria-label={editorial.differences} aria-pressed={differencesOnly} onClick={() => setDifferencesOnly(!differencesOnly)}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
               <path d="M4 5h16l-6.5 7.2V19l-3 1v-7.8L4 5Z" />
             </svg>
             <span>{editorial.differences}</span>
           </button>
           <button type="button" className="control-button compare-action-icon" title={editorial.copyLink} aria-label={editorial.copyLink} onClick={copyLink}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
               <rect x="8" y="8" width="12" height="12" rx="1.5" />
               <path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8" />
             </svg>
             <span>{editorial.copyLink}</span>
           </button>
           <button type="button" className="control-button compare-action-icon" title={strings.compare.reset} aria-label={strings.compare.reset} onClick={resetComparison}>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
               <path d="M4 7v5h5M5.2 12a7 7 0 1 0 2-5" />
             </svg>
             <span>{strings.compare.reset}</span>
@@ -379,7 +379,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
           aria-label={isFavorite ? strings.favorites.remove : strings.favorites.add}
           className="favorite-toggle favorite-toggle-icon absolute right-2 top-2 z-10 flex h-10 w-10 items-center justify-center rounded-full border border-neutral-700 bg-neutral-950/80 text-neutral-300 backdrop-blur-sm motion-ui hover-desktop:border-orange-500 hover-desktop:text-orange-500 sm:right-3 sm:top-3"
         >
-          <svg aria-hidden="true" viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
             <path className="icon-edition-magazine" d="M5 4h14v16l-7-4-7 4z" />
             <path className="icon-edition-modern" d="M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" />
             <path className="collection-icon-add" d="M9 10h6m-3-3v6" />
@@ -434,7 +434,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
         <span className="compare-picker-slot-label hidden">{slot === 'a' ? COMPARE_DESIGN[locale].first : COMPARE_DESIGN[locale].second}</span>
       </label>
       <div className="catalog-search-field">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+      <svg strokeLinejoin="round" strokeLinecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true"><circle cx="10.75" cy="10.75" r="6.75" /><path d="m16 16 4.5 4.5" /></svg>
       <input
         id={`phone-search-${slot}`}
         type="search"

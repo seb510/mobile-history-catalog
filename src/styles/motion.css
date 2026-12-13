@@ -28,6 +28,17 @@
     transition-timing-function: var(--motion-easing);
   }
 
+  /* Рамки й лінії, що змінюються під курсором, переходять плавно. Специфічніше
+     за компонентні правила transition, які раніше анімували лише фон чи колір. */
+  html :is(.editorial-card, .recent-phone, .update-phone, .brand-index-card, .platform-link, .home-topic-nav a, .about-index a,
+    .control-button, .filter-select-trigger, .menu-control-face, .search-control-face, .phone-search-suggestion, .phone-search-result,
+    .catalog-active-filters button, .catalog-stories a, .catalog-year-index a, .year-index-toggle, .compare-pair, .feedback-launch,
+    .audio-toggle, .gallery-step, .favorite-toggle, .form-chip, .secondary-cta, .phone-card-media-action, [class*="hover-desktop:border"]) {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, box-shadow, opacity, transform, translate, scale;
+    transition-duration: var(--motion-image);
+    transition-timing-function: var(--motion-easing);
+  }
+
   /* Тактильний відгук на натискання кнопок. */
   :where(button, .control-button, .primary-cta, [role="button"]):not(:disabled):active { scale: .97; }
 

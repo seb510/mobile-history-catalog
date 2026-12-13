@@ -77,7 +77,7 @@ const index = phones.map(phone => {
   <p data-favorites-loading role="status" class="py-8 text-sm text-neutral-500">{copy.loading}</p>
   <noscript><style is:inline>[data-favorites-loading] { display: none; }</style><p class="mb-6 border border-neutral-700 p-4 text-sm text-neutral-300">{copy.noScript}</p></noscript>
   <div data-favorites-empty hidden class="favorites-empty rounded-sm border border-neutral-800 bg-neutral-900/40 px-5 py-10 text-center text-neutral-400 sm:py-12">
-    <svg aria-hidden="true" viewBox="0 0 24 24" class="mx-auto mb-4 h-8 w-8 text-orange-500" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 2.5h8a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2Z M10 5h4 M10 12l2 2 4-4 M11 18h2" /></svg>
+    <svg stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" viewBox="0 0 24 24" class="mx-auto mb-4 h-8 w-8 text-orange-500" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M8 2.5h8a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2Z M10 5h4 M10 12l2 2 4-4 M11 18h2" /></svg>
     <h2 class="text-xl font-bold text-neutral-100">{strings.favorites.emptyTitle}</h2>
     <p class="mt-2 text-sm leading-relaxed">{strings.favorites.emptyBody}</p>
     <a class="control-button mt-5 min-h-11" href={localePath(locale, '/catalog/')}>{strings.nav.catalog} <Arrow /></a>
@@ -121,7 +121,7 @@ const index = phones.map(phone => {
         <div class="ownership-heading flex items-start justify-between gap-2 border-b border-neutral-800 bg-neutral-950/40 px-3 py-2">
           <div class="min-w-0"><p data-period-label class="text-sm font-bold tabular-nums text-orange-500">{periodCopy.unknown}</p><p class="mt-1 text-xs text-neutral-500">{periodCopy.release}: <span data-release-year></span></p></div>
           <button type="button" data-period-open class="period-edit-button" hidden>
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5 4 4M4 20l4-1L20 7a2.8 2.8 0 0 0-4-4L4 15Z"/></svg>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5 4 4M4 20l4-1L20 7a2.8 2.8 0 0 0-4-4L4 15Z"/></svg>
             <span data-period-action-label>{periodCopy.add}</span>
           </button>
         </div>
@@ -132,7 +132,7 @@ const index = phones.map(phone => {
     <div class="period-dialog-header flex items-start justify-between gap-4">
       <div><p class="editorial-kicker text-orange-500">{shareCopy.preview}</p><h2 id="timeline-export-title" class="mt-2 text-xl font-bold">{periodCopy.personal}</h2></div>
       <button type="button" data-timeline-close class="control-button h-11 w-11 shrink-0 justify-center" aria-label={shareCopy.close} title={shareCopy.close}>
-        <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        <svg stroke-linejoin="round" stroke-linecap="round" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="m6 6 12 12M18 6 6 18"/></svg>
       </button>
     </div>
     <fieldset class="timeline-design-options">
@@ -153,14 +153,14 @@ const index = phones.map(phone => {
     <div class="period-dialog-header flex items-center justify-between gap-4">
       <h2 id="collection-picker-title" class="text-xl font-bold">{collectionCopy.add}</h2>
       <button type="button" data-collection-close class="control-button h-11 w-11 shrink-0 justify-center" aria-label={periodCopy.close} title={periodCopy.close}>
-        <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        <svg stroke-linejoin="round" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
       </button>
     </div>
     <div class="ownership-form mt-4 grid gap-3">
       <label class="collection-search-label">
         <span>{collectionCopy.search}</span>
         <span class="collection-search-field">
-          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5"/></svg>
+          <svg stroke-linejoin="round" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5"/></svg>
           <input type="search" data-collection-search autocomplete="off" placeholder="Nokia 3310" />
         </span>
       </label>
@@ -170,7 +170,7 @@ const index = phones.map(phone => {
     </div>
   </dialog>
   <dialog data-period-dialog class="period-dialog" aria-labelledby="period-dialog-title" data-locale={locale}>
-    <div class="period-dialog-header flex items-start justify-between gap-4"><div><p data-period-heading class="editorial-kicker text-orange-500">{periodCopy.edit}</p><h2 id="period-dialog-title" class="mt-2 text-xl font-bold"></h2></div><button type="button" data-period-close class="control-button h-11 w-11 justify-center" aria-label={periodCopy.close}><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="period-dialog-header flex items-start justify-between gap-4"><div><p data-period-heading class="editorial-kicker text-orange-500">{periodCopy.edit}</p><h2 id="period-dialog-title" class="mt-2 text-xl font-bold"></h2></div><button type="button" data-period-close class="control-button h-11 w-11 justify-center" aria-label={periodCopy.close}><svg stroke-linejoin="round" stroke-linecap="round" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
     <p id="period-dialog-help" class="period-dialog-help">{periodCopy.approximate}</p>
     <form data-period-form aria-describedby="period-dialog-help" class="ownership-form mt-5 grid gap-4">
       <div class="period-years">
