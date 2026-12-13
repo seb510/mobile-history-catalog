@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-13",
+  "note": "Existing remote primary photos saved locally as WebP quality 90, fitted within 1440 px without upscaling, cropping, retouching or AI. Same Commons rendition as before; credits and imageSourceUrl unchanged.",
+  "files": [
+    {
+      "slug": "apple-iphone-17",
+      "file": "public/images/phones/apple-iphone-17/commons-main.webp",
+      "from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mist_Blue_iPhone_17_%28cropped%29.jpg/960px-Mist_Blue_iPhone_17_%28cropped%29.jpg",
+      "size": "705x1440",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "apple-iphone",
+      "file": "public/images/phones/apple-iphone/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/c/c7/IPhone_First_Generation_%28cropped%29.jpg",
+      "size": "765x510",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "ericsson-t28s",
+      "file": "public/images/phones/ericsson-t28s/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ericsson_T28s_001-01.jpg/960px-Ericsson_T28s_001-01.jpg",
+      "size": "957x1440",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "google-pixel-8",
+      "file": "public/images/phones/google-pixel-8/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Google_Pixel_8%2C_shown_in_Shibuya_Stream_2.jpg/960px-Google_Pixel_8%2C_shown_in_Shibuya_Stream_2.jpg",
+      "size": "960x1275",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "google-pixel-9",
+      "file": "public/images/phones/google-pixel-9/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Pixel_9.jpg/960px-Pixel_9.jpg",
+      "size": "960x960",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "google-pixel",
+      "file": "public/images/phones/google-pixel/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Google_Pixel_White_01.jpg/960px-Google_Pixel_White_01.jpg",
+      "size": "960x720",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "htc-dream",
+      "file": "public/images/phones/htc-dream/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTC_Dream_%28front_view%29.jpg/960px-HTC_Dream_%28front_view%29.jpg",
+      "size": "832x1440",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "huawei-mate-xt",
+      "file": "public/images/phones/huawei-mate-xt/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Huawei_Mate_XT_Ultimate_Design.jpg/960px-Huawei_Mate_XT_Ultimate_Design.jpg",
+      "size": "960x720",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "lg-vx8500",
+      "file": "public/images/phones/lg-vx8500/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/7/74/LG_Chocolate_Phone_Closed.jpg",
+      "size": "1087x1440",
+      "replacedRefs": 2
+    }
+  ]
+}

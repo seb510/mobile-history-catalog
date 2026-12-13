@@ -6,7 +6,7 @@ formFactor: candybar
 milestone: Seven years of OS and security updates
 chipset: Google Tensor G3
 os: Android 14
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Google_Pixel_8%2C_shown_in_Shibuya_Stream_2.jpg/960px-Google_Pixel_8%2C_shown_in_Shibuya_Stream_2.jpg
+image: /images/phones/google-pixel-8/commons-main.webp
 imageCredit: Syced, CC0 1.0, Wikimedia Commons
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Google_Pixel_8%2C_shown_in_Shibuya_Stream_2.jpg
 gallery:

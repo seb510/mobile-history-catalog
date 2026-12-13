@@ -3,8 +3,8 @@
   "method": "Offline Ukrainian canonical inventory; attribution presence and local-file decoding, not remote availability or license verification",
   "summary": {
     "models": 190,
-    "localPrimary": 123,
-    "remotePrimary": 67,
+    "localPrimary": 132,
+    "remotePrimary": 58,
     "missingPrimary": [],
     "issues": []
   },
@@ -39,9 +39,9 @@
     },
     {
       "slug": "apple-iphone-17",
-      "primary": "remote",
+      "primary": "local",
       "frames": 1,
-      "remoteFrames": 1,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -67,16 +67,16 @@
     },
     {
       "slug": "apple-iphone",
-      "primary": "remote",
+      "primary": "local",
       "frames": 3,
-      "remoteFrames": 3,
+      "remoteFrames": 2,
       "issues": []
     },
     {
       "slug": "ericsson-t28s",
-      "primary": "remote",
+      "primary": "local",
       "frames": 3,
-      "remoteFrames": 3,
+      "remoteFrames": 2,
       "issues": []
     },
     {
@@ -102,30 +102,30 @@
     },
     {
       "slug": "google-pixel-8",
-      "primary": "remote",
+      "primary": "local",
       "frames": 3,
-      "remoteFrames": 3,
-      "issues": []
-    },
-    {
-      "slug": "google-pixel-9",
-      "primary": "remote",
-      "frames": 2,
       "remoteFrames": 2,
       "issues": []
     },
     {
+      "slug": "google-pixel-9",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 1,
+      "issues": []
+    },
+    {
       "slug": "google-pixel",
-      "primary": "remote",
+      "primary": "local",
       "frames": 3,
-      "remoteFrames": 3,
+      "remoteFrames": 2,
       "issues": []
     },
     {
       "slug": "htc-dream",
-      "primary": "remote",
+      "primary": "local",
       "frames": 3,
-      "remoteFrames": 3,
+      "remoteFrames": 2,
       "issues": []
     },
     {
@@ -144,9 +144,9 @@
     },
     {
       "slug": "huawei-mate-xt",
-      "primary": "remote",
+      "primary": "local",
       "frames": 3,
-      "remoteFrames": 2,
+      "remoteFrames": 1,
       "issues": []
     },
     {
@@ -179,9 +179,9 @@
     },
     {
       "slug": "lg-vx8500",
-      "primary": "remote",
+      "primary": "local",
       "frames": 2,
-      "remoteFrames": 2,
+      "remoteFrames": 1,
       "issues": []
     },
     {

@@ -10,7 +10,7 @@ display:
   type: Actua OLED, 60–120 Hz
 chipset: Google Tensor G4
 ramMb: 12288
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Pixel_9.jpg/960px-Pixel_9.jpg
+image: /images/phones/google-pixel-9/commons-main.webp
 imageCredit: Miyako Fujimiya, CC0 1.0, Wikimedia Commons
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Pixel_9.jpg
 gallery:

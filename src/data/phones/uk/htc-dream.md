@@ -24,7 +24,7 @@ colors: ["Чорний", "Білий"]
 dimensionsMm: "117.7 × 55.7 × 17.1 мм"
 weightGrams: 158
 os: "Android 1.0"
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTC_Dream_%28front_view%29.jpg/960px-HTC_Dream_%28front_view%29.jpg"
+image: "/images/phones/htc-dream/commons-main.webp"
 imageCredit: "Фото: Marcus Sümnick, CC BY 3.0, через Wikimedia Commons"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:HTC_Dream_(front_view).jpg"
 evolutionImage:

@@ -9,7 +9,7 @@ display:
 dimensionsMm: "97 × 50 × 15"
 weightGrams: 83
 network: "GSM 900 / 1800"
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ericsson_T28s_001-01.jpg/960px-Ericsson_T28s_001-01.jpg"
+image: "/images/phones/ericsson-t28s/commons-main.webp"
 imageCredit: "Truls Nord / Swedish National Museum of Science and Technology, CC BY 4.0 (via Wikimedia Commons)"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Ericsson_T28s_001-01.jpg"
 gallery:

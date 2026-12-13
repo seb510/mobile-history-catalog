@@ -4,7 +4,7 @@ model: Pixel
 year: 2016
 formFactor: candybar
 milestone: Початок Pixel і вбудований Google Assistant
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Google_Pixel_White_01.jpg/960px-Google_Pixel_White_01.jpg
+image: /images/phones/google-pixel/commons-main.webp
 evolutionImage:
   image: "/images/phones/google-pixel/pixel-one.jpg"
   alt: "Google Pixel спереду й ззаду"

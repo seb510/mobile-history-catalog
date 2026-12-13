@@ -23,7 +23,7 @@ connectivity:
 os: HarmonyOS 4.2
 dimensionsMm: 156.7 × 219 × 3.6–4.75 mm unfolded
 weightGrams: 298
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Huawei_Mate_XT_Ultimate_Design.jpg/960px-Huawei_Mate_XT_Ultimate_Design.jpg
+image: /images/phones/huawei-mate-xt/commons-main.webp
 imageCredit: メイド理世, CC BY-SA 4.0, Wikimedia Commons
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Huawei_Mate_XT_Ultimate_Design.jpg
 gallery:
