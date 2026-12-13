@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-12-13",
   "method": "Offline Ukrainian canonical inventory; attribution presence and local-file decoding, not remote availability or license verification",
   "summary": {
-    "models": 174,
-    "localPrimary": 106,
+    "models": 180,
+    "localPrimary": 112,
     "remotePrimary": 67,
     "missingPrimary": [
       "huawei-mate-xt-2"
@@ -252,7 +252,7 @@
     {
       "slug": "motorola-razr-ultra-2026",
       "primary": "local",
-      "frames": 1,
+      "frames": 2,
       "remoteFrames": 0,
       "issues": []
     },
@@ -1048,6 +1048,13 @@
       "issues": []
     },
     {
+      "slug": "sony-ericsson-c902",
+      "primary": "local",
+      "frames": 3,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "sony-ericsson-c905",
       "primary": "local",
       "frames": 1,
@@ -1132,6 +1139,13 @@
       "issues": []
     },
     {
+      "slug": "sony-ericsson-satio",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "sony-ericsson-t610",
       "primary": "remote",
       "frames": 3,
@@ -1143,6 +1157,13 @@
       "primary": "remote",
       "frames": 3,
       "remoteFrames": 3,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-w350i",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -1164,6 +1185,13 @@
       "primary": "remote",
       "frames": 2,
       "remoteFrames": 2,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-w705",
+      "primary": "local",
+      "frames": 3,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -1209,6 +1237,13 @@
       "issues": []
     },
     {
+      "slug": "sony-ericsson-xperia-play",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "sony-ericsson-xperia-x1",
       "primary": "local",
       "frames": 1,
@@ -1220,6 +1255,13 @@
       "primary": "remote",
       "frames": 3,
       "remoteFrames": 3,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-z610i",
+      "primary": "local",
+      "frames": 2,
+      "remoteFrames": 0,
       "issues": []
     },
     {
