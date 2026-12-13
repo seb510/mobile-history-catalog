@@ -19,12 +19,12 @@ const phoneSchema = z.object({
     // This is the one spec-adjacent field that's actually worth writing per-locale (it's prose).
     milestone: z.string().optional(),
     priceUsdAtLaunch: z.number().optional(),
-    priceSourceUrl: z.string().url().optional(),
+    priceSourceUrl: z.url().optional(),
     priceContext: z.string().optional(),
     // When this entry was added to the catalog (not the phone's release year) — powers the
     // "Нове" badge for a couple of weeks after curation. Set only on freshly added entries;
     // omit once the badge window has passed rather than leaving a stale date around.
-    dateAdded: z.string().date().optional(),
+    dateAdded: z.iso.date().optional(),
     // Approximate global units sold, in millions — only documented for a handful of genuine
     // best-sellers (3310, RAZR V3, the original iPhone...). Powers the "most popular by sales"
     // section on the homepage; phones without a disclosed figure simply don't appear there.
@@ -75,7 +75,7 @@ const phoneSchema = z.object({
       image: z.string(),
       alt: z.string(),
       imageCredit: z.string(),
-      imageSourceUrl: z.string().url().optional(),
+      imageSourceUrl: z.url().optional(),
     }).optional(),
     gallery: z
       .array(

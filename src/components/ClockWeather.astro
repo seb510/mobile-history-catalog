@@ -3,24 +3,11 @@ import type { Locale } from '../lib/locales';
 
 const { locale } = Astro.props as { locale: Locale };
 const city = { uk: 'Хмельницький', ru: 'Хмельницкий', en: 'Khmelnytskyi' }[locale];
-const label = {
-  uk: 'Місцевий час і погода у Хмельницькому',
-  ru: 'Местное время и погода в Хмельницком',
-  en: 'Local time and weather in Khmelnytskyi',
-}[locale];
 const unavailable = {
   uk: 'Погода недоступна',
   ru: 'Погода недоступна',
   en: 'Weather unavailable',
 }[locale];
-const forecastParams = new URLSearchParams({
-  latitude: '49.4229',
-  longitude: '26.9871',
-  daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',
-  timezone: 'Europe/Kyiv',
-  forecast_days: '3',
-});
-const forecastUrl = `https://open-meteo.com/en/docs?${forecastParams}`;
 ---
 
 <div class="global-info-bar" data-clock-weather data-locale={locale}>
