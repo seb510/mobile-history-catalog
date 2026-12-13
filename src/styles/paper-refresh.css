@@ -127,7 +127,7 @@ html:not([data-design="modern"]) .catalog-timeline [data-year-group] { border-to
   @keyframes paper-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
   @media (hover: hover) and (pointer: fine) {
-    html:not([data-design="modern"]) :is(.editorial-card, .recent-phone):hover :is(.phone-card-media, div:first-child) img { transform: translateY(-3px) scale(1.025); }
+    html:not([data-design="modern"]) :is(.editorial-card, .recent-phone):hover :is(.phone-card-media, div:first-child) img { transform: scale(1.03); }
     html:not([data-design="modern"]) .phone-magazine-nav .control-button:hover { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
     html:not([data-design="modern"]) :is(.favorite-toggle-icon, .phone-video-badge):hover { color: var(--color-orange-500); }
   }
@@ -225,3 +225,26 @@ html:not([data-design="modern"]) .about-identity { background: var(--paper-stage
 
 /* Футер відкривається тією самою мідною рискою, що й рубрики сторінок. */
 html:not([data-design="modern"]) body > footer { border-top: 3px solid var(--color-orange-500); }
+
+/* ── Четвертий прохід (2026-12-13): кабінет «Мої телефони», футер ── */
+
+/* Статистика кабінету як рядок журнальних цифр: без плашок, тонкі розділювачі. */
+html:not([data-design="modern"]) .favorites-stats { gap: 0; border-block: 1px solid var(--paper-rule); }
+html:not([data-design="modern"]) .favorites-stats > div { background: transparent; border: 0; border-radius: 0; padding: .875rem 1rem; }
+html:not([data-design="modern"]) .favorites-stats > div:first-child { padding-inline-start: 0; }
+html:not([data-design="modern"]) .favorites-stats > div + div { border-inline-start: 1px solid var(--paper-rule); }
+html:not([data-design="modern"]) .favorites-stats dd { color: var(--color-orange-500); font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.1; letter-spacing: -.03em; }
+
+/* Акаунт — біла картка з мідною рискою; порожній стан — пунктирна рамка без тла. */
+html:not([data-design="modern"]) .favorites-account { background: var(--paper-stage); border-top: 3px solid var(--color-orange-500); }
+html:not([data-design="modern"]) .favorites-empty { background: transparent; border: 1px dashed var(--color-neutral-700); }
+
+/* Футер: та сама мідна риска, що й над рубриками. */
+html:not([data-design="modern"]) .site-footer.site-footer { border-top: 3px solid var(--color-orange-500); background: transparent; }
+
+/* Сторінка телефону: фотоблок без піщаного тла, таблиця характеристик — легкий реєстр. */
+html:not([data-design="modern"]) .phone-photo-block { background: transparent; }
+html:not([data-design="modern"]) .phone-spec-table :is(th, td) { border-color: var(--paper-rule); }
+html:not([data-design="modern"]) .phone-spec-table th { background: transparent; color: var(--color-neutral-500); }
+html:not([data-design="modern"]) .phone-spec-table tr:nth-child(even) > * { background: color-mix(in srgb, var(--paper-panel) 55%, transparent); }
+html:not([data-design="modern"]) .phone-spec-surface { background: var(--paper-stage); border-color: var(--paper-rule); }

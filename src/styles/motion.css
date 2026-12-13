@@ -31,9 +31,10 @@
   /* Тактильний відгук на натискання кнопок. */
   :where(button, .control-button, .primary-cta, [role="button"]):not(:disabled):active { scale: .97; }
 
-  /* Картки трохи піднімаються під курсором. */
+  /* Картки під курсором не зсуваються (без «стрибків»): змінюються лише лінії й тінь,
+     а фото всередині картки трохи збільшується у своїй рамці. */
   @media (hover: hover) and (pointer: fine) {
-    html:not([data-design="modern"]) :where(.editorial-card, .recent-phone, .update-phone, .platform-link.bg-neutral-900, .brand-index-card):hover { translate: 0 -2px; }
+    :is(a.editorial-card, .editorial-card, .recent-phone, .update-phone, .brand-index-card, .platform-link, .home-topic-nav a, .home-discovery a):hover { translate: none !important; }
   }
 
   /* Діалоги з'являються з легким масштабом. */
