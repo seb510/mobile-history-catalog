@@ -26,4 +26,6 @@ One Touch 155 — представник найпростішого, почат�
 
 Попри скромні характеристики, саме такі моделі забезпечували Alcatel (на той момент — спільному підприємству Alcatel і TCL) масову присутність на бюджетних ринках, де ціна важила більше за функціональність.
 
-Джерела: [Mobosdata — Alcatel One Touch 155 specifications](https://www.mobosdata.com/phone/alcatel-one-touch-155/), [Wikipedia — Alcatel Mobile](https://en.wikipedia.org/wiki/Alcatel_Mobile).
+Огляд Mobile-review (Ельдар Муртазін, 9 лютого 2005 року) показує, яким цей телефон був у руках. Корпус округлий, клавіші — суцільний гумовий блок, а на задній панелі є прозора накладка, під яку можна вкласти власне фото чи вирізку. Монохромний екран зі смарагдовим підсвічуванням вміщує чотири рядки великим шрифтом; автор називає його найчитабельнішим у класі. Контакти зберігалися лише на SIM-картці, для повідомлень були EMS, T9 і SMS-чат, а з розваг — дві гри: «Цеглинки» (варіант Arkanoid) і «Змійка». Виробник обіцяв до 200 годин очікування й до 4,5 години розмови; у мережі МТС у Москві апарат працював близько чотирьох днів. Орієнтовну ціну автор оцінював у 55–60 доларів, а конкурентом називав Motorola C115/C116.
+
+Джерела: [Mobile-review — огляд Alcatel OneTouch 155 (рос.)](https://www.mobile-review.com/review/alcatel-155.shtml), [Mobosdata — Alcatel One Touch 155 specifications](https://www.mobosdata.com/phone/alcatel-one-touch-155/), [Wikipedia — Alcatel Mobile](https://en.wikipedia.org/wiki/Alcatel_Mobile).

@@ -27,6 +27,10 @@ gallery:
     alt: Задній бік Huawei Mate XT Ultimate Design у магазині Huawei в Гуанчжоу
     imageCredit: "Фото: Ghaud Lnegauk, CC0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8A%B1%E5%9F%8E%E5%A4%A7%E9%81%93_HuaCheng_Avenue_GT_Land_%E6%98%A5%E5%BB%A3%E5%A0%B4_Spring_Plaza_mall_shop_Huawei_Store_%E8%8F%AF%E7%82%BA_Mate_XT_%E4%B8%89%E6%91%BA%E6%89%8B%E6%A9%9F_folding_smartphone_tablet_September_2024_R12S_01.jpg
+  - image: /images/phones/huawei-mate-xt/press-render-red.webp
+    alt: Рекламний рендер Huawei Mate XT Ultimate Design у червоному кольорі із золотистою рамкою, складений і розгорнутий
+    caption: "Рекламне зображення Huawei: червоне виконання для Китаю в складеному й повністю розгорнутому вигляді."
+    imageCredit: "Рекламний рендер Huawei (не фото реального екземпляра)"
 ---
 
 Mate XT Ultimate Design розвиває ідею складаного смартфона через три секції екрана й два шарніри. Повністю розкритий пристрій має дисплей діагоналлю 10,2 дюйма. У каталозі 2024 рік стосується початкової китайської моделі, а глобальні матеріали Huawei допомагають пояснити саму конструкцію; регіональні версії не слід змішувати без перевірки.

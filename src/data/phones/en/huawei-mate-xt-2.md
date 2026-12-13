@@ -28,6 +28,9 @@ connectivity:
   - NFC
   - USB-C 3.1 Gen 1
 simType: 2 physical SIMs + eSIM (China; carrier-dependent)
+image: /images/phones/huawei-mate-xt-2/press-render.webp
+imageCredit: "Huawei promotional render (not a photo of a real unit)"
+imageCaption: "Huawei promotional image: the body partly unfolded, with the octagonal camera module on the back and the inner screen on the right."
 ---
 
 Mate XT 2 changes the original Mate XT’s gesture: the outer sections fold inward to protect the large flexible display. A separate cover screen supports closed-phone use.

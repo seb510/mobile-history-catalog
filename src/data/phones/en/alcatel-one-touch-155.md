@@ -26,4 +26,6 @@ The One Touch 155 represents the entry-level tier of the Alcatel One Touch range
 
 Despite its modest specs, phones like this gave Alcatel (at the time a joint venture between Alcatel and TCL) a mass presence in budget markets, where price mattered more than features.
 
-Sources: [Mobosdata — Alcatel One Touch 155 specifications](https://www.mobosdata.com/phone/alcatel-one-touch-155/), [Wikipedia — Alcatel Mobile](https://en.wikipedia.org/wiki/Alcatel_Mobile).
+A Mobile-review test by Eldar Murtazin (9 February 2005, in Russian) shows what the phone was like in the hand. The body is rounded, the keys form a single rubber block, and a clear window on the back cover lets you slip in your own photo or clipping. The monochrome screen with emerald backlighting shows four lines in a large font, which the reviewer called the most readable in its class. Contacts lived only on the SIM card, messaging offered EMS, T9 and SMS chat, and the entertainment was two games: Bricks (an Arkanoid variant) and Snake. Alcatel quoted up to 200 hours on standby and up to 4.5 hours of talk; on the MTS network in Moscow the handset lasted about four days. The reviewer expected a price of around $55–60 and named the Motorola C115/C116 as its rival.
+
+Sources: [Mobile-review — Alcatel OneTouch 155 review (in Russian)](https://www.mobile-review.com/review/alcatel-155.shtml), [Mobosdata — Alcatel One Touch 155 specifications](https://www.mobosdata.com/phone/alcatel-one-touch-155/), [Wikipedia — Alcatel Mobile](https://en.wikipedia.org/wiki/Alcatel_Mobile).

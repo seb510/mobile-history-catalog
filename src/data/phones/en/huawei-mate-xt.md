@@ -31,6 +31,10 @@ gallery:
     alt: Rear of the Huawei Mate XT Ultimate Design in a Huawei shop in Guangzhou
     imageCredit: "Photo: Ghaud Lnegauk, CC0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8A%B1%E5%9F%8E%E5%A4%A7%E9%81%93_HuaCheng_Avenue_GT_Land_%E6%98%A5%E5%BB%A3%E5%A0%B4_Spring_Plaza_mall_shop_Huawei_Store_%E8%8F%AF%E7%82%BA_Mate_XT_%E4%B8%89%E6%91%BA%E6%89%8B%E6%A9%9F_folding_smartphone_tablet_September_2024_R12S_01.jpg
+  - image: /images/phones/huawei-mate-xt/press-render-red.webp
+    alt: Huawei promotional render of the Mate XT Ultimate Design in red with a gold frame, folded and fully unfolded
+    caption: "Huawei promotional image: the red Chinese-market version, shown folded and fully unfolded."
+    imageCredit: "Huawei promotional render (not a photo of a real unit)"
 ---
 
 The Mate XT Ultimate Design develops the foldable smartphone through three screen sections and two hinges. Fully unfolded, its display measures 10.2 inches. The catalogue's 2024 date refers to the original Chinese model; global Huawei materials help explain the construction, but regional versions should not be mixed without checking.
