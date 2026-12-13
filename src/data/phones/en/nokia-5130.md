@@ -7,7 +7,7 @@ formFactor: candybar
 milestone: "A budget XpressMusic candybar with dedicated player keys"
 display: {"sizeInches":2,"resolution":"240 × 320 px"}
 storageMb: 30
-storageExpandable: "microSD, bundled 1 GB card (maximum supported capacity not stated in available sources)"
+storageExpandable: "microSD, 1 GB card in the box"
 camera: {"rear":"2 MP","front":"None"}
 battery: {"mah":1020,"type":"BL-5C","removable":true}
 network: "GSM 850/900/1800/1900"
@@ -32,10 +32,11 @@ gallery:
 os: "Series 40 5th Edition, Feature Pack 1"
 ---
 
-The 5130 XpressMusic is a budget entry in Nokia's music sub-brand: dedicated player keys (play/pause, track skip) sit below the screen, and two built-in loudspeakers let you listen without headphones. It's the same idea as the XpressMusic flagships, just in a plain candybar body with no slider or swivel mechanism.
+The Nokia 5130 XpressMusic went on sale in early 2009 as the most affordable way into the music series. It is a simple Series 40 candybar, but with the same set of music details as the pricier XpressMusic phones.
 
-The rest of the hardware is typical of a 2009 S40 phone: a 2-inch QVGA display, a 2-megapixel camera with no flash, 30 MB of built-in storage with a bundled 1 GB microSD card, a 3.5mm audio jack and microUSB. The removable BL-5C battery is rated at 1020 mAh.
+- **Player keys at hand.** Dedicated play and track keys sit on the body, and a coloured ring around the navigation key underlines the music theme. The player managed up to 21 hours of playback.
+- **Nothing extra.** A 3.5 mm jack, FM radio, Bluetooth 2.0 with A2DP, micro-USB and a 1 GB microSD card in the box. A 2 MP camera without flash, a 2-inch screen and a removable 1020 mAh BL-5C battery.
 
-The maximum supported microSD capacity and the exact Bluetooth profile set reflect the sources available at the time of writing; any other official limits Nokia may have published are not confirmed here.
+The 5130 sold until 2011, when the X2-00 and X2-01 took its place in the range. Don’t confuse it with the later Nokia 5130 NK402.
 
-Sources: [Wikipedia — Nokia 5130](https://en.wikipedia.org/wiki/Nokia_5130), [Phone Scoop — Nokia 5130 XpressMusic](https://www.phonescoop.com/phones/phone.php?p=1935).
+Sources: [GSMArena review of the 5130 XpressMusic, 22.04.2009](https://www.gsmarena.com/nokia_5130_xpressmusic-review-344.php), [Phone Scoop: Nokia 5130 XpressMusic](https://www.phonescoop.com/phones/phone.php?p=1935), [Wikipedia: Nokia 5130](https://en.wikipedia.org/wiki/Nokia_5130).

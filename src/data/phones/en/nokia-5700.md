@@ -49,6 +49,10 @@ gallery:
     caption: Rear view of Nokia 5700 XpressMusic.
     imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
     imageSourceUrl: https://www.mobilephonemuseum.com/phone-detail/nokia-5700-xpressmusic
+  - image: "/images/phones/nokia-5700/swivel-white.webp"
+    alt: "A Nokia 5700 with the lower section rotated."
+    imageCredit: "Photo provided by the archive owner (source not stated)"
+    caption: "The lower section rotated, with the music keys on one side and the camera on the other; the phone in white and red."
 milestone: A twisting keypad switches between music, camera and calls
 storageExpandable: microSD, up to 2 GB
 camera:
@@ -58,7 +62,6 @@ charging: Wired, Nokia charging connector
 network: GSM 850/900/1800/1900, WCDMA 2100 (3G)
 simType: Mini-SIM
 ---
-
 Nokia announced the 5700 on 29 March 2007, targeting Q2 availability at about €350 before taxes and subsidies.
 
 - **The rotating module.** 5700 XpressMusic developed the Nokia 3250 concept: its lower module rotated to expose numeric or music controls and change the camera direction. The mechanism was part of the interface. It described four twist-selected modes: music player, camera, video call and smartphone. Rotating the hardware physically changed the task.

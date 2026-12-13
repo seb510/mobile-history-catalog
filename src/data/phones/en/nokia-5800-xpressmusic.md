@@ -44,8 +44,12 @@ gallery:
     alt: Rear of the Nokia 5800 XpressMusic
     imageCredit: "Photo: puatron, CC BY 2.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_5800_XpressMusic_back.jpg
+  - image: "/images/phones/nokia-5800-xpressmusic/museum-side.webp"
+    alt: "A Nokia 5800 XpressMusic from the side."
+    imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
+    imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/nokia-5800-xpressmusic"
+    caption: "The side edge with the volume, lock and camera keys."
 ---
-
 On 2 October 2008, Nokia introduced the 5800 XpressMusic as a mass-market music phone. Its touchscreen joined familiar Nokia features: stereo speakers, a Carl Zeiss camera and expandable memory. It was a key step towards touch-operated S60, rather than Nokia's first touchscreen device of any kind.
 
 - **Several ways to touch.** The resistive screen accepted a finger, stylus or the included plectrum. Media Bar opened music, photographs, video and the internet; Contacts Bar gathered four important people with their messages and events.

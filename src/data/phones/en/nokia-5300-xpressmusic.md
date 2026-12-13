@@ -25,7 +25,7 @@ os: Series 40 3rd Edition, Feature Pack 2
 dimensionsMm: 92.4 × 48.2 × 20.7
 weightGrams: 106.5
 colors: ["Red", "Grey"]
-image: https://upload.wikimedia.org/wikipedia/commons/5/57/20090109_-_Nokia_5300_-_01.jpg
+image: /images/phones/nokia-5300-xpressmusic/commons-main.webp
 imageCredit: "Photo: Diego Salatino · CC BY-SA 4.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:20090109_-_Nokia_5300_-_01.jpg
 imageCaption: Nokia 5300 XpressMusic with the slider open.
@@ -35,10 +35,22 @@ gallery:
     imageCredit: "Photo: Alessandro Antonelli · public domain · Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Grey_Nokia_5300_closed.JPG
     caption: The handset with its slider closed.
+  - image: "/images/phones/nokia-5300-xpressmusic/music-player.webp"
+    alt: "A Nokia 5300 XpressMusic from the front with the music player running."
+    imageCredit: "Photo: Alessandro Antonelli · public domain · Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Nokia_5300_music_player_-_it.jpg"
+    caption: "The music player on screen; the body carries the TIM operator logo and the interface is in Italian."
+  - image: "/images/phones/nokia-5300-xpressmusic/back.webp"
+    alt: "The back of a grey Nokia 5300."
+    imageCredit: "Photo: Alessandro Antonelli · public domain · Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Nokia_5300_-_back.jpg"
+    caption: "The back cover with the camera and the loudspeaker grille."
 ---
+Nokia announced the 5300 XpressMusic on 26 September 2006 alongside the 5200, and it went on sale at the end of that year. It was one of the first XpressMusic phones: a slider in which music has its own buttons on the body.
 
-The Nokia 5300 XpressMusic paired a slider with music controls on the side. The sliding keypad served calls and text entry, while the music keys remained accessible without opening the body.
+- **Music keys on the sides.** Play, pause and track skip sit on the side edges, so you can control the player and radio without sliding the phone open or opening a menu.
+- **Sound first.** A loud speaker on the back, a stereo headset and Bluetooth A2DP for wireless headphones. The camera is modest at 1.3 MP, and storage expands with a microSD card of up to 2 GB.
 
-Announced in September 2006, the 5300 should not be confused with the Nokia 5200. Their silhouettes were similar, but the 5300 had its own trim and belonged to the XpressMusic line.
+Its white panels with coloured accents make the 5300 easy to recognise. Don’t confuse it with the Nokia 5200: the silhouette is similar, but the 5200 is simpler and was not part of XpressMusic. In the US, T-Mobile sold the phone from 1 March 2007.
 
-[Archived Nokia Asia page](https://web.archive.org/web/20061211120649/http://www.nokia-asia.com/nokia/0,,96559,00.html) · [Specifications and history](https://en.wikipedia.org/wiki/Nokia_5300).
+Sources: [Mobile Gazette on the 5300 and 5200 announcement](https://www.mobilegazette.com/nokia-5300-5200-06x09x27.htm), [archived Nokia Asia page](https://web.archive.org/web/20061211120649/http://www.nokia-asia.com/nokia/0,,96559,00.html), [Wikipedia: Nokia 5300](https://en.wikipedia.org/wiki/Nokia_5300).

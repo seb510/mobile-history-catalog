@@ -37,8 +37,12 @@ gallery:
     alt: Задня сторона Nokia 5800 XpressMusic
     imageCredit: "Фото: puatron, CC BY 2.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_5800_XpressMusic_back.jpg
+  - image: "/images/phones/nokia-5800-xpressmusic/museum-side.webp"
+    alt: "Nokia 5800 XpressMusic збоку."
+    imageCredit: "Фото: Mobile Phone Museum · mobilephonemuseum.com"
+    imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/nokia-5800-xpressmusic"
+    caption: "Бічна грань із клавішами гучності, блокування й камери."
 ---
-
 2 жовтня 2008 року Nokia представила 5800 XpressMusic як музичний телефон для масового ринку. Сенсорний екран тут поєднувався зі знайомими можливостями Nokia: стереодинаміками, камерою Carl Zeiss та розширенням пам’яті. Це був один із ключових кроків компанії до сенсорної версії S60, а не перший сенсорний апарат Nokia взагалі.
 
 Спосіб керування відрізнявся від iPhone: резистивний екран приймав натискання пальцем, стилусом і навіть комплектним медіатором. Media Bar відкривав музику, фото, відео й інтернет, а Contacts Bar дозволяв винести чотирьох важливих людей та пов’язані з ними повідомлення й події. Так Nokia намагалася пристосувати знайомі дії до нової поверхні керування.

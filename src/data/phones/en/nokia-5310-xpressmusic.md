@@ -34,10 +34,27 @@ gallery:
     imageCredit: "Photo: Yo-ho-ho UA · public domain · Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:NOKIA5310UKR.jpg
     caption: Another photograph of the original 5310 XpressMusic.
+  - image: "/images/phones/nokia-5310-xpressmusic/menu.webp"
+    alt: "A red and black Nokia 5310 with the screen on."
+    imageCredit: "Photo: Wogone · public domain · Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Nokia_5310_front.jpg"
+    caption: "The screen on with the standard menu; the display shows the T-Mobile network."
+  - image: "/images/phones/nokia-5310-xpressmusic/museum-back.webp"
+    alt: "The back of a Nokia 5310 XpressMusic."
+    imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
+    imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/nokia-5310-xpressmusic"
+    caption: "The back cover with the 2 MP camera and a red Nokia logo."
+  - image: "/images/phones/nokia-5310-xpressmusic/museum-side.webp"
+    alt: "A Nokia 5310 XpressMusic from the side."
+    imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
+    imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/nokia-5310-xpressmusic"
+    caption: "The side edge with the player keys, showing how thin the body is."
 ---
+Nokia unveiled the 5310 XpressMusic in London on 29 August 2007, alongside the 5610 slider, and sales began in October. The big idea was a music phone thinner than a centimetre.
 
-The Nokia 5310 XpressMusic put music controls on the body: dedicated keys, an audio chip and a 3.5 mm jack complemented its slim candybar shape. Unlike the 5300 slider, the music experience did not change the phone’s form.
+- **9.9 mm and 70 g.** At launch the 5310 was one of the few phones under 1 cm thick and one of the lightest Nokia had made. The body never changed shape: no slider and no swivel.
+- **Music on the body.** A dedicated audio chip, three player keys on the left edge and a standard 3.5 mm jack. The keys launched the player from almost anywhere in the menus, even while typing a text. FM radio worked through the bundled headset.
 
-Colour accents marked it as part of the XpressMusic range, while a microSD card held a personal music collection. This is the 2007 model, not the later revivals with the same name.
+The coloured trim (blue, red, purple, pink, orange, silver or black) was paired with a grey, black or white body. This is the 2007 model; HMD released namesake remakes with different hardware in 2020 and 2024.
 
-[Archived Nokia Developer specification](https://web.archive.org/web/20080119201141/http://www.forum.nokia.com/devices/5310_XpressMusic) · [Nokia product page](https://web.archive.org/web/20071028013827/http://europe.nokia.com/A4515079).
+Sources: [TechCrunch on the 5310 announcement, 29.08.2007](https://techcrunch.com/2007/08/29/nokia-5310-xpressmusic-ups-the-ante/), [archived Nokia Developer specifications](https://web.archive.org/web/20080119201141/http://www.forum.nokia.com/devices/5310_XpressMusic), [Wikipedia: Nokia 5310](https://en.wikipedia.org/wiki/Nokia_5310).

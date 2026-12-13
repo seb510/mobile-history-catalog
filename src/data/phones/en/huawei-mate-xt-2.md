@@ -31,8 +31,12 @@ simType: 2 physical SIMs + eSIM (China; carrier-dependent)
 image: /images/phones/huawei-mate-xt-2/press-render.webp
 imageCredit: "Huawei promotional render (not a photo of a real unit)"
 imageCaption: "Huawei promotional image: the body partly unfolded, with the octagonal camera module on the back and the inner screen on the right."
+gallery:
+  - image: "/images/phones/huawei-mate-xt-2/unfolded-in-hand.webp"
+    alt: "A Huawei Mate XT 2 fully unfolded in hand."
+    imageCredit: "Photo provided by the archive owner (source not stated)"
+    caption: "The triple screen unfolded into a tablet in hand. The archive owner provided it as a Mate XT 2; from the outside it is hard to tell apart from the first-generation Mate XT."
 ---
-
 Mate XT 2 changes the original Mate XT’s gesture: the outer sections fold inward to protect the large flexible display. A separate cover screen supports closed-phone use.
 
 Chinese sales began on 12 September 2026. Specifications describe the base 16/256 GB version with the standard 1–90 Hz inner display. The Privacy Display version has different specifications, including 1–120 Hz, and is not mixed into this portrait. Battery capacity is the typical 5600 mAh.

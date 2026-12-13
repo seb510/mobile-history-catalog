@@ -8,6 +8,30 @@ export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: s
    id: '4CsFuTx9o1c', author: 'Giedphoto Nokia', label: 'NOKIA · 5140', demonstration: true,
    description: { uk: 'Усі вбудовані мелодії Nokia 5140.', en: 'All the built-in ringtones of the Nokia 5140.' },
  },
+ 'nokia-5610-xpressmusic': {
+   id: 'uzAEzNFOuWs', author: 'PhoneArena', label: 'NOKIA · 5610 XPRESSMUSIC', year: 2007,
+   description: { uk: 'Огляд PhoneArena часів виходу: музичний повзунок, камера й плеєр.', en: 'PhoneArena’s launch-era review: the music slider, camera and player.' },
+ },
+ 'nokia-5730-xpressmusic': {
+   id: 'qs4zll25hxc', author: 'PhoneArena', label: 'NOKIA · 5730 XPRESSMUSIC', year: 2009,
+   description: { uk: 'Огляд PhoneArena 2009 року: висувна QWERTY і музичні клавіші.', en: 'PhoneArena’s 2009 review: the slide-out QWERTY and music keys.' },
+ },
+ 'nokia-5330-mobile-tv-edition': {
+   id: 'SXJWpzAA00I', author: 'Mobile Gazette', label: 'NOKIA · 5330 MOBILE TV EDITION', year: 2009,
+   description: { uk: 'Знайомство Mobile Gazette з 5330 Mobile TV Edition часів виходу.', en: 'Mobile Gazette’s look at the 5330 Mobile TV Edition from its launch period.' },
+ },
+ 'nokia-5320-xpressmusic': {
+   id: '94pKy0y0kiY', author: 'PhoneArena', label: 'NOKIA · 5320 XPRESSMUSIC', year: 2008,
+   description: { uk: 'Огляд PhoneArena 2008 року: музичні та ігрові клавіші, звук і S60.', en: 'PhoneArena’s 2008 review: the music and gaming keys, the sound and S60.' },
+ },
+ 'nokia-5220-xpressmusic': {
+   id: 'XvoS9YMC4-M', author: 'Nokia Phones Collection', label: 'NOKIA · 5220 XPRESSMUSIC', retrospective: true,
+   description: { uk: 'Розпакування 5220 з усіма оригінальними аксесуарами й огляд корпусу.', en: 'Unboxing the 5220 with all its original accessories and a look at the body.' },
+ },
+ 'nokia-5630-xpressmusic': {
+   id: '_kYcyvwUYkE', author: 'PhoneArena', label: 'NOKIA · 5630 XPRESSMUSIC', year: 2009,
+   description: { uk: 'Огляд PhoneArena 2009 року: тонкий корпус, звук, камера та S60.', en: 'PhoneArena’s 2009 review: the slim body, the sound, the camera and S60.' },
+ },
  'nokia-6131': {
    id: 'Dc9sw_uc3PA', author: 'PhoneArena', label: 'NOKIA · 6131', year: 2006,
    description: { uk: 'Огляд PhoneArena часів виходу 6131.', en: 'PhoneArena’s review from the 6131’s launch period.' },
