@@ -29,6 +29,7 @@ const videoLabel = `${PHONE_VIDEO_LABELS[locale].badge} · YouTube`;
 const modelName = data.model.startsWith(`${data.brand} `) ? data.model : `${data.brand} ${data.model}`;
 const isNew = isRecentlyAdded(data.dateAdded);
 const showcaseRows = showcase ? buildSpecGroups(data, strings).flatMap(group => group.rows).filter(([label]) => new Set<string>([strings.specs.formFactor, strings.specs.display, strings.specs.weight]).has(label)) : [];
+const cardFacts = templateCard ? [] : [data.formFactor ? strings.formFactors[data.formFactor] : null, data.weightGrams ? `${data.weightGrams} ${locale === 'en' ? 'g' : 'г'}` : null].filter(Boolean);
 const showcaseAction = {uk:'Роздивитися модель',ru:'Рассмотреть модель',en:'Explore the model'}[locale];
 const hasPrice = data.priceUsdAtLaunch != null && data.priceSourceUrl;
 const priceTooltipText = hasPrice
@@ -95,6 +96,7 @@ const searchKey = `${data.brand} ${data.model}`.toLowerCase();
     <div class:list={['flex flex-1 flex-col gap-1', priceTooltipText && !showcase ? 'justify-end' : 'justify-center']}>
       <p class="editorial-kicker flex items-baseline justify-between gap-2 text-neutral-500"><span>{data.brand}</span><span class="tabular-nums">{data.year}</span></p>
       <p class="card-title mt-1 text-xl font-extrabold leading-tight tracking-tight"><a class="phone-card-link" data-phone-card-link aria-label={modelName} href={localePath(locale, `/phones/${slug}/`)}>{data.model}</a></p>
+      {cardFacts.length > 0 && <p class="phone-card-facts">{cardFacts.join(' · ')}</p>}
       {(data.milestone || templateCard) && (
         <p class:list={['mt-1 border-l-2 border-orange-500/60 py-0.5 pl-2 text-sm text-neutral-400', priceTooltipText && !showcase && 'phone-card-price-note']}>
           <span class="line-clamp-2">{data.milestone}</span>
