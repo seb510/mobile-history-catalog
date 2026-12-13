@@ -5,6 +5,11 @@ export const UPDATES_COPY = {
 } as const;
 // Curated public changelog. Add completed changes only; no speculative release dates.
 export const UPDATES = [{
+  date: "2026-12-13", phones: [], changes: {
+    uk: ["Тепер головне зображення є в усіх моделей архіву: Huawei Mate XT 2 отримав рекламний рендер Huawei з чесним підписом. У галереї першого Mate XT поруч із чорним корпусом з’явилося червоне виконання.", "Історію Alcatel One Touch 155 доповнено подробицями з огляду Mobile-review 2005 року: смарагдове підсвічування, гумова клавіатура, прозора накладка для фото на задній кришці й дві вбудовані гри."],
+    en: ["Every model in the archive now has a main image: the Huawei Mate XT 2 gained a clearly labelled Huawei promotional render. The original Mate XT gallery now shows the red finish next to the black one.", "The Alcatel One Touch 155 story gained details from a 2005 Mobile-review test: emerald backlighting, a rubber keypad, a clear photo window on the back cover and two built-in games."]
+  }
+}, {
   date: "2026-11-28", phones: [], changes: {
     uk: ["«Еволюцію телефонів» тепер можна відкрити й з каталогу: там вона показує всі моделі архіву по черзі. Вікно має один спосіб перегляду, а пояснення «Інновація року» стоїть поруч з історією моделі."],
     en: ["“Phone evolution” now opens from the catalogue too, where it steps through every model in the archive. The window has a single view, and the “Innovation of the year” note sits next to each model’s story."]
