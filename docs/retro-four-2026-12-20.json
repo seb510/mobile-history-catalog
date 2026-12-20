@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-20",
+  "note": "WebP quality 90, fitted within 1440 px without upscaling, cropping, retouching or AI. Museum photos are used under the permission recorded in mobile-phone-museum-permission.md. Videos checked via YouTube oEmbed (HTTP 200) on 2026-12-20.",
+  "images": [
+    {
+      "slug": "nokia-8210",
+      "file": "public/images/phones/nokia-8210/light-cover.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_8210_in_light_cover.jpg",
+      "commonsFile": "Nokia 8210 in light cover.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "krystof.k & nmuseum",
+      "originalSize": "1920x1080"
+    },
+    {
+      "slug": "nokia-8210",
+      "file": "public/images/phones/nokia-8210/orange-8210e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_8210.jpg",
+      "commonsFile": "Nokia 8210.jpg",
+      "license": "Public domain",
+      "author": "TEL0000",
+      "originalSize": "559x570"
+    },
+    {
+      "slug": "nokia-8210",
+      "file": "public/images/phones/nokia-8210/battery-bay.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_8210_ty%C5%82_.jpg",
+      "commonsFile": "Nokia 8210 tył .jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Szafir20",
+      "originalSize": "3030x2570"
+    },
+    {
+      "slug": "nokia-9210-communicator",
+      "file": "public/images/phones/nokia-9210-communicator/open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:9210-o.JPG",
+      "commonsFile": "9210-o.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Loui (de.wikipedia)",
+      "originalSize": "2304x1728"
+    },
+    {
+      "slug": "nokia-9210-communicator",
+      "file": "public/images/phones/nokia-9210-communicator/closed.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:9210.JPG",
+      "commonsFile": "9210.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Loui (de.wikipedia)",
+      "originalSize": "2304x1728"
+    },
+    {
+      "slug": "nokia-9210-communicator",
+      "file": "public/images/phones/nokia-9210-communicator/office-menu.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_9210.jpg",
+      "commonsFile": "Nokia 9210.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "J-P Kärnä",
+      "originalSize": "778x553"
+    },
+    {
+      "slug": "motorola-v70",
+      "file": "public/images/phones/motorola-v70/museum-open.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-v70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/041664f6-3c2f-4326-9407-3e29a17b6d8e_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "motorola-v70",
+      "file": "public/images/phones/motorola-v70/museum-closed.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-v70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/5a035545-b57d-4cc8-afa3-2c570c8402cf_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "motorola-v70",
+      "file": "public/images/phones/motorola-v70/museum-turned.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-v70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/8ef754d8-2797-40bf-9d91-eba6ede0ddf5_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "655x600"
+    },
+    {
+      "slug": "motorola-v70",
+      "file": "public/images/phones/motorola-v70/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-v70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/8871357c-a48b-473a-847b-5422db8c8458_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "sony-ericsson-z600",
+      "file": "public/images/phones/sony-ericsson-z600/open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Z600_-_Front_(Open).jpg",
+      "commonsFile": "Sony Ericsson Z600 - Front (Open).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "1920x2563"
+    },
+    {
+      "slug": "sony-ericsson-z600",
+      "file": "public/images/phones/sony-ericsson-z600/closed.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Z600_(Night)_-_Front_(Closed).jpg",
+      "commonsFile": "Sony Ericsson Z600 (Night) - Front (Closed).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "1920x2563"
+    },
+    {
+      "slug": "sony-ericsson-z600",
+      "file": "public/images/phones/sony-ericsson-z600/back.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Z600_(Night)_-_Back.jpg",
+      "commonsFile": "Sony Ericsson Z600 (Night) - Back.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "1920x2563"
+    },
+    {
+      "slug": "sony-ericsson-z600",
+      "file": "public/images/phones/sony-ericsson-z600/side.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Z600_(Night)_-_Left.jpg",
+      "commonsFile": "Sony Ericsson Z600 (Night) - Left.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Beamish4",
+      "originalSize": "1920x1439"
+    }
+  ],
+  "videos": [
+    {
+      "slug": "nokia-8210",
+      "url": "https://www.youtube.com/watch?v=VScE3LfIvCs",
+      "author": "Vintage Mobile Phone Reviews"
+    },
+    {
+      "slug": "nokia-9210-communicator",
+      "url": "https://www.youtube.com/watch?v=m-1j87FiJ6w",
+      "author": "Mobile Memories"
+    },
+    {
+      "slug": "motorola-v70",
+      "url": "https://www.youtube.com/watch?v=hB5oJlQmYhM",
+      "author": "Retro Mobile"
+    },
+    {
+      "slug": "sony-ericsson-z600",
+      "url": "https://www.youtube.com/watch?v=3wt8_IYNMBg",
+      "author": "Mobile Memories"
+    }
+  ],
+  "unconfirmed": [
+    "nokia-8210: announcement day differs between sources (7 or 8 October 1999); the gallery frame marked 8210e shows an Orange-branded unit",
+    "motorola-v70: phone book capacity differs (155 or 500 entries) and is left out; 700 mAh is an accessory battery; announcement is given as November 2001 (Mobile-review) or 14 February 2002 (Mobile Phone Museum), sales began in 2002",
+    "sony-ericsson-z600: the user memory figure (1.5 MB) appears only in GSMArena and is left out; photos were taken from 1920 px Commons renditions of 4064 × 5424 originals"
+  ]
+}
