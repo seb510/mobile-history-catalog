@@ -728,6 +728,7 @@ html[data-design="modern"] .global-info-bar {
 }
 html[data-design="modern"] .global-info-bar > div {
   width:max-content;
+  max-width:100%;
   margin:0 0 0 auto;
   border:1px solid var(--modern-line);
   border-top:0;
