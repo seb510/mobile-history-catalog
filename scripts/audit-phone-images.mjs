@@ -5,7 +5,7 @@ import sharp from 'sharp';
 
 // Offline inventory: remote URLs are counted, not treated as verified downloads.
 // Personal-archive, owner-provided and official press-render credits have no external
-// page to link to by design (see CLAUDE.md); only credits that name an external source
+// page to link to by design (see AGENTS.md); only credits that name an external source
 // (Wikimedia Commons, Mobile Phone Museum) are expected to carry an imageSourceUrl.
 const EXTERNAL_SOURCE_CREDIT = /wikimedia commons|mobile phone museum/i;
 const records = [];

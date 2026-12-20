@@ -74,7 +74,7 @@ Cloudflare Workers роздає статичний `dist/` без Astro Cloudfla
 
 **Push і deploy виконує власник. Агент комітить лише за прямим запитом.**
 
-Документація: [покажчик](docs/README.md), [дизайн-система](docs/design-system.md), [SEO](docs/seo.md), [покриття контенту](docs/content-coverage.md). Інструкції роботи агентів — `AGENTS.md` та `CLAUDE.md`.
+Документація: [покажчик](docs/README.md), [дизайн-система](docs/design-system.md), [SEO](docs/seo.md), [покриття контенту](docs/content-coverage.md). Інструкції роботи агентів — `AGENTS.md` (`CLAUDE.md` лише підключає його), архів рішень — `docs/history.md`.
 
 Аудіоприклади запуску розміщено на окремих сторінках брендів. Поруч вказано конкретний запис, авторство, джерело й умови використання. [Аудіоджерела](docs/audio-implementation.md)
 
