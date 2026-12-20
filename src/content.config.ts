@@ -113,7 +113,7 @@ const brands = defineCollection({
     name: z.string(),
     founded: z.number().int().optional(),
     country: z.string().optional(),
-    // Wordmark logo — same Wikimedia Commons sourcing rules as phone `image` (see CLAUDE.md):
+    // Wordmark logo — same Wikimedia Commons sourcing rules as phone `image` (see AGENTS.md):
     // only freely-licensed files (PD-textlogo / public domain), never a non-free/fair-use-only
     // asset. Omit if no suitable free logo exists — the page falls back to a styled text badge.
     logo: z.string().optional(),
