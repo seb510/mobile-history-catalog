@@ -728,6 +728,7 @@ html[data-design="modern"] .global-info-bar {
 }
 html[data-design="modern"] .global-info-bar > div {
   width:max-content;
+  max-width:100%;
   margin:0 0 0 auto;
   border:1px solid var(--modern-line);
   border-top:0;
@@ -765,9 +766,14 @@ html[data-design="modern"] .mobile-menu-panel .mobile-settings-label { color:#9f
   html[data-design="modern"] .header-brand-line { display:none; }
 }
 @media (max-width:1023px) {
-  html[data-design="modern"] .header-brand { border:0; padding-inline-end:0; }
+  html[data-design="modern"] .header-brand { flex:0 1 auto; border:0; padding-inline-end:0; }
   html[data-design="modern"] .header-actions { gap:.625rem; }
   html[data-design="modern"] .global-info-bar { padding-inline:.5rem; }
+}
+/* Wider fallback fonts must not push the menu button off narrow screens. */
+@media (max-width:359px) {
+  html[data-design="modern"] .header-brand { gap:.5rem; }
+  html[data-design="modern"] .header-actions { gap:.25rem; }
 }
 
 /* Different silhouettes separate model cards, brand cards, and year chapters. */

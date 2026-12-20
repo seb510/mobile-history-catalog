@@ -52,7 +52,10 @@ try {
       assert.equal(await page.locator('[data-phone-card]').count(), 1);
       assert.equal(await page.locator('[data-favorite-toggle]').getAttribute('aria-pressed'), 'true');
       assert.equal(await page.locator('[data-card-video]').isVisible(), true);
-      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      // Name the elements past the right edge, since fonts differ between systems.
+      assert.deepEqual(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth ? [] : [...document.querySelectorAll('body *')]
+        .filter(el => el.getBoundingClientRect().right > innerWidth + 0.5)
+        .map(el => `${el.localName}.${el.getAttribute('class') ?? ''} ${Math.round(el.getBoundingClientRect().right)}px`)), []);
 
       await page.locator('[data-card-video]').click();
       await page.locator('#card-video-dialog[open]').waitFor();
@@ -78,19 +81,25 @@ try {
       assert.equal(params.get('a'), first.split('/').at(-2));
       assert.equal(params.get('b'), (await frame.locator('.scene-links a[href*="/phones/"]').getAttribute('href')).split('/').at(-2));
       if (width === 320) {
-        await page.locator('#phone-evolution [data-view="classic"]').click();
         await page.setViewportSize({ width, height: 568 });
         for (let year = 1997; year <= 2026; year++) {
           await page.locator('[data-evolution-years]').getByRole('button', { name: String(year), exact: true }).click();
           const active = page.locator(`[data-evolution-frame][data-active][data-announcement^="${year}"]`);
           await active.waitFor();
           const description = await active.locator('.description').boundingBox();
-          const links = await active.locator('.scene-links').boundingBox();
           const art = await active.locator('.artwork').boundingBox();
           const controls = await page.locator('[data-evolution-controls]').boundingBox();
           assert.ok(art.height > 0 && art.y + art.height <= description.y, String(year));
-          assert.ok(description.y + description.height <= links.y + 1 && links.y + links.height <= controls.y + 1, String(year));
-          assert.ok(controls.y + controls.height <= 569 && links.x + links.width <= 321, String(year));
+          // The story scrolls on small screens; its links must be reachable above the year controls.
+          const story = active.locator('.story');
+          const panel = await story.boundingBox();
+          assert.ok(panel.y + panel.height <= controls.y + 1 && controls.y + controls.height <= 569, String(year));
+          await story.hover();
+          await page.mouse.wheel(0, 2000);
+          await page.waitForFunction(el => el.scrollTop + el.clientHeight >= el.scrollHeight - 1, await story.elementHandle());
+          const links = await active.locator('.scene-links').boundingBox();
+          assert.ok(links.y >= panel.y - 1 && links.y + links.height <= controls.y + 1, String(year));
+          assert.ok(links.x >= 0 && links.x + links.width <= 321, String(year));
         }
       }
       await page.keyboard.press('Escape');

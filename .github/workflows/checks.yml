@@ -1,0 +1,39 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Locale audit
+        run: npm run audit:locales
+      - name: Photo and attribution audit
+        run: node scripts/audit-phone-images.mjs
+      - name: Feedback API tests
+        run: npm run test:feedback
+      - name: Types and build
+        run: npm run build
+      - name: SEO audit
+        run: npm run audit:seo
+      - name: UI smoke test
+        run: npm run test:ui

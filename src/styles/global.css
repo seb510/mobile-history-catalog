@@ -85,7 +85,11 @@
 .weather-temp { color: var(--color-neutral-200); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .weather-city { overflow: hidden; max-width: 8rem; text-overflow: ellipsis; white-space: nowrap; }
 .weather-credit { color: var(--color-neutral-500); font-size: .625rem; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
-.weather-unavailable { color: var(--color-neutral-500); white-space: nowrap; }
+.weather-unavailable { overflow: hidden; min-width: 0; color: var(--color-neutral-500); text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 479px) {
+  .clock-main { flex: none; }
+  .weather-city:has(+ .weather-unavailable:not([hidden])) { display: none; }
+}
 .weather-unavailable[hidden], [data-weather-value][hidden] { display: none; }
 .header-actions { display: flex; flex: none; align-items: center; gap: .25rem; }
 .global-search { display: flex; flex: none; }
