@@ -107,7 +107,8 @@ html:not([data-design="modern"]) :is(.favorite-toggle-icon, .phone-video-badge) 
   background: color-mix(in srgb, var(--paper-stage) 88%, transparent);
   color: var(--color-neutral-400);
 }
-html:not([data-design="modern"]) .favorite-toggle-icon[aria-pressed="true"] { color: var(--color-orange-500); }
+/* Позначена модель: білий знак на суцільному мідному тлі, щоб вони не зливалися. */
+html:not([data-design="modern"]) .favorite-toggle-icon[aria-pressed="true"] { background: var(--accent-solid); color: #fff; }
 
 /* ── Подача: роки каталогу як журнальні рубрики ── */
 html:not([data-design="modern"]) [data-year-heading] { border-bottom: 0; padding-bottom: 0; margin-bottom: 1rem; }
@@ -131,7 +132,7 @@ html:not([data-design="modern"]) .catalog-timeline [data-year-group] { border-to
   @media (hover: hover) and (pointer: fine) {
     html:not([data-design="modern"]) :is(.editorial-card:hover .phone-card-media, .recent-phone:hover > div:first-child, .home-cover-feature:hover .home-cover-media) img { transform: translateZ(0) scale(1.025); }
     html:not([data-design="modern"]) .phone-magazine-nav .control-button:hover { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
-    html:not([data-design="modern"]) :is(.favorite-toggle-icon, .phone-video-badge):hover { color: var(--color-orange-500); }
+    html:not([data-design="modern"]) :is(.favorite-toggle-icon:not([aria-pressed="true"]), .phone-video-badge):hover { color: var(--color-orange-500); }
   }
 }
 
