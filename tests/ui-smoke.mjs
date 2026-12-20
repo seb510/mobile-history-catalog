@@ -52,7 +52,10 @@ try {
       assert.equal(await page.locator('[data-phone-card]').count(), 1);
       assert.equal(await page.locator('[data-favorite-toggle]').getAttribute('aria-pressed'), 'true');
       assert.equal(await page.locator('[data-card-video]').isVisible(), true);
-      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      // Name the elements past the right edge, since fonts differ between systems.
+      assert.deepEqual(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth ? [] : [...document.querySelectorAll('body *')]
+        .filter(el => el.getBoundingClientRect().right > innerWidth + 0.5)
+        .map(el => `${el.localName}.${el.getAttribute('class') ?? ''} ${Math.round(el.getBoundingClientRect().right)}px`)), []);
 
       await page.locator('[data-card-video]').click();
       await page.locator('#card-video-dialog[open]').waitFor();
