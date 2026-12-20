@@ -128,3 +128,7 @@ The following locally converted assets use the reported project permission. Thei
 | | `siemens-xelibri-8/museum-detail.webp` | https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/32e188df-fb55-4e49-ab3e-0ece1a792c92_large.png |
 
 The Xelibri 8 `museum-detail.webp` match is the narrow gold handset shown in the museum gallery; the unrelated product-grid image (`64a9e229-f554-407d-b6a3-c337b51c94d1`) was not used. Likewise, Nokia 8600 Luna's detail frame is the open handset (`f818a879-96a4-4283-8661-11a4cb3435b0`); the side profile (`6e86602c-2e33-40ce-a766-8fd98166db5f`) was not used. WebP conversions preserve the supplied source images without cropping, retouching or AI processing. The museum page remains the source link for every frame.
+
+## Motorola V70
+
+Source page: <https://www.mobilephonemuseum.com/phone-detail/motorola-v70>. Four views, added 2026-12-20 as quality-90 WebP without resizing, cropping, retouching or AI. Original image URLs and sizes are in [retro-four-2026-12-20.json](retro-four-2026-12-20.json).

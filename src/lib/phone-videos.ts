@@ -1,5 +1,21 @@
 import type { Localized } from './locales';
 export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: string; year?: number; retrospective?: boolean; demonstration?: boolean; promo?: boolean; walkthrough?: boolean; description: Localized<string> }> = {
+ 'nokia-8210': {
+   id: 'VScE3LfIvCs', author: 'Vintage Mobile Phone Reviews', label: 'NOKIA · 8210', retrospective: true,
+   description: { uk: 'Огляд Nokia 8210 1999 року, знятий 2020-го. Мова відео — англійська.', en: 'A 2020 look back at the 1999 Nokia 8210.' },
+ },
+ 'nokia-9210-communicator': {
+   id: 'm-1j87FiJ6w', author: 'Mobile Memories', label: 'NOKIA · 9210 COMMUNICATOR', retrospective: true,
+   description: { uk: 'Повний комплект 9210: аксесуари, меню, налаштування, програми та ігри.', en: 'A complete 9210 set: accessories, menus, settings, apps and games.' },
+ },
+ 'motorola-v70': {
+   id: 'hB5oJlQmYhM', author: 'Retro Mobile', label: 'MOTOROLA · V70', retrospective: true,
+   description: { uk: 'Ретроспектива Motorola V70 та її поворотної кришки.', en: 'A retrospective of the Motorola V70 and its rotating cover.' },
+ },
+ 'sony-ericsson-z600': {
+   id: '3wt8_IYNMBg', author: 'Mobile Memories', label: 'SONY ERICSSON · Z600', retrospective: true,
+   description: { uk: 'Ретроспектива розкладачки Sony Ericsson Z600.', en: 'A retrospective of the Sony Ericsson Z600 clamshell.' },
+ },
  'nokia-6260': {
    id: 'TX1ylTdVHCg', author: 'Mobile Memories', label: 'NOKIA · 6260', retrospective: true,
    description: { uk: 'Ретроспектива першої розкладачки Nokia на Symbian і її поворотної кришки.', en: 'A retrospective of Nokia’s first Symbian flip phone and its swivelling lid.' },
