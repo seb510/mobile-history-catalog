@@ -381,7 +381,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
         >
           <svg aria-hidden="true" viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
             <path className="icon-edition-magazine" d="M5 4h14v16l-7-4-7 4z" />
-            <path className="icon-edition-modern" d="M6 3.5h12v17l-6-3.75-6 3.75z" />
+            <path className="icon-edition-modern" d="M5 3.5h14v17H5zM8 17h8" />
             <path className="collection-icon-add" d="M9 10h6m-3-3v6" />
             <path className="collection-icon-check" d="m9 10 2 2 4-4" />
           </svg>

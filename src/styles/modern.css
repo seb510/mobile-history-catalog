@@ -1,176 +1,468 @@
 /* Сучасна редакція — «Технічний паспорт».
-   Сторінка специфікації виробника телефонів початку 2000-х: строгий модуль, тонкі лінії,
-   моноширинні дані, один мідний акцент і дозовані LCD-вставки.
+   Аркуш специфікації виробника телефонів початку 2000-х: креслярські рамки з кутовими мітками,
+   сині смуги «креслення» в кольорі логотипа, моноширинні дані, прямі кути без заокруглень,
+   власна компоновка героя, карток, сторінки телефону й мобільна нижня панель розділів.
 
-   Кольори, радіуси, шрифти й товщина ліній піктограм — лише з токенів (tokens.css).
-   Тут тільки те, що відрізняє форму компонентів від «Журналу»; структура сторінок спільна. */
+   Кольори, лінії, шрифти й товщина ліній піктограм — лише з токенів (tokens.css).
+   Розмітка спільна з «Журналом»; тут тільки інша форма й розкладка, усе під html[data-design="modern"]. */
 
-/* ——— Типографіка ——— */
+/* ═══ Основа ═══ */
 html[data-design="modern"] body { font-family: var(--font-sans); font-feature-settings: 'cv11', 'ss03'; }
-html[data-design="modern"] :is(h1, h2, h3, .card-title, .page-title) {
-  font-family: var(--font-sans);
-  font-weight: 700;
-  letter-spacing: -.025em;
-}
-html[data-design="modern"] .home-cover h1 { font-weight: 750; letter-spacing: -.04em; }
+/* Креслярські прямі кути — послідовно для всіх карток, кнопок, полів, бейджів і вікон. */
+html[data-design="modern"] body :where(*, *::before, *::after) { border-radius: 0 !important; }
+html[data-design="modern"] :is(h1, h2, h3, .card-title, .page-title) { font-family: var(--font-sans); font-weight: 700; letter-spacing: -.025em; }
 @media (min-width: 1024px) {
   html[data-design="modern"] :is(.site-header, .global-info-bar) { font-family: var(--font-sans); }
 }
-/* Дані: роки, лічильники, підписи-рубрики, характеристики. */
+/* Дані: роки, лічильники, рубрики, назви характеристик. */
 html[data-design="modern"] :is(
   .editorial-kicker, .cover-year, [data-year-heading] h2, [data-year-count], .tabular-nums,
   .phone-passport dt, .phone-spec-table th, .compare-spec-row > :first-child, .section-label,
-  .update-entry > time, .header-brand-line, .mobile-settings-label, [data-gallery-page]
-) {
-  font-family: var(--font-data);
-  font-variant-numeric: tabular-nums;
-}
+  .update-entry > time, .header-brand-line, .mobile-settings-label, [data-gallery-page], .header-nav-link, .phone-magazine-nav a
+) { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
 html[data-design="modern"] .editorial-kicker { font-weight: 500; letter-spacing: .08em; }
-html[data-design="modern"] .section-label { font-weight: 500; letter-spacing: .04em; text-transform: uppercase; font-size: .8125rem; }
-html[data-design="modern"] .cover-year { font-weight: 400; letter-spacing: -.04em; color: var(--color-neutral-700); }
-html[data-design="modern"] [data-year-heading] h2 { font-weight: 500; letter-spacing: -.04em; color: var(--color-neutral-50); }
+html[data-design="modern"] .cover-year { font-weight: 400; letter-spacing: -.04em; }
 
-/* ——— Геометрія: малі радіуси замість прямих кутів «Журналу» ——— */
-html[data-design="modern"] :is(
-  .editorial-card, .recent-phone, .brand-index-card, .update-phone, .home-project, .generation-feature,
-  .catalog-tools, .catalog-year-index, .phone-photo-block, .phone-gallery-stage, .phone-video, .phone-audio,
-  .phone-spec-surface, .compare-table, .compare-selected, .compare-summary, .about-identity, .period-dialog,
-  .filter-select-popup, .feedback-dialog, .ownership-item, .favorites-empty, .favorites-overview,
-  .language-options, .mobile-menu-panel, .global-search-panel, .card-video-dialog, .info-tooltip-bubble
-) { border-radius: var(--radius-panel); }
-html[data-design="modern"] :is(
-  .control-button, .primary-cta, .period-save, .evolution-trigger, .filter-select-trigger, .catalog-search-field,
-  .design-switch, .design-switch button, .language-dropdown summary, .gallery-expand-icon, [data-gallery-thumb],
-  .phone-color-chip, .favorite-toggle-icon, .phone-video-badge, [data-year-count]
-) { border-radius: var(--radius-control); }
-html[data-design="modern"] :is(.editorial-card, .recent-phone, .brand-index-card, .phone-photo-block, .phone-spec-surface, .compare-table) { overflow: hidden; }
+/* ═══ Смуги «креслення» ═══
+   Синя плашка логотипа незалежно від теми; усередині нейтральна шкала стає світлою на синьому,
+   тож утиліти Tailwind у розмітці працюють без змін. */
+html[data-design="modern"] :is(.site-header, .home-cover, .generation-feature, .site-footer, [data-year-heading], .phone-masthead, .mobile-menu-panel, .compare-table-head, .header-navigation) {
+  --color-neutral-50: var(--bp-50);
+  --color-neutral-100: var(--bp-100);
+  --color-neutral-200: var(--bp-200);
+  --color-neutral-300: var(--bp-300);
+  --color-neutral-400: var(--bp-400);
+  --color-neutral-500: var(--bp-500);
+  --color-neutral-600: var(--bp-600);
+  --color-neutral-700: var(--bp-700);
+  --color-neutral-800: var(--bp-800);
+  --color-neutral-900: var(--bp-900);
+  --color-neutral-950: var(--bp-950);
+  --color-orange-500: var(--bp-accent);
+  --color-orange-400: #f8c39e;
+  --surface-panel: var(--bp-900);
+  --surface-stage: var(--bp-900);
+  --line: #ffffff26;
+  --line-strong: #ffffff45;
+  --frame: #ffffff66;
+  --tick: var(--bp-accent);
+  color: var(--color-neutral-100);
+}
+/* Сітка креслення на синьому тлі. */
+html[data-design="modern"] :is(.home-cover, .generation-feature, .phone-masthead) {
+  background-color: var(--bp-950);
+  background-image:
+    linear-gradient(var(--bp-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bp-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
 
-/* ——— Шапка: тонка лінія замість мідної риски, підпис-рубрика під назвою ——— */
-html[data-design="modern"] .site-header { border-top-color: var(--line); border-bottom-color: var(--line); }
+/* Кутові мітки креслення: вісім смужок по кутах, без псевдоелементів. */
+html[data-design="modern"] {
+  --ticks:
+    linear-gradient(var(--tick) 0 0) 0 0 / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 0 0 / 2px var(--tick-size) no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 0 / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 0 / 2px var(--tick-size) no-repeat,
+    linear-gradient(var(--tick) 0 0) 0 100% / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 0 100% / 2px var(--tick-size) no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 100% / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 100% / 2px var(--tick-size) no-repeat;
+}
+
+/* ═══ Шапка: синя смуга на всю ширину, подвійна мідна лінія, вкладки-комірки ═══ */
+html[data-design="modern"] .site-header {
+  top: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-bottom: 3px double var(--color-orange-500);
+  background: var(--bp-950);
+  backdrop-filter: none;
+}
+html[data-design="modern"] .site-header.is-hidden { transform: none; }
+@media (min-width: 1024px) {
+  html[data-design="modern"] .site-header { top: 0; width: 100%; margin: 0; border-width: 0 0 3px; }
+  html[data-design="modern"] .site-header.is-hidden { transform: translateY(-100%); }
+  html[data-design="modern"] .header-shell { max-width: 80rem; height: 3.75rem; }
+}
 html[data-design="modern"] .header-brand-line {
   display: block;
   margin-top: .125rem;
-  color: var(--color-neutral-500);
+  color: var(--bp-500);
   font-size: .5625rem;
   font-weight: 500;
-  letter-spacing: .1em;
+  letter-spacing: .12em;
   line-height: 1.1;
   text-transform: uppercase;
   white-space: nowrap;
 }
 @media (max-width: 379px) { html[data-design="modern"] .header-brand-line { display: none; } }
-/* Активний розділ: мідна піктограма й волосяна риска знизу — єдине місце міді в навігації. */
-html[data-design="modern"] .header-nav-link[aria-current] { color: var(--color-neutral-50); font-weight: 600; background: none; }
-html[data-design="modern"] .header-nav-link[aria-current]::after {
-  display: block;
-  inset-inline: .55rem;
-  height: 1px;
-  background: var(--color-orange-500);
-}
-html[data-design="modern"] .mobile-nav-link[aria-current] { color: var(--color-neutral-50); font-weight: 600; }
-
-/* ——— Картки: паспорт моделі ——— */
-html[data-design="modern"] :is(.editorial-card, .recent-phone, .brand-index-card, .update-phone) {
-  border-color: var(--line);
-  background: var(--surface-panel);
-  box-shadow: none;
-}
-/* Тло фото — міліметрівка креслення. */
-html[data-design="modern"] :is(.phone-card-media, .home-cover-media, .phone-gallery-stage, .recent-phone > div:first-child) {
-  background-color: var(--surface-stage);
-  background-image: radial-gradient(circle, color-mix(in srgb, var(--line) 85%, transparent) 1px, transparent 1.2px);
-  background-size: 14px 14px;
-  background-position: 7px 7px;
-}
-@media (hover: hover) and (pointer: fine) {
-  html[data-design="modern"] :is(a.editorial-card, .editorial-card[data-phone-card], .recent-phone, .update-phone, .brand-index-card):hover {
-    border-color: var(--line-strong);
-  }
-  html[data-design="modern"] .header-nav-link:hover { background: none; color: var(--color-neutral-100); }
-}
-
-/* ——— Таблиці характеристик: реєстр із волосяними лініями ——— */
-html[data-design="modern"] .phone-spec-surface { border-color: var(--line); background: var(--surface-panel); }
-html[data-design="modern"] .phone-spec-table th {
-  color: var(--color-neutral-400);
-  font-size: .75rem;
+html[data-design="modern"] .header-navigation { gap: 0; align-self: stretch; border-inline-start: 1px solid var(--line); background: transparent; }
+html[data-design="modern"] .header-nav-link {
+  min-height: 3.75rem;
+  padding-inline: .8rem;
+  border-inline-end: 1px solid var(--line);
+  color: var(--bp-300);
+  font-size: .6875rem;
   font-weight: 500;
-  letter-spacing: .02em;
+  letter-spacing: .06em;
+  text-transform: uppercase;
 }
-html[data-design="modern"] .phone-spec-table tbody + tbody tr:first-child > * { border-top: 1px solid var(--line-strong); }
-html[data-design="modern"] .phone-passport dt { color: var(--color-neutral-500); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; font-size: .625rem; }
-html[data-design="modern"] .compare-table .compare-table-head { border-bottom-color: var(--line-strong); }
+html[data-design="modern"] .header-nav-link[aria-current] { color: #fff; font-weight: 600; background: var(--bp-900); box-shadow: inset 0 -3px var(--color-orange-500); }
+html[data-design="modern"] .header-nav-link[aria-current]::after { display: none; }
+html[data-design="modern"] .site-header :is(.language-dropdown summary, .design-switch) { background: var(--bp-900); }
+@media (hover: hover) and (pointer: fine) {
+  html[data-design="modern"] .header-nav-link:hover { background: var(--bp-900); color: #fff; }
+}
 
-/* ——— LCD-вставки: годинник, лічильники років, номер кадру галереї ——— */
+/* Мобільні: розділи — нижня панель вкладок, як у меню телефона. */
+@media (max-width: 1023.98px) {
+  html[data-design="modern"] .header-navigation {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 60;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    border-top: 3px double var(--bp-accent);
+    border-inline-start: 0;
+    background: var(--bp-950);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  html[data-design="modern"] .header-nav-link {
+    min-height: 3.5rem;
+    flex-direction: column;
+    justify-content: center;
+    gap: .25rem;
+    padding: .375rem .125rem;
+    font-size: .5625rem;
+    letter-spacing: .02em;
+    text-align: center;
+  }
+  html[data-design="modern"] .header-nav-link:last-child { border-inline-end: 0; }
+  html[data-design="modern"] .header-nav-link > span:not(.favorite-count, .account-indicator) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  html[data-design="modern"] .header-nav-link .header-nav-icon { width: 20px; height: 20px; }
+  html[data-design="modern"] .header-nav-link[aria-current] { box-shadow: inset 0 3px var(--color-orange-500); }
+  html[data-design="modern"] .header-nav-link :is(.favorite-count, .account-indicator) { position: absolute; top: .375rem; inset-inline-end: 22%; margin: 0; }
+  html[data-design="modern"] body { padding-bottom: calc(3.5rem + 3px + env(safe-area-inset-bottom)); }
+  html[data-design="modern"] .site-float-actions { bottom: calc(4.25rem + env(safe-area-inset-bottom)); }
+  /* Розділи вже внизу — у меню лишаються налаштування. */
+  html[data-design="modern"] .mobile-menu-panel nav { display: none; }
+}
+html[data-design="modern"] .mobile-menu-panel { background: var(--bp-950); border-bottom: 3px double var(--bp-accent); }
+
+/* LCD-табло: годинник, лічильник моделей року, номер кадру галереї. */
 html[data-design="modern"] .global-info-bar .clock-main,
-html[data-design="modern"] [data-year-count] {
+html[data-design="modern"] [data-year-count],
+html[data-design="modern"] [data-gallery-page] {
   border: 1px solid var(--lcd-line);
   background: var(--lcd-bg);
   color: var(--lcd-ink);
   font-family: var(--font-data);
   font-variant-numeric: tabular-nums;
 }
-html[data-design="modern"] .global-info-bar .clock-main {
-  padding: .125rem .5rem;
-  border-radius: var(--radius-control);
-  box-shadow: inset 0 1px 2px #0000001f;
-}
+html[data-design="modern"] .global-info-bar .clock-main { padding: .125rem .5rem; box-shadow: inset 0 1px 2px #0000001f; }
 html[data-design="modern"] .global-info-bar .clock-main :is(.clock-time, .clock-date) { color: inherit; }
-html[data-design="modern"] [data-gallery-page] {
-  padding: .125rem .375rem;
-  border: 1px solid var(--lcd-line);
-  border-radius: var(--radius-control);
-  background: var(--lcd-bg);
-  color: var(--lcd-ink);
+html[data-design="modern"] [data-gallery-page] { padding: .125rem .375rem; }
+
+/* ═══ Герой головної: синє креслення на всю ширину, заголовок через увесь аркуш ═══ */
+html[data-design="modern"] .home-cover {
+  position: relative;
+  margin-top: .75rem;
+  padding: clamp(1.5rem, 4vw, 3rem) 0;
+  border-bottom: 0;
+  /* Синє тло виходить за контейнер на всю ширину вікна, без горизонтального прокручування. */
+  box-shadow: 0 0 0 100vmax var(--bp-950);
+  clip-path: inset(0 -100vmax);
+}
+html[data-design="modern"] .home-cover-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+html[data-design="modern"] .home-cover-intro { display: contents; }
+html[data-design="modern"] .home-cover h1 {
+  max-width: none;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2.6rem, 8.4vw, 6.75rem);
+  font-weight: 750;
+  line-height: .95;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+html[data-design="modern"] .home-cover-intro > .editorial-kicker { margin: 0; padding-bottom: .75rem; border-bottom: 1px solid var(--line); color: var(--bp-accent); }
+html[data-design="modern"] .home-cover-intro > .editorial-kicker > span { background: var(--bp-accent); }
+html[data-design="modern"] .home-cover-intro > p:not(.editorial-kicker) { margin: 0; max-width: 36rem; color: var(--bp-300); }
+html[data-design="modern"] .home-cover-actions { margin: 0; }
+html[data-design="modern"] .home-cover-overview { min-width: 0; }
+/* Цифри архіву — таблиця з рамкою. */
+html[data-design="modern"] .home-cover-stats {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--frame);
+  background: #0000001f;
+}
+html[data-design="modern"] .home-cover-stats > :is(div, a) { padding: .75rem 1rem; }
+html[data-design="modern"] .home-cover-stats p:first-child { color: #fff; font-size: 2rem; font-weight: 500; font-family: var(--font-data); letter-spacing: -.04em; }
+html[data-design="modern"] .home-cover-stats p + p { color: var(--bp-400); font-family: var(--font-data); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; font-size: .625rem; }
+/* Обкладинка моделі — горизонтальний аркуш: фото ліворуч, дані праворуч, мітки по кутах. */
+html[data-design="modern"] .home-cover-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--frame);
+  background: var(--ticks), var(--bp-900);
+}
+html[data-design="modern"] .home-cover-feature .home-cover-media { background-color: transparent; background-image: none; }
+html[data-design="modern"] .home-feature-meta { border-color: var(--line); }
+@media (min-width: 640px) {
+  html[data-design="modern"] .home-cover-feature { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  html[data-design="modern"] .home-feature-meta { grid-column: 1 / -1; }
+  html[data-design="modern"] .home-cover-feature .card-copy { display: flex; flex-direction: column; justify-content: flex-end; border-top: 0; border-inline-start: 1px dashed var(--line-strong); }
+}
+@media (min-width: 1024px) {
+  html[data-design="modern"] .home-cover-grid {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-areas: 'kicker kicker' 'title title' 'feature lead' 'feature actions' 'feature overview';
+    column-gap: clamp(1.5rem, 3vw, 2.75rem);
+    row-gap: 1.25rem;
+  }
+  html[data-design="modern"] .home-cover-intro > .editorial-kicker { grid-area: kicker; }
+  html[data-design="modern"] .home-cover h1 { grid-area: title; padding-bottom: .75rem; }
+  html[data-design="modern"] .home-cover-intro > p:not(.editorial-kicker) { grid-area: lead; }
+  html[data-design="modern"] .home-cover-actions { grid-area: actions; display: grid; grid-template-columns: 1fr 1fr; }
+  html[data-design="modern"] .home-cover-actions > :last-child { grid-column: 1 / -1; }
+  html[data-design="modern"] .home-cover-overview { grid-area: overview; }
+  html[data-design="modern"] .home-cover-feature { grid-area: feature; }
+}
+html[data-design="modern"] .home-cover .secondary-cta { border-color: var(--frame); color: #fff; }
+
+/* ═══ Картки моделей: паспорт у креслярській рамці ═══ */
+html[data-design="modern"] :is(.editorial-card, .recent-phone, .brand-index-card, .update-phone) {
+  border: 1px solid var(--frame);
+  background-color: var(--surface-panel);
+  box-shadow: none;
+}
+html[data-design="modern"] .phone-card-frame { padding: 5px; background: var(--ticks); }
+html[data-design="modern"] .brand-index-card { background: var(--ticks), var(--surface-panel); }
+/* Тло фото — міліметрівка. */
+html[data-design="modern"] :is(.phone-card-media, .phone-gallery-stage, .recent-phone > div:first-child) {
+  background-color: var(--surface-stage);
+  background-image: radial-gradient(circle, color-mix(in srgb, var(--line-strong) 85%, transparent) 1px, transparent 1.2px);
+  background-size: 14px 14px;
+  background-position: 7px 7px;
+}
+html[data-design="modern"] .phone-card-media { border-bottom: 1px solid var(--frame); }
+html[data-design="modern"] .card-copy .editorial-kicker > span.tabular-nums {
+  padding: 0 .3rem;
+  border: 1px solid var(--line-strong);
+  color: var(--color-neutral-200);
+}
+html[data-design="modern"] .phone-card-facts {
+  margin-top: .375rem;
+  padding-top: .375rem;
+  border-top: 1px dashed var(--line-strong);
+  color: var(--color-neutral-400);
+  font-family: var(--font-data);
+  font-size: .6875rem;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+}
+html[data-design="modern"] .card-copy .border-orange-500\/60 { border-left: 0; padding-left: 0; }
+html[data-design="modern"] :is(.phone-card-media-action, .favorite-toggle-icon, .phone-video-badge) { border-color: var(--frame); background: var(--surface-panel); }
+@media (hover: hover) and (pointer: fine) {
+  html[data-design="modern"] :is(a.editorial-card, .editorial-card[data-phone-card], .recent-phone, .update-phone, .brand-index-card):hover {
+    border-color: var(--color-orange-500);
+    outline: 1px solid var(--color-orange-500);
+    outline-offset: -3px;
+  }
 }
 
-/* ——— Кнопки ——— */
-html[data-design="modern"] :is(.primary-cta, .period-save, .evolution-trigger) { font-weight: 600; letter-spacing: 0; }
-html[data-design="modern"] .control-button { border-color: var(--line-strong); }
+/* Каталог: горизонтальні картки-паспорти (фото ліворуч, дані праворуч), дві-три в ряд. */
+html[data-design="modern"] .catalog-card { flex-direction: row; }
+html[data-design="modern"] .catalog-card .phone-card-media {
+  width: 42%;
+  aspect-ratio: auto;
+  min-height: 11rem;
+  border-bottom: 0;
+  border-inline-end: 1px solid var(--frame);
+  padding: .75rem;
+}
+html[data-design="modern"] .catalog-card .card-copy { min-height: 0; padding: .875rem 1rem; }
+html[data-design="modern"] .catalog-card .card-title { font-size: 1.25rem; }
+html[data-design="modern"] [data-year-group] > ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: .5rem; }
+/* Шкала років: синя смуга з роком і LCD-лічильником замість лінії з крапками. */
+html[data-design="modern"] .catalog-timeline { padding-inline-start: 0; border-inline-start: 0; }
+html[data-design="modern"] .catalog-timeline [data-year-group] { padding: 0; background: none; border: 0; }
+html[data-design="modern"] [data-year-heading] {
+  align-items: center;
+  margin-bottom: .5rem;
+  padding: .5rem .875rem;
+  border: 0;
+  border-bottom: 3px double var(--bp-accent);
+  background: var(--bp-950);
+}
+html[data-design="modern"] [data-year-heading]::after { display: none; }
+html[data-design="modern"] [data-year-heading] > [aria-hidden="true"] { display: none; }
+html[data-design="modern"] [data-year-heading] h2 { color: #fff; font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 500; letter-spacing: -.04em; line-height: 1; }
+html[data-design="modern"] [data-year-count] { margin-inline-start: auto; padding: .125rem .5rem; font-size: .8125rem; }
+html[data-design="modern"] .era-heading {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem !important;
+  border: 1px solid var(--frame) !important;
+  border-top: 4px solid var(--color-orange-500) !important;
+  background: var(--surface-panel);
+}
 
-/* ——— Піктограми: одна тонка лінія, квадратні кінці; мідь лише в активному стані ———
-   Icon.astro, Arrow.astro, CollectionIcon.astro і меню мають окремі креслярські гліфи
-   (.icon-edition-modern); решта вбудованих піктограм отримує ту саму лінію й кінці. */
+/* Нещодавно в архіві: горизонтальні паспорти два в ряд. */
+html[data-design="modern"] .home-recent ul { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+@media (min-width: 640px) { html[data-design="modern"] .home-recent ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+html[data-design="modern"] .recent-phone { flex-direction: row; background: var(--ticks), var(--surface-panel); }
+html[data-design="modern"] .recent-phone > div:first-child { width: 38%; height: auto; min-height: 8.5rem; flex: none; border-inline-end: 1px solid var(--frame); }
+
+/* Тематичні рубрики головної: індекс-таблиця з подвійною лінією. */
+html[data-design="modern"] .home-topic-nav ul { border: 1px solid var(--frame); border-top: 3px double var(--frame); background: var(--frame); gap: 1px; }
+html[data-design="modern"] .home-topic-nav a { background: var(--surface-panel); text-transform: uppercase; font-family: var(--font-data); font-size: .75rem; letter-spacing: .04em; }
+
+/* «Два характери епохи» — синя смуга креслення. */
+html[data-design="modern"] .generation-feature { border: 1px solid var(--bp-950); }
+html[data-design="modern"] .generation-feature .editorial-card { border-color: var(--frame); background: var(--bp-900); }
+html[data-design="modern"] .generation-feature :is(h2, h3) { color: #fff; }
+
+/* ═══ Сторінка телефону: аркуш специфікації зі штампом ═══ */
+html[data-design="modern"] .phone-page-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+html[data-design="modern"] :is(.phone-detail-grid, .phone-reading-column) { display: contents; }
+/* Штамп моделі: синій блок із бренд-рядком, назвою й великим роком. */
+html[data-design="modern"] .phone-masthead {
+  margin: 0;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--bp-950);
+  outline: 1px solid var(--frame);
+  outline-offset: -7px;
+}
+html[data-design="modern"] .phone-masthead .page-title { color: #fff; font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: .95; }
+html[data-design="modern"] .phone-masthead .cover-year { color: var(--bp-accent); opacity: 1; }
+html[data-design="modern"] .phone-masthead .favorite-toggle { border-color: var(--frame); color: #fff; }
+html[data-design="modern"] .phone-masthead-summary { border-left-color: var(--bp-accent); }
+/* Паспорт: таблиця з комірками. */
+html[data-design="modern"] .phone-passport { margin: 0; border: 1px solid var(--frame); border-top: 3px double var(--frame); background: var(--surface-panel); }
+html[data-design="modern"] .phone-passport > div { padding: .75rem 1rem !important; border-color: var(--frame) !important; }
+/* Нумерований зміст аркуша. */
+html[data-design="modern"] .phone-magazine-nav { margin: 0; counter-reset: sheet; border-bottom: 3px double var(--frame) !important; }
+html[data-design="modern"] .phone-magazine-nav .control-button { counter-increment: sheet; text-transform: uppercase; letter-spacing: .06em; font-size: .6875rem; }
+html[data-design="modern"] .phone-magazine-nav .control-button::before { content: counter(sheet, decimal-leading-zero); color: var(--color-orange-500); font-weight: 600; }
+html[data-design="modern"] .phone-section-nav { position: sticky; top: 3.75rem; z-index: 20; background: var(--color-neutral-950); }
+html[data-design="modern"] .phone-media-rail { min-width: 0; }
+html[data-design="modern"] .phone-photo-block { border: 1px solid var(--frame); background: var(--ticks), var(--surface-panel); padding: 1rem; }
+html[data-design="modern"] .phone-gallery-stage { border: 1px solid var(--frame); }
+/* Специфікація: реєстр з рамкою, пунктирними рядками й подвійними роздільниками груп. */
+html[data-design="modern"] .phone-spec-section .section-label { margin-top: 0; }
+html[data-design="modern"] .phone-spec-surface { border: 1px solid var(--frame); border-top: 4px solid var(--color-neutral-50); background: var(--surface-panel); }
+html[data-design="modern"] .phone-spec-table :is(th, td) { border-bottom: 1px dashed var(--line-strong); }
+html[data-design="modern"] .phone-spec-table tr:nth-child(even) > * { background: transparent; }
+html[data-design="modern"] .phone-spec-table th {
+  width: 40%;
+  border-inline-end: 1px solid var(--line);
+  background: color-mix(in srgb, var(--line) 35%, transparent);
+  color: var(--color-neutral-400);
+  font-size: .6875rem;
+  font-weight: 500;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+html[data-design="modern"] .phone-spec-table tbody + tbody tr:first-child > * { border-top: 3px double var(--frame); }
+/* Історія: рубрика ліворуч на полях, текст праворуч — як примітка до специфікації. */
+@media (min-width: 1024px) {
+  html[data-design="modern"] .phone-page-layout {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-areas: 'head head' 'pass pass' 'nav nav' 'media specs' 'story story' 'video video';
+    column-gap: 2rem;
+    align-items: start;
+  }
+  html[data-design="modern"] .phone-masthead { grid-area: head; }
+  html[data-design="modern"] .phone-passport { grid-area: pass; }
+  html[data-design="modern"] .phone-section-nav { grid-area: nav; }
+  html[data-design="modern"] .phone-media-rail { grid-area: media; position: sticky; top: 7rem; }
+  html[data-design="modern"] .phone-spec-section { grid-area: specs; }
+  html[data-design="modern"] .phone-story-section {
+    grid-area: story;
+    display: grid;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: 2rem;
+    padding-top: 1.5rem;
+    border-top: 3px double var(--frame) !important;
+  }
+  html[data-design="modern"] .phone-story-section > .section-label { position: sticky; top: 8rem; align-self: start; }
+  html[data-design="modern"] .phone-story-section > .phone-story { margin-top: 0; max-width: 46rem; }
+  html[data-design="modern"] .phone-video { grid-area: video; }
+}
+html[data-design="modern"] .section-label { font-weight: 500; letter-spacing: .06em; text-transform: uppercase; font-size: .75rem; border-inline-start-width: 4px; }
+
+/* ═══ Бренди: горизонтальні картки з логотипом ліворуч ═══ */
+@media (min-width: 640px) {
+  html[data-design="modern"] .brand-index-card { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 1.25rem; align-items: start; }
+  html[data-design="modern"] .brand-index-card > :first-child { grid-row: 1 / span 4; align-self: stretch; display: flex; align-items: center; justify-content: center; border-inline-end: 1px dashed var(--line-strong); padding-inline-end: 1.25rem; }
+}
+html[data-design="modern"] .brand-fact { border: 1px solid var(--frame); background: var(--surface-panel); }
+
+/* ═══ Порівняння: таблиця-специфікація ═══ */
+html[data-design="modern"] .compare-table { border: 1px solid var(--frame); background: var(--surface-panel); }
+html[data-design="modern"] .compare-table .compare-table-head { background: var(--bp-950); border-bottom: 3px double var(--bp-accent); color: #fff; }
+html[data-design="modern"] .compare-table .compare-spec-row { border-bottom: 1px dashed var(--line-strong); }
+html[data-design="modern"] .compare-table .compare-spec-row:nth-child(even) { background: transparent; }
+html[data-design="modern"] .compare-table .compare-spec-row > :first-child { color: var(--color-neutral-400); font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; background: color-mix(in srgb, var(--line) 35%, transparent); }
+html[data-design="modern"] :is(.compare-selected, .compare-summary, .compare-pair) { border: 1px solid var(--frame); background: var(--ticks), var(--surface-panel); }
+html[data-design="modern"] .compare-intro { border-block: 3px double var(--frame); }
+
+/* ═══ Блоки й поля ═══ */
+html[data-design="modern"] :is(.catalog-tools, .catalog-year-index, .about-identity, .favorites-overview, .favorites-empty, .ownership-item, .update-entry, .platform-version-card, .phone-video, .phone-audio) {
+  border-color: var(--frame);
+}
+html[data-design="modern"] :is(.catalog-tools, .favorites-overview, .about-identity) { background: var(--ticks), var(--surface-panel); border: 1px solid var(--frame); }
+html[data-design="modern"] :is(.filter-select-trigger, .catalog-search-field, .ownership-form input, .ownership-form select, .control-button) { border-color: var(--frame); }
+html[data-design="modern"] .update-entry { border-top: 3px double var(--frame); }
+html[data-design="modern"] :is(.primary-cta, .period-save, .evolution-trigger) { font-weight: 600; letter-spacing: .02em; text-transform: uppercase; font-size: .75rem; box-shadow: inset 0 0 0 1px #ffffff2e; }
+
+/* ═══ Футер: синя смуга на всю ширину ═══ */
+html[data-design="modern"] .site-footer.site-footer {
+  border-top: 3px double var(--bp-accent);
+  background: var(--bp-950);
+}
+
+/* ═══ Мідь дозовано: великі числа — чорнилом; мідь — рубрики, посилання, дії, активне ═══ */
+html[data-design="modern"] :is(.tabular-nums, .text-2xl, .text-3xl).text-orange-500 { color: var(--color-neutral-50); }
+html[data-design="modern"] .favorites-stats dd { color: var(--color-neutral-50); font-weight: 500; font-family: var(--font-data); }
+html[data-design="modern"] .mobile-nav-link[aria-current] { background: none; box-shadow: inset 3px 0 var(--color-orange-500); }
+
+/* ═══ Піктограми: окремий креслярський набір; тонка лінія, квадратні кінці; мідь лише в активному стані ═══ */
 html[data-design="modern"] .icon-edition-modern { display: initial; }
 html[data-design="modern"] .icon-edition-magazine { display: none; }
-html[data-design="modern"] body svg[stroke="currentColor"] {
-  stroke-width: var(--icon-stroke);
-  stroke-linecap: square;
-  stroke-linejoin: miter;
-}
-/* У звичайному стані піктограми нейтральні, навіть якщо текст поруч мідний. */
+html[data-design="modern"] body svg[stroke="currentColor"] { stroke-width: var(--icon-stroke); stroke-linecap: square; stroke-linejoin: miter; }
 html[data-design="modern"] :is(.ui-icon, .ui-arrow, .evolution-trigger svg) { color: var(--color-neutral-400); }
 html[data-design="modern"] :is(.primary-cta, .period-save, .evolution-trigger, .favorite-toggle-icon) :is(.ui-icon, .ui-arrow, svg) { color: inherit; }
 html[data-design="modern"] :is(
   .header-nav-link[aria-current], .mobile-nav-link[aria-current], .design-switch button[aria-pressed="true"],
-  .favorite-toggle[aria-pressed="true"], .favorite-toggle-icon[aria-pressed="true"], [data-gallery-thumb][aria-pressed="true"],
-  .phone-magazine-nav .control-button[aria-current]
+  .favorite-toggle[aria-pressed="true"], .favorite-toggle-icon[aria-pressed="true"], [data-gallery-thumb][aria-pressed="true"]
 ) :is(.ui-icon, .ui-arrow, svg) { color: var(--color-orange-500); }
+html[data-design="modern"] .favorite-toggle-icon[aria-pressed="true"] { color: var(--color-orange-500); border-color: var(--color-orange-500); }
+html[data-design="modern"] .design-switch button[aria-pressed="true"] { background: var(--bp-800); color: #fff; }
 @media (hover: hover) and (pointer: fine) {
   html[data-design="modern"] :is(a, button):not(.primary-cta, .period-save, .evolution-trigger):hover > :is(.ui-icon, .ui-arrow) { color: var(--color-neutral-100); }
 }
-html[data-design="modern"] .phone-magazine-nav .control-button svg { color: var(--color-neutral-400); }
-html[data-design="modern"] .favorite-toggle-icon[aria-pressed="true"] { background: var(--surface-panel); color: var(--color-orange-500); border: 1px solid var(--color-orange-500); }
-html[data-design="modern"] .design-switch button[aria-pressed="true"] { background: var(--surface-panel); color: var(--color-neutral-50); box-shadow: inset 0 0 0 1px var(--line-strong); }
+/* Кнопка меню: сітка 2×2 замість ліній; відкрите меню — хрестик. */
+html[data-design="modern"] .menu-toggle .menu-close { display: none; }
+html[data-design="modern"] .menu-toggle[aria-expanded="true"] .menu-grid { display: none; }
+html[data-design="modern"] .menu-toggle[aria-expanded="true"] .menu-close { display: initial; }
 
-/* ——— Мідь дозовано: великі числа й роки — чорнилом, мідь лишається для рубрик, посилань і дій ——— */
-html[data-design="modern"] :is(.tabular-nums, .text-2xl, .text-3xl).text-orange-500 { color: var(--color-neutral-50); }
-html[data-design="modern"] .border-orange-500\/60 { border-color: var(--line-strong); }
-html[data-design="modern"] :is(.header-nav-link, .mobile-nav-link)[aria-current] { background: none; box-shadow: none; }
-html[data-design="modern"] .mobile-nav-link[aria-current] { box-shadow: inset 1px 0 var(--color-orange-500); }
-html[data-design="modern"] .favorites-stats dd { color: var(--color-neutral-50); font-weight: 500; }
-
-/* ——— «Еволюція телефонів»: графітова сцена креслення замість теплого чорнила «Журналу» ——— */
-html[data-design="modern"] .evolution-dialog { background: #0f1922; }
+/* ═══ «Еволюція телефонів»: креслення на синьому ═══ */
+html[data-design="modern"] .evolution-dialog { background: var(--bp-950); }
 html[data-design="modern"] .evolution-dialog .evolution {
-  --scene-bg: #0f1922; --scene-text: #eef2f5; --scene-muted: #a6b2bc; --scene-accent: #ecab80; --scene-rule: #34424d99;
+  --scene-bg: #193341; --scene-text: #f6f9fb; --scene-muted: #c4d3de; --scene-accent: #f2a674; --scene-rule: #ffffff33;
   font-family: var(--font-sans);
 }
 html[data-design="modern"] .evolution-dialog .evolution .scene {
-  background-color: #142029;
-  background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-color: #193341;
+  background-image: linear-gradient(#ffffff14 1px, transparent 1px), linear-gradient(90deg, #ffffff14 1px, transparent 1px);
+  background-size: 32px 32px;
 }
 html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after,
-html[data-design="modern"] .evolution-dialog .evolution .photo-inspect svg { background: #172430; }
-html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after { color: #ecab80; }
+html[data-design="modern"] .evolution-dialog .evolution .photo-inspect svg { background: #1f3d52; }
+html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after { color: #f2a674; }

@@ -10,7 +10,8 @@
       --line           тонкі лінії та рамки
       --space-section  повітря між секціями
       --rule-accent    товщина мідної риски над обкладинкою, записами, епохами
-      --radius-control / --radius-panel   радіуси керування й панелей
+      --radius-control / --radius-panel   радіуси (у сучасній — 0: креслярські прямі кути)
+      --frame / --tick / --tick-size      рамка карток і кутові мітки сучасної редакції
       --font-sans / --font-data           текст і дані (роки, характеристики, лічильники)
       --icon-stroke                       товщина лінії піктограм
 
@@ -79,11 +80,30 @@ html[data-design="modern"] {
   --line-strong: #3d4d59;
   --space-section: clamp(2.75rem, 5vw, 4rem);
   --rule-accent: 1px;
-  --radius-control: 4px;
-  --radius-panel: 6px;
+  --radius-control: 0;
+  --radius-panel: 0;
+  /* Креслярські рамки: кутові мітки й лінії карток. */
+  --frame: #3d4d59;
+  --tick: #e39a6a;
+  --tick-size: 12px;
   --font-sans: 'Inter Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
   --font-data: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
   --icon-stroke: 1.25;
+  /* «Креслення»: синя плашка логотипа як колір секцій-смуг (шапка, герой, роки, штамп моделі,
+     футер). Не залежить від теми: усередині смуг нейтральна шкала перевизначається на світлу. */
+  --bp-950: #193341;
+  --bp-900: #1f3d52;
+  --bp-800: #2d4c62;
+  --bp-700: #3e5d74;
+  --bp-600: #5a7890;
+  --bp-500: #86a0b3;
+  --bp-400: #a6bacb;
+  --bp-300: #c4d3de;
+  --bp-200: #dae4eb;
+  --bp-100: #eaf0f4;
+  --bp-50: #f6f9fb;
+  --bp-accent: #f2a674;
+  --bp-grid: #ffffff14;
   /* LCD-вставки: оливковий екран кнопкових телефонів, дозовано. */
   --lcd-bg: #1f2a1c;
   --lcd-ink: #b9c98f;
@@ -109,6 +129,8 @@ html[data-design="modern"][data-theme="light"] {
   --surface-stage: #ffffff;
   --line: #d9dfe4;
   --line-strong: #b9c2ca;
+  --frame: #12191f;
+  --tick: #9a4521;
   --lcd-bg: #c9d3a8;
   --lcd-ink: #26301c;
   --lcd-line: #aab78a;
@@ -134,6 +156,8 @@ html[data-design="modern"][data-theme="light"] {
     --surface-stage: #ffffff;
     --line: #d9dfe4;
     --line-strong: #b9c2ca;
+    --frame: #12191f;
+    --tick: #9a4521;
     --lcd-bg: #c9d3a8;
     --lcd-ink: #26301c;
     --lcd-line: #aab78a;
