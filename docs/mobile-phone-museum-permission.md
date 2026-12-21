@@ -132,3 +132,7 @@ The Xelibri 8 `museum-detail.webp` match is the narrow gold handset shown in the
 ## Motorola V70
 
 Source page: <https://www.mobilephonemuseum.com/phone-detail/motorola-v70>. Four views, added 2026-12-20 as quality-90 WebP without resizing, cropping, retouching or AI. Original image URLs and sizes are in [retro-four-2026-12-20.json](retro-four-2026-12-20.json).
+
+## Motorola L6
+
+Source page: <https://www.mobilephonemuseum.com/phone-detail/motorola-slvr-l6>. Three views of the pink unit (front, back, side), added 2026-12-21 as quality-90 WebP without resizing, cropping, retouching or AI. Original image URLs and sizes are in [motorola-l6-l9-2026-12-21.json](motorola-l6-l9-2026-12-21.json).

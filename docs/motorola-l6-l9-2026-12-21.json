@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-21",
+  "note": "WebP quality 90, fitted within 1440 px without upscaling, cropping, retouching or AI. Museum photos are used under the permission recorded in mobile-phone-museum-permission.md. Videos checked via YouTube oEmbed (HTTP 200) on 2026-12-21. Motorola SLVR L7 was already in the catalog as motorola-slvr-l7.",
+  "images": [
+    { "slug": "motorola-l6", "file": "public/images/phones/motorola-l6/silver-front.webp", "source": "https://commons.wikimedia.org/wiki/File:Motorola_SLVR_L6.jpg", "license": "CC BY-SA 3.0", "author": "Entegy (English Wikipedia)", "originalSize": "881x1729" },
+    { "slug": "motorola-l6", "file": "public/images/phones/motorola-l6/museum-pink-front.webp", "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-slvr-l6", "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/63d3f123-5749-4332-8144-c8e400600e51_large.png", "license": "Permission reported by the project owner; not an open licence", "author": "Mobile Phone Museum", "originalSize": "400x600" },
+    { "slug": "motorola-l6", "file": "public/images/phones/motorola-l6/museum-pink-back.webp", "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-slvr-l6", "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/293bc00e-d5e0-453a-a739-08d45f02ab65_large.png", "license": "Permission reported by the project owner; not an open licence", "author": "Mobile Phone Museum", "originalSize": "400x600" },
+    { "slug": "motorola-l6", "file": "public/images/phones/motorola-l6/museum-pink-side.webp", "source": "https://www.mobilephonemuseum.com/phone-detail/motorola-slvr-l6", "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/b6e2a1e2-de0c-4342-a71c-5e148cbf5fda_large.png", "license": "Permission reported by the project owner; not an open licence", "author": "Mobile Phone Museum", "originalSize": "400x600" },
+    { "slug": "motorola-l6", "file": "public/images/phones/motorola-l6/blue-museum.webp", "source": "https://commons.wikimedia.org/wiki/File:Motorola_L6.jpg", "license": "CC BY-SA 2.0", "author": "Miguel Durán, El Museo de los 8 Bits", "originalSize": "1044x2068", "processing": "Background cut out and name card added by the photographer; shown as uploaded." },
+    { "slug": "motorola-slvr-l9", "file": "public/images/phones/motorola-slvr-l9/black-front.webp", "source": "https://commons.wikimedia.org/wiki/File:Motorola_SLVR_L9.jpg", "license": "CC BY-SA 3.0", "author": "Сіверян", "originalSize": "1023x1164", "note": "The only SLVR L9 file on Commons (Category:Motorola SLVR L9) on 2026-12-21; the Mobile Phone Museum has no L9 page." }
+  ],
+  "videos": [
+    { "slug": "motorola-l6", "id": "j1YHiLeJqfQ", "title": "Using the Motorola L6 in 2025 – Can a 20-Year-Old Phone Still Work?", "author": "Random Repairs" },
+    { "slug": "motorola-slvr-l9", "id": "Z0HAAEc7Pic", "title": "Hands-on with Motorola SLVR L9", "author": "PhoneArena" }
+  ],
+  "omittedData": {
+    "motorola-l6": {
+      "dimensionsMm": "113 × 49 × 10.9 (GSMArena specs), 114 × 49 × 12 (GSMArena review), 113.5 × 49 × 11.5 (Mobile-review), 110 × 49 × 11 (PhoneArena)",
+      "weightGrams": "86 (GSMArena specs, Mobile Phone Museum) vs 85 (GSMArena review, Mobile-review, PhoneArena)",
+      "battery.mah": "820 (GSMArena specs) vs 720 (GSMArena review of a prototype)",
+      "storageMb": "10 MB (GSMArena) vs about 11.5 MB shared (Mobile-review)",
+      "priceUsdAtLaunch": "No primary source; GSMArena lists about 70 EUR, a 2006 Philstar review PHP 9,990"
+    },
+    "motorola-slvr-l9": {
+      "storageMb": "20 MB (GSMArena) vs 27 MB (Mobile-review)",
+      "weightGrams": "96 (GSMArena, PhoneArena) vs 98 measured without SIM (Mobile-review)",
+      "priceUsdAtLaunch": "No primary source"
+    }
+  },
+  "sources": [
+    "https://www.gsmarena.com/motorola_l6-1118.php",
+    "https://www.gsmarena.com/motorola_l6-review-67.php",
+    "https://mobile-review.com/review/motorola-v270-en.shtml",
+    "https://www.gsmarena.com/motorola_slvr_l9-1865.php",
+    "https://www.gsmarena.com/motorola_slvr_l9-review-137.php",
+    "https://mobile-review.com/review/motorola-l9-en.shtml",
+    "https://en.wikipedia.org/wiki/Motorola_Slvr"
+  ]
+}

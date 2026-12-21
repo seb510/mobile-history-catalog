@@ -5,6 +5,11 @@ export const UPDATES_COPY = {
 } as const;
 // Curated public changelog. Add completed changes only; no speculative release dates.
 export const UPDATES = [{
+  date: "2026-12-21", phones: ["motorola-l6", "motorola-slvr-l9"], changes: {
+    uk: ["Дві моделі з родини SLVR: доступніша Motorola L6 (2005) з хвилястою клавіатурою і SLVR L9 (2007) з FM-радіо та камерою 2 МП. Обидві мають фото, відео й джерела."],
+    en: ["Two models from the SLVR family: the more affordable Motorola L6 (2005) with its wave-shaped keypad, and the SLVR L9 (2007) with an FM radio and a 2 MP camera. Both come with photos, video and sources."]
+  }
+}, {
   date: "2026-12-20", phones: ["nokia-8210", "nokia-9210-communicator", "motorola-v70", "sony-ericsson-z600"], changes: {
     uk: ["Чотири телефони 1999–2003 років: модна Nokia 8210, комунікатор Nokia 9210 на Symbian, Motorola V70 з поворотною кришкою і розкладачка Sony Ericsson Z600 зі змінними панелями. Усі мають фото, відео й джерела."],
     en: ["Four phones from 1999–2003: the fashionable Nokia 8210, the Symbian-based Nokia 9210 Communicator, the Motorola V70 with its rotating cover and the Sony Ericsson Z600 clamshell with swappable covers. All come with photos, video and sources."]

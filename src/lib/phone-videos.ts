@@ -1,5 +1,13 @@
 import type { Localized } from './locales';
 export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: string; year?: number; retrospective?: boolean; demonstration?: boolean; promo?: boolean; walkthrough?: boolean; description: Localized<string> }> = {
+ 'motorola-l6': {
+   id: 'j1YHiLeJqfQ', author: 'Random Repairs', label: 'MOTOROLA · L6', retrospective: true,
+   description: { uk: 'Random Repairs перевіряє, чи можна користуватися Motorola L6 у 2025 році. Мова відео — англійська.', en: 'Random Repairs tries using a Motorola L6 in 2025.' },
+ },
+ 'motorola-slvr-l9': {
+   id: 'Z0HAAEc7Pic', author: 'PhoneArena', label: 'MOTOROLA · SLVR L9', demonstration: true,
+   description: { uk: 'Короткий hands-on SLVR L9 від PhoneArena. Точний рік зйомки не підтверджено. Мова відео — англійська.', en: 'A short PhoneArena hands-on with the SLVR L9. The exact filming year has not been verified.' },
+ },
  'nokia-8210': {
    id: 'VScE3LfIvCs', author: 'Vintage Mobile Phone Reviews', label: 'NOKIA · 8210', retrospective: true,
    description: { uk: 'Огляд Nokia 8210 1999 року, знятий 2020-го. Мова відео — англійська.', en: 'A 2020 look back at the 1999 Nokia 8210.' },
