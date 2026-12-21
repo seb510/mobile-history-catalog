@@ -33,7 +33,6 @@ html[lang] :is(a.editorial-card,.editorial-card[data-phone-card],.recent-phone,.
   html[lang] :is(a.editorial-card,.editorial-card[data-phone-card],.recent-phone,.update-phone):hover { border-color:var(--color-orange-500); }
 }
 
-/* The modern edition pairs graphite mineral surfaces with a teal accent. */
 
 .header-nav-icon { flex:none; }
 .header-navigation { gap:.125rem; }
@@ -96,14 +95,13 @@ html[lang] .favorite-toggle-icon[aria-pressed="true"] {
   .menu-line-middle { transition:none; }
 }
 
-/* Modern layouts share the archive’s content but give each route its own composition. */
 
 .catalog-timeline { padding-inline-start: 0; border-inline-start: 0; }
 .catalog-timeline [data-year-group] {
   padding: clamp(.75rem,2vw,1.25rem);
-  border: 1px solid var(--modern-line);
-  border-radius: var(--modern-corner);
-  background: var(--modern-soft);
+  /* Рамки немає: колишні значення були порожніми змінними, тож діяло початкове значення. */
+  border: none;
+  border-radius: 0;
 }
 [data-year-heading] > [aria-hidden="true"] { display: none; }
 html[lang] .catalog-timeline [data-year-group] {

@@ -226,7 +226,7 @@ html[lang] .phone-spec-table tr:nth-child(even) > * { background: color-mix(in s
 html[lang] .phone-spec-surface { background: var(--surface-stage); border-color: var(--line); }
 
 /* «Еволюція телефонів» у «Журналі»: тепла чорнильна сцена з мідним акцентом
-   замість бірюзової (бірюза лишається сучасній редакції). */
+   (сучасна редакція перевизначає сцену в modern.css). */
 html[lang] .evolution-dialog { background: #1a1713; }
 html[lang] .evolution-dialog .evolution {
   --scene-bg: #1a1713; --scene-text: #f6f1e8; --scene-muted: #d4c9b8; --scene-accent: #f0a271; --scene-rule: #9a8a7466;

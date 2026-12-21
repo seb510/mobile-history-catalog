@@ -21,9 +21,9 @@ const periodCopy = OWNERSHIP_COPY[locale];
 const collectionCopy = COLLECTION_COPY[locale];
 const cabinetCopy = CABINET_COPY[locale];
 const shareCopy = {
-  uk: { download:'Завантажити PNG', preview:'Попередній перегляд PNG', done:'Зображення збережено.', error:'Не вдалося створити зображення.', loading:'Готуємо попередній перегляд…', design:'Оберіть оформлення', magazine:'Журнальне', magazineHint:'Теплий папір і мідні акценти', modern:'Сучасне', modernHint:'Світлі картки та кольорові акценти', close:'Закрити', release:'Випуск' },
-  ru: { download:'Скачать PNG', preview:'Предпросмотр PNG', done:'Изображение сохранено.', error:'Не удалось создать изображение.', loading:'Готовим предпросмотр…', design:'Выберите оформление', magazine:'Журнальное', magazineHint:'Тёплая бумага и медные акценты', modern:'Современное', modernHint:'Светлые карточки и цветные акценты', close:'Закрыть', release:'Выпуск' },
-  en: { download:'Download PNG', preview:'Preview PNG', done:'Image saved.', error:'Could not create the image.', loading:'Preparing preview…', design:'Choose a style', magazine:'Magazine', magazineHint:'Warm paper with copper accents', modern:'Modern', modernHint:'Light cards with color accents', close:'Close', release:'Released' },
+  uk: { download:'Завантажити PNG', preview:'Попередній перегляд PNG', done:'Зображення збережено.', error:'Не вдалося створити зображення.', loading:'Готуємо попередній перегляд…', design:'Оберіть оформлення', magazine:'Журнальне', magazineHint:'Теплий папір і мідні акценти', modern:'Сучасне', modernHint:'Технічний паспорт: тонкі лінії й мідний акцент', close:'Закрити', release:'Випуск' },
+  ru: { download:'Скачать PNG', preview:'Предпросмотр PNG', done:'Изображение сохранено.', error:'Не удалось создать изображение.', loading:'Готовим предпросмотр…', design:'Выберите оформление', magazine:'Журнальное', magazineHint:'Тёплая бумага и медные акценты', modern:'Современное', modernHint:'Технический паспорт: тонкие линии и медный акцент', close:'Закрыть', release:'Выпуск' },
+  en: { download:'Download PNG', preview:'Preview PNG', done:'Image saved.', error:'Could not create the image.', loading:'Preparing preview…', design:'Choose a style', magazine:'Magazine', magazineHint:'Warm paper with copper accents', modern:'Modern', modernHint:'Spec sheet: fine rules and a copper accent', close:'Close', release:'Released' },
 }[locale];
 const comparePath = localePath(locale, '/compare/');
 
@@ -219,10 +219,10 @@ const index = phones.map(phone => {
   .timeline-style-swatch i:nth-child(2) { height:1.25rem; background:#c47a4d; }
   .timeline-style-swatch i:nth-child(3) { height:.7rem; background:#5c4839; }
   .timeline-style-swatch--magazine { background:#f5f0e6; }
-  .timeline-style-swatch--modern { background:#edf2f8; }
-  .timeline-style-swatch--modern i { background:#315fc2; }
-  .timeline-style-swatch--modern i:nth-child(2) { background:#157c78; }
-  .timeline-style-swatch--modern i:nth-child(3) { background:#ad432f; }
+  .timeline-style-swatch--modern { background:#f7f8f9; }
+  .timeline-style-swatch--modern i { background:#d9dfe4; }
+  .timeline-style-swatch--modern i:nth-child(2) { background:#12191f; }
+  .timeline-style-swatch--modern i:nth-child(3) { background:#9a4521; }
   .timeline-style-copy { display:grid; min-width:0; gap:.15rem; }
   .timeline-style-copy strong { font-size:.875rem; }
   .timeline-style-copy small { color:var(--color-neutral-400); font-size:.75rem; font-weight:400; line-height:1.35; }

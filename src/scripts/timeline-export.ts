@@ -10,7 +10,7 @@ type TimelineDesign = 'magazine' | 'modern';
 
 const PALETTES = {
   magazine: { canvas:'#f5f0e6', card:'#e9e0d1', ink:'#251e19', muted:'#74695a', accent:'#873c22', line:'#d5c8b4', photo:'#fffaf1' },
-  modern: { canvas:'#edf2f8', card:'#ffffff', ink:'#1b2b40', muted:'#566a83', accent:'#157c78', line:'#c8d5e4', photo:'#e4ebf4' },
+  modern: { canvas:'#f7f8f9', card:'#ffffff', ink:'#12191f', muted:'#5f6b76', accent:'#9a4521', line:'#d9dfe4', photo:'#ffffff' },
 } as const;
 
 function fitText(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string {
