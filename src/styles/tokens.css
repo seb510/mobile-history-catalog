@@ -1,0 +1,141 @@
+/* Токени редакцій. Єдине місце, де «Журнал» і «Сучасна» отримують різні значення.
+
+   Два рівні:
+   1. Примітиви, на яких тримаються утиліти Tailwind у розмітці:
+      --color-neutral-50…950 (інвертуються з темою), --color-orange-400/500 (акцент редакції),
+      --accent-solid / --accent-solid-hover (суцільні кнопки з білим текстом).
+   2. Семантичні токени для спільних правил CSS:
+      --surface-panel  панелі й картки
+      --surface-stage  тло під фото
+      --line           тонкі лінії та рамки
+      --space-section  повітря між секціями
+      --rule-accent    товщина мідної риски над обкладинкою, записами, епохами
+      --radius-control / --radius-panel   радіуси керування й панелей
+      --font-sans / --font-data           текст і дані (роки, характеристики, лічильники)
+      --icon-stroke                       товщина лінії піктограм
+
+   Спільні правила (archive-editions.css, paper-refresh.css, concept.css) пишуться без прив'язки
+   до редакції й беруть значення лише звідси. Правила, які стосуються тільки однієї редакції,
+   лишаються мінімальними: журнальні прямі кути (archive-editions.css) і шар modern.css. */
+
+/* ——— Журнал (за замовчуванням) ——— */
+html:not([data-design="modern"]) {
+  --surface-panel: var(--color-neutral-900);
+  --line: var(--color-neutral-700);
+  --surface-stage: color-mix(in srgb, var(--color-neutral-950) 55%, var(--color-neutral-900));
+  --space-section: clamp(3rem, 6vw, 4.5rem);
+  --rule-accent: 3px;
+  --motion-enter: 300ms;
+  --motion-image: 280ms;
+}
+/* Світла тема «Журналу»: явний вибір або системна без явного вибору. */
+html:not([data-design="modern"])[data-theme="light"] {
+  --color-neutral-950: #fcfaf6; /* сторінка */
+  --color-neutral-900: #f6f2eb; /* панелі */
+  --color-neutral-800: #e7e0d4; /* лінії й заглушки */
+  --color-neutral-700: #d3c9b9; /* виразніші лінії */
+  --surface-panel: #f8f5ef;
+  --line: #e4dccf;
+  --surface-stage: #ffffff;
+  --space-section: clamp(3rem, 6vw, 4.5rem);
+}
+@media (prefers-color-scheme: light) {
+  html:not([data-design="modern"]):not([data-theme]) {
+    --color-neutral-950: #fcfaf6;
+    --color-neutral-900: #f6f2eb;
+    --color-neutral-800: #e7e0d4;
+    --color-neutral-700: #d3c9b9;
+    --surface-panel: #f8f5ef;
+    --line: #e4dccf;
+    --surface-stage: #ffffff;
+  }
+}
+
+/* ——— Сучасна: «Технічний паспорт» ———
+   Графіт і синява логотипа (#193341), холодний білий папір специфікації, один мідний акцент.
+   Темна тема — за замовчуванням, як і в усьому сайті; світла інвертує нейтральну шкалу. */
+html[data-design="modern"] {
+  --color-neutral-50: #eef2f5;
+  --color-neutral-100: #dfe5ea;
+  --color-neutral-200: #c5ced6;
+  --color-neutral-300: #a6b2bc;
+  --color-neutral-400: #8a97a3;
+  --color-neutral-500: #77848f;
+  --color-neutral-600: #56636e;
+  --color-neutral-700: #34424d;
+  --color-neutral-800: #24323d;
+  --color-neutral-900: #172430;
+  --color-neutral-950: #0f1922;
+  --color-orange-500: #e39a6a;
+  --color-orange-400: #f0b48c;
+  --accent-solid: #9a4521;
+  --accent-solid-hover: #7f3819;
+  --accent-on-dark: #ecab80;
+  --logo-tile: #193341;
+
+  --surface-panel: #142029;
+  --surface-stage: #1b2a35;
+  --line: #2b3a46;
+  --line-strong: #3d4d59;
+  --space-section: clamp(2.75rem, 5vw, 4rem);
+  --rule-accent: 1px;
+  --radius-control: 4px;
+  --radius-panel: 6px;
+  --font-sans: 'Inter Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-data: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --icon-stroke: 1.25;
+  /* LCD-вставки: оливковий екран кнопкових телефонів, дозовано. */
+  --lcd-bg: #1f2a1c;
+  --lcd-ink: #b9c98f;
+  --lcd-line: #33422c;
+}
+html[data-design="modern"][data-theme="light"] {
+  --color-neutral-50: #12191f;
+  --color-neutral-100: #1c242b;
+  --color-neutral-200: #2a343d;
+  --color-neutral-300: #3c4751;
+  --color-neutral-400: #4f5b66;
+  --color-neutral-500: #5f6b76;
+  --color-neutral-600: #8994a0;
+  --color-neutral-700: #c3cbd2;
+  --color-neutral-800: #dde2e7;
+  --color-neutral-900: #eef1f3;
+  --color-neutral-950: #f7f8f9;
+  --color-orange-500: #9a4521;
+  --color-orange-400: #7f3819;
+  --logo-tile: #193341;
+
+  --surface-panel: #ffffff;
+  --surface-stage: #ffffff;
+  --line: #d9dfe4;
+  --line-strong: #b9c2ca;
+  --lcd-bg: #c9d3a8;
+  --lcd-ink: #26301c;
+  --lcd-line: #aab78a;
+}
+@media (prefers-color-scheme: light) {
+  html[data-design="modern"]:not([data-theme]) {
+    --color-neutral-50: #12191f;
+    --color-neutral-100: #1c242b;
+    --color-neutral-200: #2a343d;
+    --color-neutral-300: #3c4751;
+    --color-neutral-400: #4f5b66;
+    --color-neutral-500: #5f6b76;
+    --color-neutral-600: #8994a0;
+    --color-neutral-700: #c3cbd2;
+    --color-neutral-800: #dde2e7;
+    --color-neutral-900: #eef1f3;
+    --color-neutral-950: #f7f8f9;
+    --color-orange-500: #9a4521;
+    --color-orange-400: #7f3819;
+    --logo-tile: #193341;
+
+    --surface-panel: #ffffff;
+    --surface-stage: #ffffff;
+    --line: #d9dfe4;
+    --line-strong: #b9c2ca;
+    --lcd-bg: #c9d3a8;
+    --lcd-ink: #26301c;
+    --lcd-line: #aab78a;
+  }
+}

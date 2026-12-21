@@ -32,7 +32,6 @@
 .audio-scrub:focus-visible { outline:2px solid var(--color-orange-500); outline-offset:3px; }
 .audio-time { flex:none; font-size:.75rem; font-variant-numeric:tabular-nums; color:var(--color-neutral-400); }
 @media (hover:hover) and (pointer:fine) { .audio-toggle:hover { border-color:var(--color-orange-500); } }
-html[data-design="modern"] .audio-toggle { background:var(--modern-canvas); border-color:var(--modern-line); }
 .phone-photo-block { min-width:0; }
 .gallery-toolbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-top:.75rem; }
 .gallery-toolbar > div:first-child { display:flex; align-items:center; gap:.75rem; }
@@ -59,17 +58,8 @@ html[data-design="modern"] .audio-toggle { background:var(--modern-canvas); bord
 .spec-variants > div:first-child > span:first-child { display:block; width:100%; margin-bottom:.25rem; }
 .spec-variant { padding:.625rem .75rem; background:color-mix(in srgb,var(--color-orange-500) 7%,transparent); }
 .spec-variant > span:first-child { margin-bottom:.25rem; }
-html[data-design="modern"] .phone-photo-block { padding:1rem; border:1px solid var(--modern-line); border-radius:18px; background:var(--modern-surface); }
-html[data-design="modern"] .phone-audio { border-color:var(--modern-line); border-radius:16px; background:var(--modern-surface); }
-html[data-design="modern"] .phone-audio-track { border-radius:10px; background:var(--modern-soft); }
-html[data-design="modern"] .phone-startup-audio { border-radius:12px; }
-html[data-design="modern"] .phone-gallery-stage { box-shadow:none; }
-html[data-design="modern"] .phone-section-nav { border-color:var(--modern-line); }
-html[data-design="modern"] .phone-story-section { padding:1.5rem; border:1px solid var(--modern-line); border-radius:16px; background:var(--modern-surface); }
-html[data-design="modern"] .phone-story { margin-bottom:0; }
-html[data-design="modern"] .spec-variant { border-radius:0 8px 8px 0; }
-html:not([data-design="modern"]) .phone-photo-block { padding:1rem; border:1px solid var(--color-neutral-700); background:var(--color-neutral-900); }
-html:not([data-design="modern"]) .phone-story-section { padding-top:1rem; border-top:2px solid var(--color-neutral-700); }
+html[lang] .phone-photo-block { padding:1rem; border:1px solid var(--color-neutral-700); background:var(--color-neutral-900); }
+html[lang] .phone-story-section { padding-top:1rem; border-top:2px solid var(--color-neutral-700); }
 @media(min-width:1024px) {
   .phone-detail-grid { grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr); }
   .phone-spec-table th { width:32%; }
@@ -78,9 +68,8 @@ html:not([data-design="modern"]) .phone-story-section { padding-top:1rem; border
   .phone-section-nav { gap:.25rem; }
   .phone-section-nav .control-button { min-height:2.75rem; }
   .phone-media-rail { gap:1.25rem; }
-  html[data-design="modern"] .phone-photo-block,html:not([data-design="modern"]) .phone-photo-block { padding:.875rem; }
+  html[lang] .phone-photo-block { padding:.875rem; }
   .phone-audio { padding:.875rem; }
-  html[data-design="modern"] .phone-story-section { padding:1rem; }
   .phone-story { font-size:.9375rem; line-height:1.85; }
   .phone-spec-table th { width:33%; }
   .spec-variant { padding:.5rem; }
@@ -118,6 +107,5 @@ html:not([data-design="modern"]) .phone-story-section { padding-top:1rem; border
 .phone-color-chip { display:inline-flex; align-items:center; gap:.5rem; min-height:2rem; padding:.25rem .625rem .25rem .375rem; border:1px solid var(--color-neutral-700); border-radius:999px; color:var(--color-neutral-200); font-size:.75rem; line-height:1.4; }
 .phone-color-swatch { display:block; width:1.125rem; height:1.125rem; flex:none; border:1px solid #0004; border-radius:50%; box-shadow:0 0 0 1px #ffffff80; }
 .phone-colors-note { width:100%; font-size:.6875rem; color:var(--color-neutral-500); }
-html[data-design="modern"] .phone-color-chip { background:var(--modern-surface); border-color:var(--modern-line); }
 /* A tall photo caption plus colour names must remain reachable on laptop screens. */
 @media(min-width:1024px) and (max-height:799px) { .phone-media-rail { position:static; } }

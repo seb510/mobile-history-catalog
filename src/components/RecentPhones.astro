@@ -30,7 +30,6 @@ const dateLabel = (date: string) => new Intl.DateTimeFormat(locale === 'uk' ? 'u
 </section>}
 <style>
   .recent-phone { transition:border-color var(--motion-image) var(--motion-easing),background-color var(--motion-image) var(--motion-easing),box-shadow var(--motion-image) var(--motion-easing); }
-  :global(html[data-design="modern"]) .recent-phone { border-radius:12px; }
   .recent-phone:focus-visible { outline:2px solid var(--color-orange-500); outline-offset:3px; }
   @media (hover:hover) and (pointer:fine) { .recent-phone:hover { border-color:var(--color-orange-500); background:var(--color-neutral-900); } }
   @media (prefers-reduced-motion:reduce) { .recent-phone { transition:none; } }

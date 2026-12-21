@@ -40,7 +40,6 @@ html:has(.feedback-dialog[open]) { overflow:hidden; }
 }
 @keyframes feedback-success-pop { 0% { opacity:0; transform:scale(.7); } 70% { transform:scale(1.08); } 100% { opacity:1; transform:scale(1); } }
 @keyframes feedback-success-check { to { stroke-dashoffset:0; } }
-@media(max-width:639px) { .feedback-dialog { width:100%; max-height:calc(100dvh - 1rem); margin:auto 0 0; border-radius:1.25rem 1.25rem 0 0; padding:1.25rem 1rem max(1.25rem,env(safe-area-inset-bottom)); } html[data-design="modern"] .feedback-dialog { border-radius:1.25rem 1.25rem 0 0; } .feedback-fields { grid-template-columns:1fr; } }
+@media(max-width:639px) { .feedback-dialog { width:100%; max-height:calc(100dvh - 1rem); margin:auto 0 0; border-radius:1.25rem 1.25rem 0 0; padding:1.25rem 1rem max(1.25rem,env(safe-area-inset-bottom)); } .feedback-fields { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:no-preference) { .feedback-dialog[open] { animation:gallery-photo-enter var(--motion-enter) var(--motion-easing) both; } }
 @media(hover:hover) and (pointer:fine) { .feedback-launch:hover { border-color:var(--color-orange-500); } }
-@media(forced-colors:active) { html[data-design="modern"] :is(.feedback-launch,.feedback-dialog) { background:Canvas; color:CanvasText; border-color:CanvasText; backdrop-filter:none; } }

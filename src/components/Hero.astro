@@ -31,14 +31,8 @@ const yearsSpan = new Date().getFullYear() - minYear + 1;
 
 const copy = HOME_EDITORIAL[locale];
 const coverCopy = HOME_COVER_REFRESH[locale];
-const sk65Copy = {
-  uk: { story: 'Поверни корпус, щоб відкрити QWERTY', details: ['Поворот на 90°', 'Повна клавіатура'], open: 'Розгорнута QWERTY' },
-  ru: { story: 'Поверни корпус, чтобы открыть QWERTY', details: ['Поворот на 90°', 'Полная клавиатура'], open: 'Раскрытая QWERTY' },
-  en: { story: 'Twist the body to reveal the QWERTY keyboard', details: ['90° rotation', 'Full keyboard'], open: 'QWERTY open' },
-}[locale];
 const covers = [
-  { edition: 'magazine', slug: 'motorola-razr-v3', closedFile: '/museum-closed.webp', copy: coverCopy },
-  { edition: 'modern', slug: 'siemens-sk65', copy: sk65Copy },
+  { slug: 'motorola-razr-v3', closedFile: '/museum-closed.webp', copy: coverCopy },
 ];
 const projectCopy = PROJECT_PRESENTATION[locale];
 const pair = ['nokia-3250', 'sony-ericsson-k750i'].map(slug => phones.find(p => slugOf(p) === slug));
@@ -116,7 +110,7 @@ const stats = [
     if (cover.closedFile && 'closed' in cover.copy) {
       views.push({ image: coverPhone.data.gallery?.find(image => image.image.endsWith(cover.closedFile))?.image, label: cover.copy.closed });
     }
-    return <a data-home-edition={cover.edition} href={localePath(locale, `/phones/${cover.slug}/`)} class="home-cover-feature editorial-card group block overflow-hidden rounded-sm border border-neutral-700 bg-neutral-900 focus-visible:-outline-offset-4 motion-ui">
+    return <a href={localePath(locale, `/phones/${cover.slug}/`)} class="home-cover-feature editorial-card group block overflow-hidden rounded-sm border border-neutral-700 bg-neutral-900 focus-visible:-outline-offset-4 motion-ui">
     <div class="home-feature-meta flex items-center justify-between gap-3 border-b border-neutral-800 px-5 py-3"><span class="editorial-kicker text-orange-500">{coverCopy.feature}</span><span class="text-sm font-bold tabular-nums text-neutral-400">{year}</span></div>
     <div class:list={['home-cover-media grid items-end gap-2 bg-neutral-800/50 px-4 pt-5 sm:px-6', views.length > 1 && 'grid-cols-[1.2fr_.8fr]']}>
       {views.map((view,index)=><div class="min-w-0"><div class:list={['relative flex items-center justify-center',index===0?'h-60 sm:h-80':'h-44 sm:h-60']}>{view.image ? <><img data-image-fallback src={view.image} alt={`${brand} ${model} — ${view.label}`} width="400" height="600" loading={cover.edition === 'modern' ? 'lazy' : 'eager'} fetchpriority={cover.edition === 'magazine' && index === 0 ? 'high' : 'auto'} class="h-full w-full object-contain" /><div data-image-fallback-placeholder class="absolute inset-0 hidden items-center justify-center"><PlaceholderArt class="h-full w-full text-neutral-600" /></div></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}</div><p class="py-3 text-center text-[0.65rem] uppercase tracking-widest text-neutral-500">{view.label}</p></div>)}

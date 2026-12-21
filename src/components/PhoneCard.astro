@@ -187,9 +187,5 @@ const searchKey = `${data.brand} ${data.model}`.toLowerCase();
   @media (min-width: 640px) {
     .phone-card-frame { --price-inset: 1.25rem; }
     .phone-card-frame--compact { --price-inset: .875rem; }
-    :global(html[data-design="modern"]) .phone-card-frame--compact { --price-inset: clamp(.65rem, 1.2vw, .95rem); }
-  }
-  @media (max-width: 639px) {
-    :global(html[data-design="modern"]) .phone-card-frame { --price-inset: .7rem; }
   }
 </style>

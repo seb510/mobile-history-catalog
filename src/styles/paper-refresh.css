@@ -1,266 +1,238 @@
 /* «Світлий папір» — оновлення редакції «Журнал» (2026-12-13).
-   Останній шар CSS, лише для html:not([data-design="modern"]). Сучасна редакція не змінюється.
+   Значення палітри — у tokens.css; правила тут спільні для обох редакцій і беруть кольори з токенів.
    Ідея: світліший теплий папір, фото на чистому світлому тлі, тонкі волосяні лінії замість
    рамок і щільних піщаних плашок, більше повітря. Мідний акцент і шрифти лишаються. */
 
-/* Світла тема: явний вибір або системна без явного вибору. */
-html:not([data-design="modern"])[data-theme="light"] {
-  --color-neutral-950: #fcfaf6; /* сторінка */
-  --color-neutral-900: #f6f2eb; /* панелі */
-  --color-neutral-800: #e7e0d4; /* лінії й заглушки */
-  --color-neutral-700: #d3c9b9; /* виразніші лінії */
-  --paper-panel: #f8f5ef;
-  --paper-rule: #e4dccf;
-  --paper-stage: #ffffff;
-  --paper-air: clamp(3rem, 6vw, 4.5rem);
-}
-@media (prefers-color-scheme: light) {
-  html:not([data-design="modern"]):not([data-theme]) {
-    --color-neutral-950: #fcfaf6;
-    --color-neutral-900: #f6f2eb;
-    --color-neutral-800: #e7e0d4;
-    --color-neutral-700: #d3c9b9;
-    --paper-panel: #f8f5ef;
-    --paper-rule: #e4dccf;
-    --paper-stage: #ffffff;
-  }
-}
-/* Темна тема «Журналу»: та сама структура, тло фото трохи світліше за сторінку. */
-html:not([data-design="modern"]) {
-  --paper-stage: color-mix(in srgb, var(--color-neutral-950) 55%, var(--color-neutral-900));
-  --paper-air: clamp(3rem, 6vw, 4.5rem);
-}
 
 /* Фото на чистому тлі замість піщаних плашок. */
-html:not([data-design="modern"]) :is(.phone-card-media, .home-cover-media, .phone-gallery-stage) {
-  background: var(--paper-stage);
+html[lang] :is(.phone-card-media, .home-cover-media, .phone-gallery-stage) {
+  background: var(--surface-stage);
 }
-html:not([data-design="modern"]) .recent-phone > div:first-child { background: var(--paper-stage); }
-html:not([data-design="modern"]) .phone-card-media { border-bottom-color: var(--paper-rule); }
+html[lang] .recent-phone > div:first-child { background: var(--surface-stage); }
+html[lang] .phone-card-media { border-bottom-color: var(--line); }
 
 /* Картки: світла поверхня й волосяна лінія, без важкої тіні. */
-html:not([data-design="modern"]) :is(.editorial-card, .recent-phone) {
-  background: var(--paper-stage);
-  border-color: var(--paper-rule);
+html[lang] :is(.editorial-card, .recent-phone) {
+  background: var(--surface-stage);
+  border-color: var(--line);
   box-shadow: none;
 }
 
 /* Річні групи каталогу: без суцільної панелі, лише тонка лінія над роком. */
-html:not([data-design="modern"]) .catalog-timeline [data-year-group] {
+html[lang] .catalog-timeline [data-year-group] {
   background: transparent;
   border-width: 1px 0 0;
-  border-color: var(--paper-rule);
+  border-color: var(--line);
   padding-inline: 0;
 }
 
 /* Блоки сторінки телефону: тонші межі, легше тло. */
-html:not([data-design="modern"]) .phone-photo-block { background: var(--paper-panel); border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .phone-gallery-stage { border-color: var(--paper-rule); border-top-width: 2px; }
-html:not([data-design="modern"]) .phone-story-section { border-top-width: 1px; border-top-color: var(--paper-rule); }
+html[lang] .phone-photo-block { background: var(--surface-panel); border-color: var(--line); }
+html[lang] .phone-gallery-stage { border-color: var(--line); border-top-width: 2px; }
+html[lang] .phone-story-section { border-top-width: 1px; border-top-color: var(--line); }
 
 /* Великі редакційні блоки головної. */
-html:not([data-design="modern"]) :is(.generation-feature, .home-project) { background: var(--paper-panel); }
-html:not([data-design="modern"]) .home-cover-feature > .grid { background: var(--paper-stage); }
+html[lang] :is(.generation-feature, .home-project) { background: var(--surface-panel); }
+html[lang] .home-cover-feature > .grid { background: var(--surface-stage); }
 
 /* Більше повітря між секціями головної. */
-html:not([data-design="modern"]) main > section + section { margin-top: var(--paper-air); }
+html[lang] main > section + section { margin-top: var(--space-section); }
 
 /* ── Нові дані: конструкція й вага на картці, «паспорт» моделі під заголовком ── */
 .phone-card-facts { margin: .125rem 0 0; color: var(--color-neutral-500); font-size: .75rem; font-variant-numeric: tabular-nums; }
-html[data-design="modern"] :is(.phone-card-facts, .phone-passport) { display: none; }
 
-html:not([data-design="modern"]) .phone-passport {
+html[lang] .phone-passport {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: -.5rem 0 1.75rem;
-  border-block: 1px solid var(--paper-rule);
+  border-block: 1px solid var(--line);
 }
-html:not([data-design="modern"]) .phone-passport > div { min-width: 0; padding: .75rem .875rem .75rem 0; }
-html:not([data-design="modern"]) .phone-passport > div:nth-child(even) { padding-inline-start: .875rem; border-inline-start: 1px solid var(--paper-rule); }
-html:not([data-design="modern"]) .phone-passport > div:nth-child(n+3) { border-top: 1px solid var(--paper-rule); }
-html:not([data-design="modern"]) .phone-passport dt { color: var(--color-orange-500); font-size: .6875rem; font-weight: 700; letter-spacing: .04em; }
-html:not([data-design="modern"]) .phone-passport dd { margin: .25rem 0 0; color: var(--color-neutral-200); font-size: .875rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+html[lang] .phone-passport > div { min-width: 0; padding: .75rem .875rem .75rem 0; }
+html[lang] .phone-passport > div:nth-child(even) { padding-inline-start: .875rem; border-inline-start: 1px solid var(--line); }
+html[lang] .phone-passport > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+html[lang] .phone-passport dt { color: var(--color-orange-500); font-size: .6875rem; font-weight: 700; letter-spacing: .04em; }
+html[lang] .phone-passport dd { margin: .25rem 0 0; color: var(--color-neutral-200); font-size: .875rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
 @media (min-width: 768px) {
-  html:not([data-design="modern"]) .phone-passport { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  html:not([data-design="modern"]) .phone-passport > div { padding-inline: 1rem; border-top: 0 !important; }
-  html:not([data-design="modern"]) .phone-passport > div:first-child { padding-inline-start: 0; }
-  html:not([data-design="modern"]) .phone-passport > div + div { border-inline-start: 1px solid var(--paper-rule); }
+  html[lang] .phone-passport { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  html[lang] .phone-passport > div { padding-inline: 1rem; border-top: 0 !important; }
+  html[lang] .phone-passport > div:first-child { padding-inline-start: 0; }
+  html[lang] .phone-passport > div + div { border-inline-start: 1px solid var(--line); }
 }
 
 /* ── Іконки й вкладки: навігація сторінки телефону як журнальні рубрики ── */
-html:not([data-design="modern"]) .phone-magazine-nav { gap: 0; border: 0; border-bottom: 1px solid var(--paper-rule); background: transparent; padding: 0; }
-html:not([data-design="modern"]) .phone-magazine-nav .control-button {
+html[lang] .phone-magazine-nav { gap: 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 0; }
+html[lang] .phone-magazine-nav .control-button {
   display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
   min-height: 2.75rem; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px;
   background: transparent; color: var(--color-neutral-400); font-weight: 600;
   transition: color var(--motion-ui) var(--motion-easing), border-color var(--motion-ui) var(--motion-easing);
 }
-html:not([data-design="modern"]) .phone-magazine-nav .control-button svg { flex: none; color: var(--color-orange-500); }
-html:not([data-design="modern"]) .phone-magazine-nav .control-button:focus-visible { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
+html[lang] .phone-magazine-nav .control-button svg { flex: none; color: var(--color-orange-500); }
+html[lang] .phone-magazine-nav .control-button:focus-visible { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
 @media (max-width: 479px) {
-  html:not([data-design="modern"]) .phone-magazine-nav .control-button { flex-direction: column; gap: .2rem; font-size: .6875rem; }
+  html[lang] .phone-magazine-nav .control-button { flex-direction: column; gap: .2rem; font-size: .6875rem; }
 }
 
 /* Кнопки на фото карток: без рамок, тихі іконки на світлій підкладці. */
-html:not([data-design="modern"]) :is(.favorite-toggle-icon, .phone-video-badge) {
+html[lang] :is(.favorite-toggle-icon, .phone-video-badge) {
   border-color: transparent;
-  background: color-mix(in srgb, var(--paper-stage) 88%, transparent);
+  background: color-mix(in srgb, var(--surface-stage) 88%, transparent);
   color: var(--color-neutral-400);
 }
 /* Позначена модель: білий знак на суцільному мідному тлі, щоб вони не зливалися. */
-html:not([data-design="modern"]) .favorite-toggle-icon[aria-pressed="true"] { background: var(--accent-solid); color: #fff; }
+html[lang] .favorite-toggle-icon[aria-pressed="true"] { background: var(--accent-solid); color: #fff; }
 
 /* ── Подача: роки каталогу як журнальні рубрики ── */
-html:not([data-design="modern"]) [data-year-heading] { border-bottom: 0; padding-bottom: 0; margin-bottom: 1rem; }
-html:not([data-design="modern"]) [data-year-heading] h2 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1; letter-spacing: -.03em; }
-html:not([data-design="modern"]) [data-year-heading]::after { content: ""; flex: 1; align-self: center; height: 1px; background: var(--paper-rule); }
-html:not([data-design="modern"]) [data-year-count] { border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .era-heading { border-top: 3px solid var(--color-orange-500) !important; padding-top: 1.25rem !important; }
-html:not([data-design="modern"]) .catalog-timeline [data-year-group] { border-top: 0; padding-top: .5rem; }
+html[lang] [data-year-heading] { border-bottom: 0; padding-bottom: 0; margin-bottom: 1rem; }
+html[lang] [data-year-heading] h2 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1; letter-spacing: -.03em; }
+html[lang] [data-year-heading]::after { content: ""; flex: 1; align-self: center; height: 1px; background: var(--line); }
+html[lang] [data-year-count] { border-color: var(--line); }
+html[lang] .era-heading { border-top: var(--rule-accent) solid var(--color-orange-500) !important; padding-top: 1.25rem !important; }
+html[lang] .catalog-timeline [data-year-group] { border-top: 0; padding-top: .5rem; }
 
 /* ── Легка анімація: лише з мишею, без руху для reduced-motion ── */
 @media (prefers-reduced-motion: no-preference) {
   /* Фото збільшується повільно й на окремому шарі, щоб не тремтіло при перерисовці. */
-  html:not([data-design="modern"]) :is(.phone-card-media, .recent-phone > div:first-child, .home-cover-media) img {
+  html[lang] :is(.phone-card-media, .recent-phone > div:first-child, .home-cover-media) img {
     transition: transform 520ms cubic-bezier(.25, .1, .25, 1);
     will-change: transform; backface-visibility: hidden; transform: translateZ(0);
   }
-  html:not([data-design="modern"]) .phone-masthead { animation: paper-rise var(--motion-enter) var(--motion-easing) both; }
-  html:not([data-design="modern"]) .phone-passport { animation: paper-rise var(--motion-enter) var(--motion-easing) 80ms both; }
+  html[lang] .phone-masthead { animation: paper-rise var(--motion-enter) var(--motion-easing) both; }
+  html[lang] .phone-passport { animation: paper-rise var(--motion-enter) var(--motion-easing) 80ms both; }
   @keyframes paper-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
   @media (hover: hover) and (pointer: fine) {
-    html:not([data-design="modern"]) :is(.editorial-card:hover .phone-card-media, .recent-phone:hover > div:first-child, .home-cover-feature:hover .home-cover-media) img { transform: translateZ(0) scale(1.025); }
-    html:not([data-design="modern"]) .phone-magazine-nav .control-button:hover { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
-    html:not([data-design="modern"]) :is(.favorite-toggle-icon:not([aria-pressed="true"]), .phone-video-badge):hover { color: var(--color-orange-500); }
+    html[lang] :is(.editorial-card:hover .phone-card-media, .recent-phone:hover > div:first-child, .home-cover-feature:hover .home-cover-media) img { transform: translateZ(0) scale(1.025); }
+    html[lang] .phone-magazine-nav .control-button:hover { color: var(--color-neutral-100); border-bottom-color: var(--color-orange-500); }
+    html[lang] :is(.favorite-toggle-icon:not([aria-pressed="true"]), .phone-video-badge):hover { color: var(--color-orange-500); }
   }
 }
 
 /* ── Другий прохід (2026-12-13): порівняння, бренди, журнал оновлень ── */
 
 /* Порівняння: слоти як картки на чистому тлі, панель дій без підкладки. */
-html:not([data-design="modern"]) .compare-selected { background: var(--paper-stage); border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .compare-slot-image { background: transparent; }
-html:not([data-design="modern"]) .compare-character { border-left-width: 1px; }
-html:not([data-design="modern"]) .compare-actions { background: transparent; border: 0; border-bottom: 1px solid var(--paper-rule); border-radius: 0; padding-inline: 0; }
-html:not([data-design="modern"]) .compare-summary { background: transparent; border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .compare-table { background: var(--paper-stage); border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .compare-table .compare-table-head { background: var(--paper-panel); border-bottom-width: 1px; border-bottom-color: var(--color-orange-500); }
-html:not([data-design="modern"]) .compare-table .compare-spec-row { border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .compare-table .compare-spec-row > * { border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .compare-table .compare-spec-row > :first-child { background: transparent; color: var(--color-neutral-500); }
-html:not([data-design="modern"]) .compare-table .compare-spec-row:nth-child(even) { background: color-mix(in srgb, var(--paper-panel) 55%, transparent); }
+html[lang] .compare-selected { background: var(--surface-stage); border-color: var(--line); }
+html[lang] .compare-slot-image { background: transparent; }
+html[lang] .compare-character { border-left-width: 1px; }
+html[lang] .compare-actions { background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding-inline: 0; }
+html[lang] .compare-summary { background: transparent; border-color: var(--line); }
+html[lang] .compare-table { background: var(--surface-stage); border-color: var(--line); }
+html[lang] .compare-table .compare-table-head { background: var(--surface-panel); border-bottom-width: 1px; border-bottom-color: var(--color-orange-500); }
+html[lang] .compare-table .compare-spec-row { border-color: var(--line); }
+html[lang] .compare-table .compare-spec-row > * { border-color: var(--line); }
+html[lang] .compare-table .compare-spec-row > :first-child { background: transparent; color: var(--color-neutral-500); }
+html[lang] .compare-table .compare-spec-row:nth-child(even) { background: color-mix(in srgb, var(--surface-panel) 55%, transparent); }
 
 /* Бренди: логотип просто на картці, без другої рамки навколо плашки. */
-html:not([data-design="modern"]) .brand-index-logo { border-color: transparent; box-shadow: none; }
-html:not([data-design="modern"]) .brand-index-card .card-copy,
-html:not([data-design="modern"]) .brand-index-action { border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .brand-index-meta .text-xs { letter-spacing: .04em; }
+html[lang] .brand-index-logo { border-color: transparent; box-shadow: none; }
+html[lang] .brand-index-card .card-copy,
+html[lang] .brand-index-action { border-color: var(--line); }
+html[lang] .brand-index-meta .text-xs { letter-spacing: .04em; }
 
 /* Журнал оновлень: дата як заголовок рубрики, пункти — тонкий список. */
-html:not([data-design="modern"]) .update-entry { border-top: 3px solid var(--color-orange-500); padding-top: 1.25rem; }
-html:not([data-design="modern"]) .update-entry > time {
+html[lang] .update-entry { border-top: var(--rule-accent) solid var(--color-orange-500); padding-top: 1.25rem; }
+html[lang] .update-entry > time {
   display: flex; align-items: center; gap: 1rem;
   color: var(--color-neutral-100); font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.1; letter-spacing: -.03em;
 }
-html:not([data-design="modern"]) .update-entry > time::after { content: ""; flex: 1; height: 1px; background: var(--paper-rule); }
-html:not([data-design="modern"]) .update-entry ul > li {
-  position: relative; border-left: 0; padding: .875rem 0 0 1.125rem; border-top: 1px solid var(--paper-rule);
+html[lang] .update-entry > time::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+html[lang] .update-entry ul > li {
+  position: relative; border-left: 0; padding: .875rem 0 0 1.125rem; border-top: 1px solid var(--line);
 }
-html:not([data-design="modern"]) .update-entry ul > li:first-child { border-top: 0; padding-top: 0; }
-html:not([data-design="modern"]) .update-entry ul > li::before {
+html[lang] .update-entry ul > li:first-child { border-top: 0; padding-top: 0; }
+html[lang] .update-entry ul > li::before {
   content: ""; position: absolute; left: 0; top: calc(.875rem + .55em); width: .375rem; height: .375rem; background: var(--color-orange-500);
 }
-html:not([data-design="modern"]) .update-entry ul > li:first-child::before { top: .55em; }
-html:not([data-design="modern"]) .update-entry ul { gap: .875rem; }
-html:not([data-design="modern"]) .update-phone { background: var(--paper-stage); border-color: var(--paper-rule); }
+html[lang] .update-entry ul > li:first-child::before { top: .55em; }
+html[lang] .update-entry ul { gap: .875rem; }
+html[lang] .update-phone { background: var(--surface-stage); border-color: var(--line); }
 
 /* Сторінки ОС: версії як хронологія — без суцільних плашок, тонка лінія й мідна мітка. */
-html:not([data-design="modern"]) .platform-version-card {
-  position: relative; background: transparent; border: 0; border-top: 1px solid var(--paper-rule); border-radius: 0; padding-inline: 0 0;
+html[lang] .platform-version-card {
+  position: relative; background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding-inline: 0 0;
 }
-html:not([data-design="modern"]) .platform-version-card::before {
+html[lang] .platform-version-card::before {
   content: ""; position: absolute; top: -1px; left: 0; width: 3rem; height: 3px; background: var(--color-orange-500);
 }
-html:not([data-design="modern"]) :is(.platform-picture, .platform-history-card, a.platform-link.bg-neutral-900) { background: var(--paper-stage); border-color: var(--paper-rule); }
-html:not([data-design="modern"]) a.platform-link:not(.bg-neutral-900) { border-color: var(--paper-rule); }
+html[lang] :is(.platform-picture, .platform-history-card, a.platform-link.bg-neutral-900) { background: var(--surface-stage); border-color: var(--line); }
+html[lang] a.platform-link:not(.bg-neutral-900) { border-color: var(--line); }
 
 /* Сторінки брендів: факти як рядок журнальних даних, звук — на чистому тлі. */
-html:not([data-design="modern"]) .brand-fact { background: transparent; border-left-width: 1px; border-left-color: var(--paper-rule); }
-html:not([data-design="modern"]) .brand-fact:first-child { border-left-color: var(--color-orange-500); }
-html:not([data-design="modern"]) :is(.phone-audio, .phone-video) { background: var(--paper-stage); border-color: var(--paper-rule); }
+html[lang] .brand-fact { background: transparent; border-left-width: 1px; border-left-color: var(--line); }
+html[lang] .brand-fact:first-child { border-left-color: var(--color-orange-500); }
+html[lang] :is(.phone-audio, .phone-video) { background: var(--surface-stage); border-color: var(--line); }
 
 /* ── Третій прохід (2026-12-13): каталог, головна, картки ── */
 
 /* Фільтри каталогу: рубрика з мідною лінією замість піщаної коробки; поля — білі. */
-html:not([data-design="modern"]) .catalog-tools {
-  background: transparent; border: 0; border-top: 3px solid var(--color-orange-500); border-radius: 0; box-shadow: none;
+html[lang] .catalog-tools {
+  background: transparent; border: 0; border-top: var(--rule-accent) solid var(--color-orange-500); border-radius: 0; box-shadow: none;
 }
-html:not([data-design="modern"]) .catalog-tools :is(.catalog-search-field, .filter-select-trigger) {
-  background: var(--paper-stage); border-color: var(--paper-rule);
+html[lang] .catalog-tools :is(.catalog-search-field, .filter-select-trigger) {
+  background: var(--surface-stage); border-color: var(--line);
 }
-html:not([data-design="modern"]) .catalog-tools .catalog-search-field input { background: transparent; }
-html:not([data-design="modern"]) .catalog-year-index { background: transparent; border-color: var(--paper-rule); }
+html[lang] .catalog-tools .catalog-search-field input { background: transparent; }
+html[lang] .catalog-year-index { background: transparent; border-color: var(--line); }
 
 /* Навігація тем на головній: рядок рубрик без плашок. */
-html:not([data-design="modern"]) .home-topic-nav ul { background: transparent; border: 0; border-block: 1px solid var(--paper-rule); gap: 0; }
-html:not([data-design="modern"]) .home-topic-nav li { background: transparent; }
-html:not([data-design="modern"]) .home-topic-nav li + li { border-inline-start: 1px solid var(--paper-rule); }
-html:not([data-design="modern"]) .home-topic-nav a { background: transparent; }
+html[lang] .home-topic-nav ul { background: transparent; border: 0; border-block: 1px solid var(--line); gap: 0; }
+html[lang] .home-topic-nav li { background: transparent; }
+html[lang] .home-topic-nav li + li { border-inline-start: 1px solid var(--line); }
+html[lang] .home-topic-nav a { background: transparent; }
 @media (max-width: 639px) {
-  html:not([data-design="modern"]) .home-topic-nav li + li { border-inline-start: 0; border-top: 1px solid var(--paper-rule); }
+  html[lang] .home-topic-nav li + li { border-inline-start: 0; border-top: 1px solid var(--line); }
 }
 @media (hover: hover) and (pointer: fine) {
-  html:not([data-design="modern"]) .home-topic-nav a:hover { color: var(--color-orange-500); }
+  html[lang] .home-topic-nav a:hover { color: var(--color-orange-500); }
 }
 
 /* Пара епохи: ліва частина без тла, телефони на білих картках. */
-html:not([data-design="modern"]) .generation-feature { background: transparent; border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .generation-feature-pair { background: var(--paper-panel); border-color: var(--paper-rule); }
+html[lang] .generation-feature { background: transparent; border-color: var(--line); }
+html[lang] .generation-feature-pair { background: var(--surface-panel); border-color: var(--line); }
 
 /* Віха на картці: тонша риска, спокійніший текст. */
-html:not([data-design="modern"]) .editorial-card .card-copy > p.border-l-2 { border-left-width: 1px; }
-html:not([data-design="modern"]) .catalog-video-filter { background: transparent; border-color: var(--paper-rule); }
+html[lang] .editorial-card .card-copy > p.border-l-2 { border-left-width: 1px; }
+html[lang] .catalog-video-filter { background: transparent; border-color: var(--line); }
 
 /* «Про проєкт»: зміст як тонкий список, візитівка на білому тлі з мідною рискою. */
-html:not([data-design="modern"]) .about-index a { background: transparent; border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .about-index a[aria-current] { background: var(--paper-stage); }
-html:not([data-design="modern"]) .about-identity { background: var(--paper-stage); border-color: var(--paper-rule); border-top: 3px solid var(--color-orange-500); }
+html[lang] .about-index a { background: transparent; border-color: var(--line); }
+html[lang] .about-index a[aria-current] { background: var(--surface-stage); }
+html[lang] .about-identity { background: var(--surface-stage); border-color: var(--line); border-top: var(--rule-accent) solid var(--color-orange-500); }
 
 /* Футер відкривається тією самою мідною рискою, що й рубрики сторінок. */
-html:not([data-design="modern"]) body > footer { border-top: 3px solid var(--color-orange-500); }
+html[lang] body > footer { border-top: var(--rule-accent) solid var(--color-orange-500); }
 
 /* ── Четвертий прохід (2026-12-13): кабінет «Мої телефони», футер ── */
 
 /* Статистика кабінету як рядок журнальних цифр: без плашок, тонкі розділювачі. */
-html:not([data-design="modern"]) .favorites-stats { gap: 0; border-block: 1px solid var(--paper-rule); }
-html:not([data-design="modern"]) .favorites-stats > div { background: transparent; border: 0; border-radius: 0; padding: .875rem 1rem; }
-html:not([data-design="modern"]) .favorites-stats > div:first-child { padding-inline-start: 0; }
-html:not([data-design="modern"]) .favorites-stats > div + div { border-inline-start: 1px solid var(--paper-rule); }
-html:not([data-design="modern"]) .favorites-stats dd { color: var(--color-orange-500); font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.1; letter-spacing: -.03em; }
+html[lang] .favorites-stats { gap: 0; border-block: 1px solid var(--line); }
+html[lang] .favorites-stats > div { background: transparent; border: 0; border-radius: 0; padding: .875rem 1rem; }
+html[lang] .favorites-stats > div:first-child { padding-inline-start: 0; }
+html[lang] .favorites-stats > div + div { border-inline-start: 1px solid var(--line); }
+html[lang] .favorites-stats dd { color: var(--color-orange-500); font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.1; letter-spacing: -.03em; }
 
 /* Акаунт — біла картка з мідною рискою; порожній стан — пунктирна рамка без тла. */
-html:not([data-design="modern"]) .favorites-account { background: var(--paper-stage); border-top: 3px solid var(--color-orange-500); }
-html:not([data-design="modern"]) .favorites-empty { background: transparent; border: 1px dashed var(--color-neutral-700); }
+html[lang] .favorites-account { background: var(--surface-stage); border-top: var(--rule-accent) solid var(--color-orange-500); }
+html[lang] .favorites-empty { background: transparent; border: 1px dashed var(--color-neutral-700); }
 
 /* Футер: та сама мідна риска, що й над рубриками. */
-html:not([data-design="modern"]) .site-footer.site-footer { border-top: 3px solid var(--color-orange-500); background: transparent; }
+html[lang] .site-footer.site-footer { border-top: var(--rule-accent) solid var(--color-orange-500); background: transparent; }
 
 /* Сторінка телефону: фотоблок без піщаного тла, таблиця характеристик — легкий реєстр. */
-html:not([data-design="modern"]) .phone-photo-block { background: transparent; }
-html:not([data-design="modern"]) .phone-spec-table :is(th, td) { border-color: var(--paper-rule); }
-html:not([data-design="modern"]) .phone-spec-table th { background: transparent; color: var(--color-neutral-500); }
-html:not([data-design="modern"]) .phone-spec-table tr:nth-child(even) > * { background: color-mix(in srgb, var(--paper-panel) 55%, transparent); }
-html:not([data-design="modern"]) .phone-spec-surface { background: var(--paper-stage); border-color: var(--paper-rule); }
+html[lang] .phone-photo-block { background: transparent; }
+html[lang] .phone-spec-table :is(th, td) { border-color: var(--line); }
+html[lang] .phone-spec-table th { background: transparent; color: var(--color-neutral-500); }
+html[lang] .phone-spec-table tr:nth-child(even) > * { background: color-mix(in srgb, var(--surface-panel) 55%, transparent); }
+html[lang] .phone-spec-surface { background: var(--surface-stage); border-color: var(--line); }
 
 /* «Еволюція телефонів» у «Журналі»: тепла чорнильна сцена з мідним акцентом
    замість бірюзової (бірюза лишається сучасній редакції). */
-html:not([data-design="modern"]) .evolution-dialog { background: #1a1713; }
-html:not([data-design="modern"]) .evolution-dialog .evolution {
+html[lang] .evolution-dialog { background: #1a1713; }
+html[lang] .evolution-dialog .evolution {
   --scene-bg: #1a1713; --scene-text: #f6f1e8; --scene-muted: #d4c9b8; --scene-accent: #f0a271; --scene-rule: #9a8a7466;
 }
-html:not([data-design="modern"]) .evolution-dialog .evolution .scene {
+html[lang] .evolution-dialog .evolution .scene {
   background: linear-gradient(118deg, #241f19, #17140f 63%, #2a221a);
 }
-html:not([data-design="modern"]) .evolution-dialog .evolution .photo-surface::after { background: #241f19; color: #f0a271; }
-html:not([data-design="modern"]) .evolution-dialog .evolution .photo-inspect svg { background: #241f19; }
+html[lang] .evolution-dialog .evolution .photo-surface::after { background: #241f19; color: #f0a271; }
+html[lang] .evolution-dialog .evolution .photo-inspect svg { background: #241f19; }

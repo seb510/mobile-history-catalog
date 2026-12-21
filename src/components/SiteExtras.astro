@@ -209,7 +209,6 @@ const copy = locale === 'en'
     .site-float-button:hover { border-color: var(--color-orange-500); }
   }
   :global(body:has(.privacy-notice:not([hidden]), #mobile-menu:not([hidden]), dialog[open])) .site-float-actions { visibility: hidden; }
-  :global(html[data-design="modern"]) .site-float-button { background: var(--modern-surface, var(--color-neutral-950)); }
 
   @media (prefers-reduced-motion: no-preference) {
     .site-float-button { transition: border-color var(--motion-image) var(--motion-easing), color var(--motion-image) var(--motion-easing), opacity var(--motion-image) var(--motion-easing), translate var(--motion-image) var(--motion-easing), display var(--motion-image) allow-discrete; }
