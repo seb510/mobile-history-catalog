@@ -78,8 +78,7 @@ const searchKey = `${data.brand} ${data.model}`.toLowerCase();
       </button>
       {(video || templateCard) && <button type="button" hidden class="phone-card-media-action phone-video-badge absolute bottom-2 right-2 z-10 inline-flex items-center justify-center rounded-sm border border-neutral-600 bg-neutral-950 text-neutral-200" title={`${videoLabel} · ${modelName}`} aria-label={`${videoLabel} · ${modelName}`} aria-haspopup="dialog" aria-controls="card-video-dialog" data-card-video={video?.id ?? ""} data-video-model={modelName} data-video-author={video?.author}>
         <span class="phone-video-badge-icon" aria-hidden="true">
-          <Icon name="video" size={15} class="icon-edition-magazine" />
-          <svg class="icon-edition-modern" viewBox="0 0 16 16" width="13" height="13" fill="currentColor"><path d="M6 3.5v9l6.5-4.5z"/></svg>
+          <Icon name="video" size={15} />
         </span>
       </button>}
     </div>
