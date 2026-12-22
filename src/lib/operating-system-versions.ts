@@ -99,8 +99,19 @@ const series40 = [
   { id: 'series-40-asha-touch', title: 'Series 40 · Asha Full Touch', released:'2012' },
 ];
 
+const maemo: Version[] = [
+  { id:'maemo-1', title:'Maemo 1 · OS2005', match:/\bmaemo 1\b/i, released:'2005-11' },
+  { id:'maemo-2', title:'Maemo 2 · OS2006', match:/\bmaemo 2\b/i, released:'2006-06' },
+  { id:'maemo-3', title:'Maemo 3 · OS2007', match:/\bmaemo 3\b/i, released:'2007-01' },
+  { id:'maemo-4', title:'Maemo 4 · OS2008', match:/\bmaemo 4(?:\.0)?\b(?!\.1)/i, released:'2007-11' },
+  { id:'maemo-4-1', title:'Maemo 4.1 · Diablo', match:/\bmaemo 4\.1\b/i, released:'2008-06' },
+  { id:'maemo-5', title:'Maemo 5 · Fremantle', match:/\bmaemo 5\b/i, released:'2009-11' },
+  { id:'meego-1-2', title:'MeeGo 1.2 · Harmattan', match:/\bmeego 1\.2\b/i, released:'2011-09' },
+];
+
 export function versionFor(platform: string, os: string): Omit<Version, 'match'> | undefined {
   if (platform === 'symbian') return symbian.find(version => version.match.test(os));
+  if (platform === 'maemo-meego') return maemo.find(version => version.match.test(os));
   if (platform === 'windows-mobile') return windowsMobile.find(version => version.match.test(os));
   if (platform === 'windows-phone') return windowsPhone.find(version => version.match.test(os));
   if (platform === 'series-40' && /\b(?:Asha (?:Full )?Touch|Developer Platform 2\.0)\b/i.test(os)) {
@@ -114,7 +125,7 @@ export function versionFor(platform: string, os: string): Omit<Version, 'match'>
     const [, edition, pack] = series;
     return { id: edition.toLowerCase().replace(' ', '-') + (pack ? '-fp' + pack : ''), title: 'Series 40 ' + edition + (pack ? ' FP' + pack : '') };
   }
-  const version = os.match(/^(Android|iOS|iPhone OS|Windows Mobile|Windows Phone|HarmonyOS|Maemo|MeeGo)\s+(\d+(?:\.\d+)*)/i);
+  const version = os.match(/^(Android|iOS|iPhone OS|Windows Mobile|Windows Phone|HarmonyOS)\s+(\d+(?:\.\d+)*)/i);
   if (version) {
     const [, family, number] = version;
     return { id: family.toLowerCase().replaceAll(' ', '-') + '-' + number.replaceAll('.', '-'), title: family + ' ' + number };
@@ -132,6 +143,7 @@ export function formatReleased(released: string, locale: Locale): string {
 export function curatedVersions(platform: string): readonly Omit<Version, 'match'>[] {
   if (platform === 'ios') return iosReleases;
   if (platform === 'symbian') return symbian;
+  if (platform === 'maemo-meego') return maemo;
   if (platform === 'windows-mobile') return windowsMobile;
   if (platform === 'windows-phone') return windowsPhone;
   if (platform === 'android') return androidReleases;

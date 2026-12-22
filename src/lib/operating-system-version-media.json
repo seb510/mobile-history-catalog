@@ -789,5 +789,55 @@
       "ru": "Фото меню Nokia 6230i",
       "en": "Photo of the Nokia 6230i menu"
     }
+  },
+  "maemo-1": {
+    "image": "/images/operating-systems/maemo-770.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokia_770_with_Linux_article_on_screen.jpg",
+    "license": "Public domain",
+    "artist": "Andrew McMillan",
+    "caption": {
+      "uk": "Nokia 770 зі статтею у браузері. Версію системи на фото не зазначено.",
+      "en": "A Nokia 770 showing an article in the browser. The photo does not state the system version."
+    }
+  },
+  "maemo-3": {
+    "image": "/images/operating-systems/maemo-n800.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:BarCamp_Montr%C3%A9al_2_-_Nokia_N800_(502008175).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Simon Law",
+    "caption": {
+      "uk": "Nokia N800 у руках на зустрічі BarCamp у Монреалі.",
+      "en": "A Nokia N800 in hand at a BarCamp meeting in Montréal."
+    }
+  },
+  "maemo-4": {
+    "image": "/images/operating-systems/maemo-n810.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokia_N810_Internet_Tablet_(26313110066).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "htomari",
+    "caption": {
+      "uk": "Домашній екран на Nokia N810: ярлики ліворуч і аплет годинника.",
+      "en": "The home screen on a Nokia N810: shortcuts on the left and a clock applet."
+    }
+  },
+  "maemo-5": {
+    "image": "/images/operating-systems/maemo-n900.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokia_N900-1.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ilya Voyager",
+    "caption": {
+      "uk": "Nokia N900 з кириличною розкладкою.",
+      "en": "A Nokia N900 with a Cyrillic keyboard layout."
+    }
+  },
+  "meego-1-2": {
+    "image": "/images/operating-systems/meego-n9.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokia_N9.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Animist",
+    "caption": {
+      "uk": "Екран застосунків MeeGo Harmattan на Nokia N9.",
+      "en": "The MeeGo Harmattan app view on a Nokia N9."
+    }
   }
 }

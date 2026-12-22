@@ -108,5 +108,15 @@
       "ru": "Фото экрана Siemens CX65",
       "en": "Photo of the Siemens CX65 display"
     }
+  },
+  "maemo-meego": {
+    "image": "/images/operating-systems/maemo-meego.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Nokia_N900.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Georgy90",
+    "caption": {
+      "uk": "Nokia N900 із висунутою клавіатурою",
+      "en": "The Nokia N900 with its keyboard out"
+    }
   }
 }
