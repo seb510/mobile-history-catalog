@@ -226,26 +226,26 @@ export default function CompareIsland({ phones, locale, strings }: Props) {
             aria-label={strings.compare.swap}
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
-              <path d="M4 7h15l-3-3M20 17H5l3 3" />
+              <g className="icon-edition-magazine"><path d="M4 7h15l-3-3M20 17H5l3 3" /></g><g className="icon-edition-modern"><path d="M3 8h13M16 4.5 21.5 8 16 11.5zM21 16H8M8 12.5 2.5 16 8 19.5z" /></g>
             </svg>
             <span>{strings.compare.swap}</span>
           </button>
           <button type="button" className="control-button compare-action-icon" title={editorial.differences} aria-label={editorial.differences} aria-pressed={differencesOnly} onClick={() => setDifferencesOnly(!differencesOnly)}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
-              <path d="M4 5h16l-6.5 7.2V19l-3 1v-7.8L4 5Z" />
+              <g className="icon-edition-magazine"><path d="M4 5h16l-6.5 7.2V19l-3 1v-7.8L4 5Z" /></g><g className="icon-edition-modern"><path d="M5 9h14M5 15h14M16 4 8 20" /></g>
             </svg>
             <span>{editorial.differences}</span>
           </button>
           <button type="button" className="control-button compare-action-icon" title={editorial.copyLink} aria-label={editorial.copyLink} onClick={copyLink}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
-              <rect x="8" y="8" width="12" height="12" rx="1.5" />
-              <path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8" />
+              <g className="icon-edition-magazine"><rect x="8" y="8" width="12" height="12" rx="1.5" />
+              <path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8" /></g><g className="icon-edition-modern"><path d="M10 5H3v14h7M14 5h7v14h-7M8 12h8" /></g>
             </svg>
             <span>{editorial.copyLink}</span>
           </button>
           <button type="button" className="control-button compare-action-icon" title={strings.compare.reset} aria-label={strings.compare.reset} onClick={resetComparison}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5">
-              <path d="M4 7v5h5M5.2 12a7 7 0 1 0 2-5" />
+              <g className="icon-edition-magazine"><path d="M4 7v5h5M5.2 12a7 7 0 1 0 2-5" /></g><g className="icon-edition-modern"><path d="M13 6H4v14h16V6M13 2.5v7L18 6z" /></g>
             </svg>
             <span>{strings.compare.reset}</span>
           </button>
@@ -434,7 +434,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
         <span className="compare-picker-slot-label hidden">{slot === 'a' ? COMPARE_DESIGN[locale].first : COMPARE_DESIGN[locale].second}</span>
       </label>
       <div className="catalog-search-field">
-      <svg strokeLinejoin="round" strokeLinecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true"><circle cx="10.75" cy="10.75" r="6.75" /><path d="m16 16 4.5 4.5" /></svg>
+      <svg strokeLinejoin="round" strokeLinecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true"><g className="icon-edition-magazine"><circle cx="10.75" cy="10.75" r="6.75" /><path d="m16 16 4.5 4.5" /></g><g className="icon-edition-modern"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5M10.5 8v5M8 10.5h5" /></g></svg>
       <input
         id={`phone-search-${slot}`}
         type="search"

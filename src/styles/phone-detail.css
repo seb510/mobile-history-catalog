@@ -1,5 +1,6 @@
 /* One reading rhythm for the media, story and technical portrait. */
 .phone-media-rail { display:grid; gap:1.75rem; }
+.phone-media-sticky { display:contents; }
 .phone-media-rail .phone-video { margin:0; }
 .phone-audio { min-width:0; padding:1rem; border:1px solid var(--color-neutral-700); background:var(--color-neutral-900); }
 .phone-audio-track { min-width:0; padding:.875rem; border-left:2px solid var(--color-orange-500); background:color-mix(in srgb,var(--color-neutral-950) 55%,transparent); }

@@ -40,7 +40,7 @@ const galleryShots: Record<string, string> = {
           {stops.length > 1 && <p>{brand ? copy.brandIntro : copy.intro}</p>}
         </div>
         <button class="close-scene" type="button" data-close-evolution aria-label={close} title={close} autofocus>
-          <svg stroke-linejoin="round" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18" /></svg>
+          <svg stroke-linejoin="round" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><g class="icon-edition-magazine"><path d="m6 6 12 12M18 6 6 18" /></g><g class="icon-edition-modern"><path d="M4 4l16 16M20 4 4 20"/></g></svg>
         </button>
       </header>
 
@@ -71,10 +71,10 @@ const galleryShots: Record<string, string> = {
                 {image && <img data-evolution-src={image} alt={imageAlt} class="hidden" decoding="async" />}
                 <div data-image-fallback-placeholder><PlaceholderArt /></div>
                 {image && <button type="button" class="photo-inspect" data-inspect aria-pressed="false" aria-label={zoom.zoomIn} data-zoom-in={zoom.zoomIn} data-zoom-out={zoom.zoomOut}>
-                  <svg stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="10.75" cy="10.75" r="6.75"/><path d="m16 16 4.5 4.5M7.75 10.75h6"/><path class="zoom-plus" d="M10.75 7.75v6"/></svg>
+                  <svg stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><g class="icon-edition-magazine"><circle cx="10.75" cy="10.75" r="6.75"/><path d="m16 16 4.5 4.5M7.75 10.75h6"/></g><g class="icon-edition-modern"><path d="M4.25 4.25h13v13h-13zM17.25 17.25l3.75 3.75M7.75 10.75h6"/></g><path class="zoom-plus" d="M10.75 7.75v6"/></svg>
                 </button>}
                 {image && extraPhotos.length > 0 && <button type="button" class="photo-cycle" data-photo-cycle data-photos={JSON.stringify(extraPhotos)} aria-label={locale === 'uk' ? 'Наступне фото телефона' : 'Next phone photo'}>
-                  <svg stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="7" y="7" width="14" height="13" rx="2"/><path d="M3 16V5a2 2 0 0 1 2-2h12M9 17l4-4 3 3 2-2 3 3"/></svg>
+                  <svg stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><g class="icon-edition-magazine"><rect x="7" y="7" width="14" height="13" rx="2"/><path d="M3 16V5a2 2 0 0 1 2-2h12M9 17l4-4 3 3 2-2 3 3"/></g><g class="icon-edition-modern"><path d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4M12 8.5v7M8.5 12h7"/></g></svg>
                   <span>{locale === 'uk' ? 'Ще фото' : 'More photos'}</span>
                   <span data-photo-position>1/{extraPhotos.length + 1}</span>
                 </button>}

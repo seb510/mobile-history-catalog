@@ -112,6 +112,7 @@ const related = allPhones
     </nav>
 <div class="phone-detail-grid grid gap-8 sm:gap-10 lg:grid-cols-[2fr_3fr]">
   <div class="phone-media-rail min-w-0 lg:self-start">
+  <div class="phone-media-sticky">
     <div id="phone-photos" class="phone-photo-block scroll-mt-24" data-image-gallery>
       <p class="phone-gallery-heading editorial-kicker mb-3 text-neutral-500">{video ? reading.media : reading.photos}</p>
       <div class="relative">
@@ -195,6 +196,7 @@ const related = allPhones
         <span class="phone-colors-note">{({uk:'Відтінки орієнтовні',ru:'Оттенки приблизительные',en:'Illustrative shades'}[locale])}</span>
       </div>
     )}
+  </div>
   </div>
 
 
