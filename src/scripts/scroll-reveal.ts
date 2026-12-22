@@ -5,10 +5,9 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !reducedMotion.matches) {
   const selector = 'main > section, main [data-year-group], main [data-era-heading], main [data-year-heading], main [data-phone-card], main .brand-index-card, main .phone-story, main .phone-story-section, main .phone-spec-surface, main .home-cover-feature, main .home-topic-nav, main .home-story-section, .site-footer';
   const animatedContent = '[data-era-heading], [data-year-heading], [data-phone-card], .brand-index-card, .phone-story-section, .phone-spec-surface, .home-cover-feature, .home-topic-nav, .home-story-section';
-  const candidates = [...document.querySelectorAll<HTMLElement>(selector)].filter(element => {
-    if (element.hidden || element.closest('[hidden]')) return false;
-    return element.getBoundingClientRect().top > innerHeight;
-  });
+  // No measuring here: blocks already on screen are skipped in the observer below,
+  // so the catalog does not lay out every card while the page loads.
+  const candidates = [...document.querySelectorAll<HTMLElement>(selector)].filter(element => !element.closest('[hidden]'));
   const running = new Map<Element, Animation>();
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {

@@ -1,4 +1,5 @@
 ---
+import { photoSrcset } from '../lib/photo-sizes';
 import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import PlaceholderArt from './PlaceholderArt.astro';
@@ -25,7 +26,7 @@ const dateLabel = (date:string) => new Intl.DateTimeFormat(locale === 'uk' ? 'uk
       </div>
       {entry.phones.length > 0 && <div><h2 class="mb-4 text-xl font-bold">{copy.additions} <span class="text-neutral-500">· {entry.phones.length}</span></h2>
       <ul class="grid gap-3 sm:grid-cols-2">{entry.phones.map(phone=><li><a class="update-phone flex h-full min-w-0 items-center gap-3 rounded-sm border border-neutral-800 bg-neutral-900/40 p-3" href={localePath(locale,'/phones/'+phone.slug+'/')}>
-        <div class="relative flex h-20 w-16 shrink-0 items-center justify-center">{phone.data.image ? <><img src={phone.data.image} alt="" data-image-fallback loading="lazy" class="h-full w-full object-contain" /><div data-image-fallback-placeholder class="absolute inset-0 hidden items-center justify-center"><PlaceholderArt class="h-full w-full text-neutral-600" /></div></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}</div>
+        <div class="relative flex h-20 w-16 shrink-0 items-center justify-center">{phone.data.image ? <><img src={phone.data.image} srcset={photoSrcset(phone.data.image)} sizes="96px" alt="" data-image-fallback loading="lazy" class="h-full w-full object-contain" /><div data-image-fallback-placeholder class="absolute inset-0 hidden items-center justify-center"><PlaceholderArt class="h-full w-full text-neutral-600" /></div></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}</div>
         <div class="min-w-0"><p class="text-xs text-neutral-500">{phone.data.brand} · {phone.data.year}</p><h3 class="mt-1 font-bold">{phone.data.model}</h3><p class="mt-1 text-xs leading-relaxed text-neutral-400">{phone.data.milestone}</p></div><Arrow class="ml-auto shrink-0 text-orange-500" />
       </a></li>)}</ul></div>}
     </div>

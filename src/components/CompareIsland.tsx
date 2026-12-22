@@ -1,3 +1,4 @@
+import { CARD_SIZES, photoSrcset } from '../lib/photo-sizes';
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import type { CollectionEntry } from 'astro:content';
 import { localePath, type Locale } from '../lib/locales';
@@ -320,7 +321,7 @@ export default function CompareIsland({ phones, locale, strings }: Props) {
                               <span className="compare-pair-image hidden">
                                 {data.image ? (
                                   <>
-                                    <img data-image-fallback src={data.image} alt="" loading="lazy" className="h-full w-full object-contain" />
+                                    <img data-image-fallback src={data.image} srcSet={photoSrcset(data.image)} sizes={CARD_SIZES} alt="" loading="lazy" className="h-full w-full object-contain" />
                                     <span data-image-fallback-placeholder className="absolute inset-0 hidden items-center justify-center">
                                       <PlaceholderIcon className="h-full w-full text-neutral-500" />
                                     </span>
@@ -392,7 +393,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
             <div className="compare-slot-image relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-neutral-800 bg-neutral-950 p-1.5">
               {data.image ? (
                 <>
-                  <img data-image-fallback src={data.image} alt={`${data.brand} ${data.model}`} className="h-full w-full object-contain" />
+                  <img data-image-fallback src={data.image} srcSet={photoSrcset(data.image)} sizes={CARD_SIZES} alt={`${data.brand} ${data.model}`} className="h-full w-full object-contain" />
                   <div data-image-fallback-placeholder className="absolute inset-0 hidden flex items-center justify-center bg-neutral-950 p-1.5">
                     <PlaceholderIcon className="h-full w-full text-neutral-700" />
                   </div>

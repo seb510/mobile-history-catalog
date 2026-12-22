@@ -1,4 +1,5 @@
 ---
+import { CARD_SIZES, photoSrcset } from '../lib/photo-sizes';
 import Arrow from './Arrow.astro';
 import type { CollectionEntry } from 'astro:content';
 import PlaceholderArt from './PlaceholderArt.astro';
@@ -32,7 +33,7 @@ const compareUrl = `${localePath(locale, '/compare/')}?a=${slugOf(phones[0])}&b=
         <div class="relative my-5 flex h-44 items-center justify-center sm:my-6 sm:h-60 lg:h-64">
           {phone.data.image ? (
             <>
-              <img data-image-fallback src={phone.data.image} alt={`${phone.data.brand} ${phone.data.model}`} loading="lazy" class="h-full w-full object-contain" />
+              <img data-image-fallback src={phone.data.image} srcset={photoSrcset(phone.data.image)} sizes={CARD_SIZES} alt={`${phone.data.brand} ${phone.data.model}`} loading="lazy" class="h-full w-full object-contain" />
               <div data-image-fallback-placeholder class="absolute inset-0 hidden flex items-center justify-center">
                 <PlaceholderArt class="h-full w-full text-neutral-600" />
               </div>

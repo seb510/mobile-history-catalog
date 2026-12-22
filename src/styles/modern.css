@@ -687,6 +687,36 @@ html[data-design="modern"] :is(.timeline-design-options, .collection-picker .own
 /* ═══ Кабінет: період — синя смуга, як рік у каталозі ═══ */
 html[data-design="modern"] .ownership-item .ownership-heading { border-color: var(--bp-950); background: var(--bp-950); }
 
+/* Шапка кабінету: панель акаунта — картка на всю висоту, кнопка завжди внизу, на рівні «Додати телефон». */
+html[data-design="modern"] .favorites-overview.favorites-overview { background-color: var(--bp-950); }
+html[data-design="modern"] .favorites-overview .favorites-account {
+  /* Мітки перераховано тут, щоб узяли світлу мідь синього поля. */
+  --ticks:
+    linear-gradient(var(--tick) 0 0) 0 0 / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 0 0 / 2px var(--tick-size) no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 0 / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 0 / 2px var(--tick-size) no-repeat,
+    linear-gradient(var(--tick) 0 0) 0 100% / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 0 100% / 2px var(--tick-size) no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 100% / var(--tick-size) 2px no-repeat,
+    linear-gradient(var(--tick) 0 0) 100% 100% / 2px var(--tick-size) no-repeat;
+}
+html[data-design="modern"] .favorites-overview .favorites-account { display: flex; flex-direction: column; padding: 0 1rem 1rem; border: 1px solid var(--frame); background: var(--ticks), var(--bp-900); }
+html[data-design="modern"] .favorites-account > h2 { margin: 0 -1rem .5rem; padding: .75rem 1rem; border-bottom: 1px solid var(--frame); font: 500 .8125rem/1.4 var(--font-data); letter-spacing: .04em; text-transform: uppercase; }
+html[data-design="modern"] .favorites-account > [data-collection-account-name]:not([hidden]) { font-size: 1.25rem; font-weight: 700; letter-spacing: -.01em; color: #fff; }
+html[data-design="modern"] .favorites-account > [data-collection-sync-status]:not(:empty) { display: flex; align-items: baseline; gap: .5rem; padding-top: .75rem; border-top: 1px dashed var(--line-strong); font-family: var(--font-data); font-size: .8125rem; }
+html[data-design="modern"] .favorites-account > [data-collection-sync-status]:not(:empty)::before { content: ''; flex: none; width: .5rem; height: .5rem; background: var(--bp-accent); }
+html[data-design="modern"] .favorites-account > [data-collection-sign-out]:not([hidden]) { width: 100%; justify-content: center; border-color: var(--frame); background: transparent; color: #fff; }
+@media (min-width: 1024px) {
+  html[data-design="modern"] .favorites-overview { align-items: stretch; }
+  html[data-design="modern"] .favorites-overview > header { display: flex; flex-direction: column; }
+  html[data-design="modern"] .favorites-overview > header > [data-collection-add] { align-self: flex-start; margin-top: auto; }
+  html[data-design="modern"] .favorites-overview > header > dl { margin-bottom: 1.25rem; }
+  html[data-design="modern"] .favorites-account > :is([data-collection-sign-in], [data-collection-sign-out]) { margin-top: auto; }
+  html[data-design="modern"] .favorites-account > [data-collection-account-note] { margin-bottom: 1rem; }
+  html[data-design="modern"] .favorites-account > [data-collection-sync-status]:not(:empty) { margin: 0 0 1rem; }
+}
+
 /* ═══ Приватність і cookies: пункти, як на сторінці «Про проєкт» ═══ */
 html[data-design="modern"] .privacy-sections { max-width: none; }
 html[data-design="modern"] .privacy-sections > section { margin: 0; padding: 1.5rem 0; border: 0; border-bottom: 1px dashed var(--line-strong); background: transparent; }

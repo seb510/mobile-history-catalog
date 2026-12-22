@@ -1,4 +1,5 @@
 ---
+import { CARD_SIZES, photoSrcset } from '../lib/photo-sizes';
 import type { CollectionEntry } from 'astro:content';
 import Arrow from './Arrow.astro';
 import PlaceholderArt from './PlaceholderArt.astro';
@@ -22,7 +23,7 @@ const dateLabel = (date: string) => new Intl.DateTimeFormat(locale === 'uk' ? 'u
   <ul class="grid grid-cols-2 gap-3 lg:grid-cols-4">
     {recent.map(phone => <li class="min-w-0"><a href={localePath(locale,'/phones/'+slugOf(phone)+'/')} class="recent-phone flex h-full flex-col overflow-hidden rounded-sm border border-neutral-700 bg-neutral-900/40">
       <div class="relative flex h-28 items-center justify-center bg-neutral-800/40 p-3 sm:h-32">
-        {phone.data.image ? <><img data-image-fallback src={phone.data.image} alt="" loading="lazy" decoding="async" width="240" height="160" class="h-full w-full object-contain" /><div data-image-fallback-placeholder class="absolute inset-0 hidden items-center justify-center"><PlaceholderArt class="h-full w-full text-neutral-600" /></div></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}
+        {phone.data.image ? <><img data-image-fallback src={phone.data.image} srcset={photoSrcset(phone.data.image)} sizes={CARD_SIZES} alt="" loading="lazy" decoding="async" width="240" height="160" class="h-full w-full object-contain" /><div data-image-fallback-placeholder class="absolute inset-0 hidden items-center justify-center"><PlaceholderArt class="h-full w-full text-neutral-600" /></div></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}
       </div>
       <div class="flex flex-1 flex-col p-3"><p class="text-xs text-neutral-500">{phone.data.brand} · {phone.data.year}</p><h3 class="mt-1 text-base font-bold leading-snug">{phone.data.model}</h3>{phone.data.milestone && <p class="mt-1 line-clamp-2 text-xs leading-snug text-neutral-400">{phone.data.milestone}</p>}<div class="mt-auto flex items-center gap-2 pt-3 text-[0.65rem] text-neutral-500"><span>{copy.added} <time datetime={phone.data.dateAdded}>{dateLabel(phone.data.dateAdded!)}</time></span><Arrow direction="right" class="ml-auto shrink-0 text-orange-500" /></div></div>
     </a></li>)}

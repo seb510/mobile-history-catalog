@@ -1,5 +1,10 @@
 function revealImageFallback(image: HTMLImageElement): void {
   if (image.dataset.fallbackHandled === 'true') return;
+  // A reduced copy failed: try the original before showing the placeholder.
+  if (image.srcset) {
+    image.removeAttribute('srcset');
+    return;
+  }
   image.dataset.fallbackHandled = 'true';
   image.classList.add('hidden');
 

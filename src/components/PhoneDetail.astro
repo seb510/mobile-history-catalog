@@ -1,4 +1,5 @@
 ---
+import { photoSrcset } from '../lib/photo-sizes';
 import Icon from './Icon.astro';
 import CollectionIcon from './CollectionIcon.astro';
 import Arrow from './Arrow.astro';
@@ -121,7 +122,7 @@ const related = allPhones
           {images.length > 0 ? (
             images.map((image, index) => (
               <div data-gallery-slide class:list={['absolute inset-0 flex items-center justify-center p-4 sm:p-6', index > 0 && 'hidden']}>
-                <img data-image-fallback src={image.image} alt={image.alt ?? `${data.brand} ${data.model}`} class="h-full w-full object-contain" loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
+                <img data-image-fallback src={image.image} srcset={photoSrcset(image.image)} sizes="(min-width: 640px) 400px, 290px" alt={image.alt ?? `${data.brand} ${data.model}`} class="h-full w-full object-contain" loading={index === 0 ? 'eager' : 'lazy'} decoding="async" />
                 <div data-image-fallback-placeholder class="absolute inset-0 hidden flex items-center justify-center p-6">
                   <PlaceholderArt class="h-full w-full text-neutral-700" />
                 </div>
@@ -165,7 +166,7 @@ const related = allPhones
                 index === 0 ? 'border-orange-500' : 'border-neutral-700 hover-desktop:border-neutral-400',
               ]}
             >
-              <img src={image.image} alt="" class="h-full w-full object-contain" loading="lazy" />
+              <img src={image.image} srcset={photoSrcset(image.image)} sizes="64px" alt="" class="h-full w-full object-contain" loading="lazy" />
             </button>
           ))}
         </div>
@@ -272,7 +273,7 @@ const related = allPhones
           <p class="editorial-kicker mb-3 text-neutral-500">{candidate.data.year < data.year ? editorial.earlier : candidate.data.year > data.year ? editorial.later : editorial.contemporary}</p>
           <a class="flex items-center gap-3 font-semibold text-orange-500 underline underline-offset-4 hover-desktop:text-orange-400" href={localePath(locale, `/phones/${slugOf(candidate)}/`)}>
             <span class="relative flex h-16 w-14 shrink-0 items-center justify-center overflow-hidden rounded-sm bg-neutral-800 p-1.5">
-              {candidate.data.image ? <><img data-image-fallback src={candidate.data.image} alt="" loading="lazy" class="h-full w-full object-contain" /><span data-image-fallback-placeholder class="absolute inset-0 hidden flex items-center justify-center p-1.5"><PlaceholderArt class="h-full w-full text-neutral-600" /></span></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}
+              {candidate.data.image ? <><img data-image-fallback src={candidate.data.image} srcset={photoSrcset(candidate.data.image)} sizes="96px" alt="" loading="lazy" class="h-full w-full object-contain" /><span data-image-fallback-placeholder class="absolute inset-0 hidden flex items-center justify-center p-1.5"><PlaceholderArt class="h-full w-full text-neutral-600" /></span></> : <PlaceholderArt class="h-full w-full text-neutral-600" />}
             </span>
             <span class="min-w-0">{candidate.data.brand} {candidate.data.model}</span>
           </a>

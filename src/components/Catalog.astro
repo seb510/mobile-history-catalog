@@ -49,6 +49,17 @@ const eraForYear = (year: number) => eraStarts.findIndex((start, index) =>
     <span>{editorial.filters} <span data-active-count class="ml-1 text-orange-500"></span></span>
     <Arrow kind="chevron" direction="down" size={18} />
   </button>
+  <script is:inline>
+    // Fold the filters on phones before the first paint, so the list below never jumps.
+    (() => {
+      const bar = document.currentScript.closest('[data-filter-bar]');
+      const toggle = bar.querySelector('[data-filter-toggle]');
+      const expanded = String(!matchMedia('(max-width: 639px)').matches);
+      toggle.hidden = false;
+      toggle.setAttribute('aria-expanded', expanded);
+      bar.dataset.expanded = expanded;
+    })();
+  </script>
   <div id="catalog-filter-fields" class="catalog-filter-grid">
     <div class="catalog-search">
       <label class="filter-label" for="catalog-search">{editorial.modelSearch}</label>
@@ -176,6 +187,15 @@ const eraForYear = (year: number) => eraStarts.findIndex((start, index) =>
     const yearIndex = document.querySelector<HTMLDetailsElement>('[data-year-index]');
     const yearLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-year-jump]'));
     const yearRange = document.querySelector<HTMLElement>('[data-year-range]');
+    // On phones, cards near the target get their real height only after the jump:
+    // align the year once more when they are laid out.
+    const alignYear = (hash: string) => {
+      if (!hash.startsWith('#year-') || !matchMedia('(max-width: 1023.98px)').matches) return;
+      const align = () => document.getElementById(hash.slice(1))?.scrollIntoView({ block: 'start' });
+      requestAnimationFrame(() => requestAnimationFrame(() => { align(); requestAnimationFrame(align); }));
+    };
+    yearLinks.forEach(link => link.addEventListener('click', () => alignYear(link.hash)));
+    alignYear(location.hash);
 
     const apply = () => {
       const q = searchInput.value.trim();

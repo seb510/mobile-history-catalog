@@ -263,7 +263,17 @@ const copy = locale === 'en'
     reduced.addEventListener('change', () => { toggle.hidden = reduced.matches; start(); });
     document.addEventListener('visibilitychange', start);
     addEventListener('resize', resize, { passive: true });
-    resize(); sync(); start();
+    sync();
+    // Let the page itself load first; the snow joins once the phone is free.
+    let begun = false;
+    const begin = () => {
+      if (begun) return;
+      begun = true;
+      const run = () => { resize(); start(); };
+      if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 1500 }); else setTimeout(run, 200);
+    };
+    if (document.readyState === 'complete') begin();
+    else { addEventListener('load', begin, { once: true }); setTimeout(begin, 3000); }
   } else if (canvas) {
     canvas.hidden = true;
   }

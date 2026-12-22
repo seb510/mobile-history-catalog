@@ -1,3 +1,5 @@
+import { photoSrcset } from '../lib/photo-sizes';
+
 export interface CabinetPhone {
   slug: string;
   brand: string;
@@ -27,6 +29,7 @@ export function createCabinetCard(template: HTMLTemplateElement, phone: CabinetP
   meta.lastElementChild!.textContent = String(phone.year);
   const image = card.querySelector<HTMLImageElement>('img')!;
   if (phone.image) {
+    image.srcset = photoSrcset(phone.image) ?? '';
     image.src = phone.image;
     image.alt = name;
   } else {

@@ -1,4 +1,5 @@
 ---
+import { CARD_SIZES, photoSrcset } from '../lib/photo-sizes';
 import Icon from './Icon.astro';
 import CollectionIcon from './CollectionIcon.astro';
 import Arrow from './Arrow.astro';
@@ -54,7 +55,7 @@ const searchKey = `${data.brand} ${data.model}`.toLowerCase();
     <div class="phone-card-media-visual relative h-full w-full min-w-0">
       {data.image || templateCard ? (
         <>
-          <img data-image-fallback src={templateCard ? undefined : data.image} alt={`${data.brand} ${data.model}`} class="absolute inset-0 h-full w-full object-contain" loading="lazy" decoding="async" />
+          <img data-image-fallback src={templateCard ? undefined : data.image} srcset={templateCard ? undefined : photoSrcset(data.image)} sizes={CARD_SIZES} alt={`${data.brand} ${data.model}`} class="absolute inset-0 h-full w-full object-contain" loading="lazy" decoding="async" />
           <div data-image-fallback-placeholder class="absolute inset-0 hidden flex items-center justify-center p-3">
             <PlaceholderArt class="h-full w-full text-neutral-600" />
           </div>

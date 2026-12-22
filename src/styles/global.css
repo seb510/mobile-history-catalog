@@ -617,3 +617,10 @@ html[data-header-hidden="true"] .compare-table .compare-table-head { top:0; }
   box-shadow:0 -8px 0 var(--color-neutral-950),0 2px 0 var(--color-neutral-700);
 }
 .compare-table .compare-table-head > * { background:inherit; }
+
+/* Catalog on phones: cards far below the screen are not laid out until they come close. */
+@media (max-width: 1023.98px) {
+  .catalog-timeline [data-year-group] > ul > li { content-visibility: auto; contain-intrinsic-size: auto 16rem; overflow-clip-margin: 24px; }
+  /* A smooth jump would pass cards that get their real height on the way and miss the year. */
+  html:has(.catalog-timeline) { scroll-behavior: auto; }
+}

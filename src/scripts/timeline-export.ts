@@ -57,10 +57,17 @@ export async function renderTimeline(entries: TimelineEntry[], title: string, si
   const rowGap = 14;
   const rows = Math.ceil(entries.length / columns);
   const canvas = document.createElement('canvas');
-  canvas.width = 1200;
-  canvas.height = top + rows * (cardHeight + rowGap) + 42;
+  const pageWidth = 1200;
+  const pageHeight = top + rows * (cardHeight + rowGap) + 42;
+  // Triple resolution for print and zoom; long collections step down so the
+  // image stays within the canvas limit of phone browsers (16.7 million pixels).
+  const scale = Math.min(3, Math.sqrt(16_000_000 / (pageWidth * pageHeight)));
+  canvas.width = Math.round(pageWidth * scale);
+  canvas.height = Math.round(pageHeight * scale);
   const ctx = canvas.getContext('2d');
   if (!ctx) throw new Error('Canvas unavailable');
+  ctx.scale(scale, scale);
+  ctx.imageSmoothingQuality = 'high';
 
   if (modern) {
     const weights = ["600 16px 'Inter Variable'", "500 16px 'IBM Plex Mono'"];
@@ -68,17 +75,17 @@ export async function renderTimeline(entries: TimelineEntry[], title: string, si
   }
 
   ctx.fillStyle = palette.canvas;
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillRect(0, 0, pageWidth, pageHeight);
   if (modern) {
     // Technical passport: a blue drafting band closed by a double copper line.
     ctx.fillStyle = '#193341';
-    ctx.fillRect(0, 0, canvas.width, 126);
+    ctx.fillRect(0, 0, pageWidth, 126);
     ctx.fillStyle = '#ffffff14';
-    for (let x = 0; x < canvas.width; x += 32) ctx.fillRect(x, 0, 1, 126);
-    for (let y = 0; y < 126; y += 32) ctx.fillRect(0, y, canvas.width, 1);
+    for (let x = 0; x < pageWidth; x += 32) ctx.fillRect(x, 0, 1, 126);
+    for (let y = 0; y < 126; y += 32) ctx.fillRect(0, y, pageWidth, 1);
     ctx.fillStyle = '#f2a674';
-    ctx.fillRect(0, 126, canvas.width, 1);
-    ctx.fillRect(0, 129, canvas.width, 1);
+    ctx.fillRect(0, 126, pageWidth, 1);
+    ctx.fillRect(0, 129, pageWidth, 1);
   }
   ctx.fillStyle = modern ? '#f2a674' : palette.accent;
   ctx.fillRect(margin, 28, 42, 4);
@@ -142,7 +149,7 @@ export async function renderTimeline(entries: TimelineEntry[], title: string, si
 
   ctx.fillStyle = palette.muted;
   ctx.font = `11px ${palette.sans}`;
-  ctx.fillText(location.host, margin, canvas.height - 14);
+  ctx.fillText(location.host, margin, pageHeight - 14);
   const blob = await new Promise<Blob | null>(resolve => canvas.toBlob(resolve, 'image/png'));
   if (!blob) throw new Error('PNG unavailable');
   return blob;
