@@ -224,14 +224,14 @@ const related = allPhones
           <tbody class:list={[gi > 0 && 'border-t-2 border-neutral-700']}>
             {group.rows.map(({ label, a, b }, i) => (
               <tr class:list={[i % 2 === 1 && 'bg-neutral-900/50', 'border-b border-neutral-700 last:border-b-0']}>
-                <th scope="row" class="w-[38%] border-r border-neutral-700 bg-neutral-900/70 px-3 py-3 text-left align-top text-[0.65rem] leading-snug font-bold tracking-wide text-neutral-400 uppercase sm:w-40 lg:text-xs">
+                <th scope="row" class="w-[38%] border-r border-neutral-700 bg-neutral-900/70 px-3 py-3 text-left align-top text-xs leading-snug font-bold text-neutral-400 sm:w-40 sm:tracking-wide sm:uppercase">
                   {label}
                 </th>
                 <td class="px-3 py-3 align-top leading-relaxed text-neutral-100">
                   {data.specVariant && a !== b ? (
                     <div class="spec-variants grid gap-2">
-                      {a && <div class="flex flex-wrap items-baseline gap-x-2"><span class="text-[0.65rem] font-bold tracking-wide text-neutral-500">{data.model}</span><span>{a}</span></div>}
-                      <div class="spec-variant border-l-2 border-orange-500 pl-2"><span class="block text-[0.65rem] font-bold tracking-wide text-orange-500">{data.specVariant.model}</span><span>{b ?? '—'}</span></div>
+                      {a && <div class="flex flex-wrap items-baseline gap-x-2"><span class="text-xs font-bold tracking-wide text-neutral-500">{data.model}</span><span>{a}</span></div>}
+                      <div class="spec-variant border-l-2 border-orange-500 pl-2"><span class="block text-xs font-bold tracking-wide text-orange-500">{data.specVariant.model}</span><span>{b ?? '—'}</span></div>
                     </div>
                   ) : label === s.os && osHref ? (
                     <a class="text-orange-500 underline underline-offset-4 hover-desktop:text-orange-400" href={osHref}>{a}</a>
@@ -277,7 +277,7 @@ const related = allPhones
             </span>
             <span class="min-w-0">{candidate.data.brand} {candidate.data.model}</span>
           </a>
-          {museumImageCredit(candidate.data, locale) && <a href={candidate.data.imageSourceUrl} target="_blank" rel="noopener noreferrer" class="mt-2 text-[0.65rem] leading-4 text-orange-500 underline underline-offset-2">{museumImageCredit(candidate.data, locale)!.label}</a>}
+          {museumImageCredit(candidate.data, locale) && <a href={candidate.data.imageSourceUrl} target="_blank" rel="noopener noreferrer" class="mt-2 text-xs leading-4 text-orange-500 underline underline-offset-2">{museumImageCredit(candidate.data, locale)!.label}</a>}
           <p class="mt-1 text-sm text-neutral-400">{candidate.data.year}</p>
           {candidate.data.milestone && <p class="mt-2 mb-4 line-clamp-2 text-sm text-neutral-400">{candidate.data.milestone}</p>}
           <a class="mt-auto inline-block pt-3 text-sm text-neutral-300 underline underline-offset-4 hover-desktop:text-orange-500" href={localePath(locale, `/compare/?a=${slugOf(phone)}&b=${slugOf(candidate)}`)}>{RELATED_PHONES[locale].compare}</a>

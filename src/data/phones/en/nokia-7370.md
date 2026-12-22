@@ -9,11 +9,13 @@ display:
   sizeInches: 2
   resolution: "240 × 320"
   type: "TFT, 262K colours"
+storageMb: 10
 storageExpandable: "None"
 camera:
   rear: "1.3 MP"
   front: "None"
 battery:
+  mah: 700
   type: "Li-Ion (BL-4B)"
   removable: true
 network: "GSM 900/1800/1900, GPRS, EDGE"
@@ -37,6 +39,6 @@ Nokia unveiled the 7370 in October 2005 alongside the 7360 and 7380 in its L’A
 
 The closely related 7373, with a 2 MP camera and microSD support, followed in September 2006. Its data has not been carried over to this page.
 
-Sources disagree on the BL-4B battery’s capacity (700 or 840 mAh) and on memory (8 or 10 MB), so those fields are left blank.
+The BL-4B battery’s 700 mAh capacity comes from [Nokia’s user guide](https://www.manualsdir.com/manuals/489996/nokia-7370.html?page=94); 840 mAh appears in only one review. [Mobile-review](https://mobile-review.com/phonemodels/nokia/nokia-7370-en.shtml) lists about 10 MB of user memory.
 
 Sources: [GSMArena · 7370](https://www.gsmarena.com/nokia_7370-1331.php), [GSMArena review](https://www.gsmarena.com/nokia_7370-review-66.php), [Mobile-review · 7370](https://mobile-review.com/review/nokia-7370-en.shtml), [Wikipedia · 7370](https://en.wikipedia.org/wiki/Nokia_7370).

@@ -13,6 +13,10 @@ storageMb: 118
 storageExpandable: "Memory Stick Micro (M2), до 16 ГБ"
 camera:
   rear: "8,1 Мп, автофокус, світлодіодний спалах"
+battery:
+  mah: 930
+  type: "Li-Polymer (BST-38)"
+  removable: true
 network: "GSM 850/900/1800/1900, UMTS/HSPA 900/2100"
 connectivity: ["Wi-Fi","Bluetooth (A2DP)","A-GPS","USB 2.0 (Fast Port)","FM-радіо з RDS","Аудіороз’єм 3,5 мм"]
 os: "Власна платформа Sony Ericsson"
@@ -44,6 +48,6 @@ W995 представили в лютому 2009 року, у продаж ві�
 
 Поруч із [W850i](/compare/?a=sony-ericsson-w850i&b=sony-ericsson-w995) видно, як за три роки змінився музичний слайдер: з’явилися Wi-Fi, A-GPS і більша камера, а корпус став тоншим на 6 мм.
 
-Ємність батареї в наших джерелах не вказана, тому поле порожнє.
+Батарею BST-38 на 930 мА·год однаково вказують [GSMArena](https://www.gsmarena.com/sony_ericsson_w995-2682.php) і [Mobile-review](https://mobile-review.com/review/sonyericsson-w995-en.shtml).
 
 Джерела: [огляд The Register](https://www.theregister.com/2009/06/19/review_phone_sony_ericsson_w995_walkman_camera_phone/), [Wikipedia · W995](https://en.wikipedia.org/wiki/Sony_Ericsson_W995), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w995).

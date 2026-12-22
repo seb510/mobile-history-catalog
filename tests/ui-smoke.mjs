@@ -52,6 +52,20 @@ try {
       assert.equal(await page.locator('[data-phone-card]').count(), 1);
       assert.equal(await page.locator('[data-favorite-toggle]').getAttribute('aria-pressed'), 'true');
       assert.equal(await page.locator('[data-card-video]').isVisible(), true);
+      // Після входу знак акаунта не має закривати кількість телефонів у меню.
+      assert.deepEqual(await page.evaluate(() => {
+        const signs = [...document.querySelectorAll('[data-account-indicator]')];
+        const before = signs.map(sign => [sign.hidden, sign.dataset.state]);
+        signs.forEach(sign => { sign.hidden = false; sign.dataset.state = 'in'; });
+        const covered = signs.filter(sign => {
+          const count = sign.parentElement.querySelector('[data-favorite-count]');
+          if (!count.checkVisibility() || !sign.checkVisibility()) return false;
+          const a = count.getBoundingClientRect(), b = sign.getBoundingClientRect();
+          return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+        }).length;
+        signs.forEach((sign, i) => { sign.hidden = before[i][0]; if (before[i][1]) sign.dataset.state = before[i][1]; else delete sign.dataset.state; });
+        return covered;
+      }), 0, 'account sign covers the phone count');
       // Name the elements past the right edge, since fonts differ between systems.
       assert.deepEqual(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth ? [] : [...document.querySelectorAll('body *')]
         .filter(el => el.getBoundingClientRect().right > innerWidth + 0.5)

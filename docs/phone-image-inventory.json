@@ -2,8 +2,8 @@
   "date": "2026-12-22",
   "method": "Offline Ukrainian canonical inventory; attribution presence and local-file decoding, not remote availability or license verification",
   "summary": {
-    "models": 209,
-    "localPrimary": 152,
+    "models": 212,
+    "localPrimary": 155,
     "remotePrimary": 57,
     "missingPrimary": [],
     "issues": []
@@ -651,6 +651,13 @@
       "primary": "local",
       "frames": 3,
       "remoteFrames": 2,
+      "issues": []
+    },
+    {
+      "slug": "nokia-7650",
+      "primary": "local",
+      "frames": 6,
+      "remoteFrames": 0,
       "issues": []
     },
     {
@@ -1431,9 +1438,23 @@
       "issues": []
     },
     {
+      "slug": "sony-ericsson-xperia-pureness",
+      "primary": "local",
+      "frames": 3,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
       "slug": "sony-ericsson-xperia-x1",
       "primary": "local",
       "frames": 1,
+      "remoteFrames": 0,
+      "issues": []
+    },
+    {
+      "slug": "sony-ericsson-xperia-x10-mini-pro",
+      "primary": "local",
+      "frames": 4,
       "remoteFrames": 0,
       "issues": []
     },

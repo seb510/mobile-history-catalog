@@ -145,7 +145,9 @@ html[data-design="modern"] .site-header :is(.language-dropdown summary, .design-
   html[data-design="modern"] .header-nav-link > span:not(.favorite-count, .account-indicator) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   html[data-design="modern"] .header-nav-link .header-nav-icon { display: block; width: 20px; height: 20px; }
   html[data-design="modern"] .header-nav-link[aria-current] { box-shadow: inset 0 3px var(--color-orange-500); }
-  html[data-design="modern"] .header-nav-link :is(.favorite-count, .account-indicator) { position: absolute; top: .25rem; inset-inline: calc(50% + .5rem) auto; min-width: 1rem; height: 1rem; padding: 0 .25rem; font-size: .625rem; line-height: 1rem; margin: 0; }
+  html[data-design="modern"] .header-nav-link .favorite-count { position: absolute; top: .25rem; inset-inline: calc(50% + .5rem) auto; min-width: 1rem; height: 1rem; padding: 0 .25rem; font-size: .625rem; line-height: 1rem; margin: 0; }
+  /* Знак акаунта — ліворуч від піктограми, щоб не закривати лічильник праворуч. */
+  html[data-design="modern"] .header-nav-link .account-indicator { position: absolute; top: .5rem; inset-inline: auto calc(50% + .875rem); margin: 0; }
   html[data-design="modern"] body { padding-bottom: calc(3.5rem + 3px + env(safe-area-inset-bottom)); }
   /* Кнопки стоять над нижньою панеллю, а не під нею. */
   html[data-design="modern"] .feedback-launch { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
@@ -826,3 +828,8 @@ html[data-design="modern"][data-season="winter"] .site-footer.site-footer::befor
 }
 @keyframes sheet-line { from { transform: scaleX(0); } }
 @keyframes sheet-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+@media (max-width: 379px) {
+  /* Найдовші назви («9210 Communicator») уміщаються в картку без розриву слова. */
+  html[data-design="modern"] .catalog-card .card-title { font-size: 1.125rem; }
+}

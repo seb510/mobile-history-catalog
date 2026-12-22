@@ -140,3 +140,7 @@ Source page: <https://www.mobilephonemuseum.com/phone-detail/motorola-slvr-l6>. 
 ## Sony Ericsson W850i, Nokia N900 and Nokia N9
 
 Source pages: <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850i> (four views), <https://www.mobilephonemuseum.com/phone-detail/nokia-n900> (four views), <https://www.mobilephonemuseum.com/phone-detail/nokia-n9> (three views). Added 2026-12-22 as quality-90 WebP without resizing, cropping, retouching or AI. The file list is in [nokia-se-seven-2026-12-22.json](nokia-se-seven-2026-12-22.json).
+
+## Nokia 7650, Sony Ericsson Xperia Pureness and Xperia X10 mini pro
+
+Source pages: <https://www.mobilephonemuseum.com/phone-detail/nokia-7650> (six views), <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness> (three views), <https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro> (four views). Added 2026-12-22 as quality-90 WebP without resizing, cropping, retouching or AI. The file list is in [nokia-se-three-2026-12-22.json](nokia-se-three-2026-12-22.json).

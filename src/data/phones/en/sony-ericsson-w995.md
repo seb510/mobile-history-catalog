@@ -13,6 +13,10 @@ storageMb: 118
 storageExpandable: "Memory Stick Micro (M2), up to 16 GB"
 camera:
   rear: "8.1 MP, autofocus, LED flash"
+battery:
+  mah: 930
+  type: "Li-Polymer (BST-38)"
+  removable: true
 network: "GSM 850/900/1800/1900, UMTS/HSPA 900/2100"
 connectivity: ["Wi-Fi","Bluetooth (A2DP)","A-GPS","USB 2.0 (Fast Port)","FM radio with RDS","3.5 mm audio jack"]
 os: "Sony Ericsson proprietary platform"
@@ -44,6 +48,6 @@ The W995 was introduced in February 2009 and went on sale in June. The Register 
 
 Next to the [W850i](/en/compare/?a=sony-ericsson-w850i&b=sony-ericsson-w995) it shows how the music slider changed in three years: Wi-Fi, A-GPS and a bigger camera arrived, and the body became 6 mm thinner.
 
-Our sources do not state the battery capacity, so that field is blank.
+[GSMArena](https://www.gsmarena.com/sony_ericsson_w995-2682.php) and [Mobile-review](https://mobile-review.com/review/sonyericsson-w995-en.shtml) both list a 930 mAh BST-38 battery.
 
 Sources: [The Register review](https://www.theregister.com/2009/06/19/review_phone_sony_ericsson_w995_walkman_camera_phone/), [Wikipedia · W995](https://en.wikipedia.org/wiki/Sony_Ericsson_W995), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w995).

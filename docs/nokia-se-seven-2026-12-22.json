@@ -171,19 +171,21 @@
       "battery.mah": "950 (GSMArena, Wikipedia) vs 900 (Mobile-review)",
       "storageMb": "16 MB (GSMArena) vs 10 MB available to the user (Mobile-review)"
     },
-    "sony-ericsson-w995": {
-      "battery.mah": "Not stated in the sources used"
-    },
     "nokia-5500-sport": {
-      "storageMb": "8 MB (GSMArena, Wikipedia) vs nearly 10 MB (Mobile-review)"
-    },
-    "nokia-7370": {
-      "battery.mah": "700 (GSMArena, Wikipedia) vs 840 (Mobile-review)",
-      "storageMb": "10 MB (GSMArena, Mobile-review) vs 8 MB (Wikipedia)"
+      "storageMb": "8 MB (GSMArena, Wikipedia) vs about 10 MB available to the user (Mobile-review) vs 64 MB (GSMArena preview)"
     },
     "prices": "No USD launch prices; the museum gives EUR 599 for N900 and EUR 450 for N9, mentioned in the text only",
     "sony-ericsson-w890i": {
       "storageMb": "32 MB (GSMArena), 28 MB (Wikipedia), 26 MB user-available (GSMArena review)"
+    }
+  },
+  "resolvedData": {
+    "sony-ericsson-w995": {
+      "battery.mah": "930, BST-38: GSMArena and Mobile-review agree"
+    },
+    "nokia-7370": {
+      "battery.mah": "700, BL-4B: Nokia user guide, p. 94",
+      "storageMb": "10 MB: GSMArena, Mobile-review and Phone Scoop"
     }
   }
 }

@@ -84,7 +84,7 @@
 .weather-icon .weather-symbol-hidden { display: none; }
 .weather-temp { color: var(--color-neutral-200); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .weather-city { overflow: hidden; max-width: 8rem; text-overflow: ellipsis; white-space: nowrap; }
-.weather-credit { color: var(--color-neutral-500); font-size: .625rem; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
+.weather-credit { color: var(--color-neutral-500); font-size: .75rem; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
 .weather-unavailable { overflow: hidden; min-width: 0; color: var(--color-neutral-500); text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 479px) {
   .clock-main { flex: none; }
@@ -254,7 +254,7 @@
 }
 .catalog-card .phone-card-art { aspect-ratio: 8 / 5; padding: .875rem; }
 .catalog-card .card-copy { min-height: 8rem; padding: .875rem; }
-.catalog-card .editorial-kicker { font-size: .625rem; letter-spacing: .08em; }
+.catalog-card .editorial-kicker { font-size: .75rem; letter-spacing: .03em; }
 .catalog-card .editorial-kicker > span:last-child { display: none; }
 .catalog-card .card-title { font-size: 1.0625rem; line-height: 1.25; min-height: 2.5em; overflow-wrap: anywhere; }
 .catalog-card .card-title + p { font-size: .8125rem; line-height: 1.5; }

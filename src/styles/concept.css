@@ -14,12 +14,12 @@ html .primary-cta,html .period-save { background:var(--accent-solid); color:#fff
 .compare-intro { border-block:1px solid var(--color-neutral-800); padding-block:1.25rem; }
 .compare-steps { display:flex; flex-wrap:wrap; gap:.75rem 2rem; font-size:.75rem; color:var(--color-neutral-400); }
 .compare-steps li { display:flex; align-items:center; gap:.625rem; }
-.compare-steps li > span { font-size:.625rem; font-weight:700; color:var(--color-orange-500); }
+.compare-steps li > span { font-size:.75rem; font-weight:700; color:var(--color-orange-500); }
 .compare-selected .compare-character { margin-top:1rem; padding:.75rem 0 .75rem .75rem; border-left:2px solid var(--color-orange-500); font-size:.875rem; line-height:1.6; color:var(--color-neutral-200); }
-.compare-character > span { display:block; margin-bottom:.25rem; font-size:.625rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--color-neutral-500); }
+.compare-character > span { display:block; margin-bottom:.25rem; font-size:.75rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--color-neutral-500); }
 .compare-slot-footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.25rem 1rem; padding-top:.625rem; }
 .compare-slot-credit { min-height:0; max-width:100%; }
-.compare-slot-footer .compare-change { min-height:2.25rem; }
+.compare-slot-footer .compare-change { min-height:2.75rem; }
 /* Magazine: deliberate paper panels and fine rules, without modern rounded chrome. */
 html[lang] :is(.editorial-card,.recent-phone,.brand-index-card) { border-radius:3px; border-color:var(--line); box-shadow:none; background:var(--surface-panel); }
 html[lang] .home-cover-feature { border-top: var(--rule-accent) solid var(--color-orange-500); }

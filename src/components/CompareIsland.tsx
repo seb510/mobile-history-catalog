@@ -259,15 +259,15 @@ export default function CompareIsland({ phones, locale, strings }: Props) {
           {rowCount === 0 && <p className="mb-4 border border-neutral-700 p-4 text-sm text-neutral-300">{design.identical}</p>}
           <div className="compare-table rounded-sm border border-neutral-700 bg-neutral-950/20 text-sm lg:text-base" role="table" aria-label={`${phoneA.data.brand} ${phoneA.data.model} / ${phoneB.data.brand} ${phoneB.data.model}`}>
             <div role="row" className="compare-table-head grid grid-cols-[6.5rem_minmax(0,1fr)_minmax(0,1fr)] border-b-2 border-orange-500 bg-neutral-900 sm:grid-cols-[10rem_minmax(0,1fr)_minmax(0,1fr)]">
-              <div role="columnheader" className="flex items-end px-2 py-3 text-[0.6rem] leading-snug font-bold tracking-wide text-neutral-400 uppercase sm:px-3 lg:text-xs">
+              <div role="columnheader" className="flex items-end px-2 py-3 text-xs leading-snug font-bold tracking-wide text-neutral-400 uppercase sm:px-3">
                 {strings.compare.tableHead.characteristic}
               </div>
               <div role="columnheader" className="min-w-0 border-l border-neutral-700 px-2 py-3 sm:px-3">
-                <span className="block text-[0.6rem] font-semibold tracking-wide text-neutral-400 uppercase lg:text-xs">A · {phoneA.data.brand} · {phoneA.data.year}</span>
+                <span className="block text-xs font-semibold tracking-wide text-neutral-400 uppercase">A · {phoneA.data.brand} · {phoneA.data.year}</span>
                 <span className="mt-1 block leading-tight font-bold text-neutral-100 lg:text-lg">{phoneA.data.model}</span>
               </div>
               <div role="columnheader" className="min-w-0 border-l border-neutral-700 px-2 py-3 sm:px-3">
-                <span className="block text-[0.6rem] font-semibold tracking-wide text-neutral-400 uppercase lg:text-xs">B · {phoneB.data.brand} · {phoneB.data.year}</span>
+                <span className="block text-xs font-semibold tracking-wide text-neutral-400 uppercase">B · {phoneB.data.brand} · {phoneB.data.year}</span>
                 <span className="mt-1 block leading-tight font-bold text-neutral-100 lg:text-lg">{phoneB.data.model}</span>
               </div>
             </div>
@@ -279,7 +279,7 @@ export default function CompareIsland({ phones, locale, strings }: Props) {
                     role="row"
                     className={`compare-spec-row grid grid-cols-[6.5rem_minmax(0,1fr)_minmax(0,1fr)] border-b border-neutral-700 last:border-b-0 sm:grid-cols-[10rem_minmax(0,1fr)_minmax(0,1fr)] ${i % 2 === 1 ? 'bg-neutral-900/50' : ''} ${row.a != null && row.b != null && row.a !== row.b ? 'compare-different' : ''}`}
                   >
-                    <div role="rowheader" className="border-r border-neutral-700 bg-neutral-900/70 px-2 py-3 text-left align-top text-[0.65rem] leading-snug font-bold tracking-wide text-neutral-400 uppercase sm:px-3 lg:text-xs">
+                    <div role="rowheader" className="border-r border-neutral-700 bg-neutral-900/70 px-2 py-3 text-left align-top text-xs leading-snug font-bold tracking-wide text-neutral-400 uppercase sm:px-3">
                       {row.label}
                     </div>
                     <div role="cell" className="min-w-0 border-r border-neutral-700 px-2 py-3 leading-relaxed text-neutral-100 sm:px-3">
@@ -378,7 +378,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
           onClick={onToggleFavorite}
           aria-pressed={isFavorite}
           aria-label={isFavorite ? strings.favorites.remove : strings.favorites.add}
-          className="favorite-toggle favorite-toggle-icon absolute right-2 top-2 z-10 flex h-10 w-10 items-center justify-center rounded-full border border-neutral-700 bg-neutral-950/80 text-neutral-300 backdrop-blur-sm motion-ui hover-desktop:border-orange-500 hover-desktop:text-orange-500 sm:right-3 sm:top-3"
+          className="favorite-toggle favorite-toggle-icon absolute right-2 top-2 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-neutral-700 bg-neutral-950/80 text-neutral-300 backdrop-blur-sm motion-ui hover-desktop:border-orange-500 hover-desktop:text-orange-500 sm:right-3 sm:top-3"
         >
           <svg aria-hidden="true" viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
             <path className="icon-edition-magazine" d="M5 4h14v16l-7-4-7 4z" />
@@ -387,7 +387,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
             <path className="collection-icon-check" d="m9 10 2 2 4-4" />
           </svg>
         </button>
-        <p className="editorial-kicker mb-3 text-orange-500">{slot === 'a' ? COMPARE_DESIGN[locale].first : COMPARE_DESIGN[locale].second}</p>
+        <p className="compare-slot-label editorial-kicker mb-3 text-orange-500">{slot === 'a' ? COMPARE_DESIGN[locale].first : COMPARE_DESIGN[locale].second}</p>
         <div className="flex items-start justify-between gap-2">
           <a id={`phone-selected-${slot}`} href={localePath(locale, `/phones/${slug}/`)} className="flex min-w-0 gap-2 sm:gap-3">
             <div className="compare-slot-image relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-neutral-800 bg-neutral-950 p-1.5">
@@ -421,7 +421,7 @@ function PhoneSlot({ slot, phone, query, onQueryChange, onSelect, onClear, candi
             {strings.compare.change}
           </button>
           {sourceCredit && <div className="compare-slot-credit">
-            <a href={sourceCredit.href} target="_blank" rel="noopener noreferrer" className="inline-block text-[0.65rem] leading-4 text-orange-500 underline underline-offset-2 hover-desktop:text-orange-400">{sourceCredit.label}</a>
+            <a href={sourceCredit.href} target="_blank" rel="noopener noreferrer" className="inline-block text-xs leading-4 text-orange-500 underline underline-offset-2 hover-desktop:text-orange-400">{sourceCredit.label}</a>
           </div>}
         </div>
       </div>

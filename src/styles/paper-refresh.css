@@ -236,3 +236,17 @@ html[lang] .evolution-dialog .evolution .scene {
 }
 html[lang] .evolution-dialog .evolution .photo-surface::after { background: #241f19; color: #f0a271; }
 html[lang] .evolution-dialog .evolution .photo-inspect svg { background: #241f19; }
+
+/* Дрібниці читабельності, перевірені на 320 і 1116 px в обох темах. */
+html:not([data-design="modern"]) .phone-masthead .cover-year { color: color-mix(in srgb, var(--color-neutral-600) 60%, var(--color-neutral-400)); }
+html:not([data-design="modern"]) .ownership-heading [data-period-label] { color: color-mix(in srgb, var(--color-orange-500) 82%, var(--color-neutral-50)); }
+html:not([data-design="modern"]) .ownership-heading p + p { color: var(--color-neutral-300); }
+html[lang] .platform-version-nav .platform-link { min-height: 2.75rem; }
+@media (max-width: 639px) {
+  /* Підпис «Телефон А» не заходить під позначку колекції. */
+  html:not([data-design="modern"]) .compare-slot-label { display: flex; align-items: center; min-height: 2.25rem; padding-right: 2.5rem; }
+}
+@media (max-width: 379px) {
+  /* Найдовші назви («9210 Communicator») уміщаються в картку без розриву слова. */
+  html[lang] .catalog-card .card-title { font-size: .9375rem; letter-spacing: -.03em; }
+}

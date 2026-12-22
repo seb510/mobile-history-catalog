@@ -4,6 +4,18 @@ export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: s
    id: 'WDRWfEj4BZA', author: 'Eddie Charles', label: 'SONY ERICSSON · W850I', retrospective: true,
    description: { uk: 'Випуск The Phone Box про Sony Ericsson W850i у 2025 році.', en: 'An episode of The Phone Box about the Sony Ericsson W850i in 2025.' },
  },
+ 'nokia-7650': {
+   id: 'IGW6iLjDiVM', author: 'Mobile Memories', label: 'NOKIA · 7650', retrospective: true,
+   description: { uk: 'Mobile Memories розповідає про Nokia 7650, перший телефон Nokia з камерою. Мова відео — англійська.', en: 'Mobile Memories looks back at the Nokia 7650, Nokia’s first camera phone.' },
+ },
+ 'sony-ericsson-xperia-pureness': {
+   id: 'YEbretrjgh4', author: 'MrMobile [Michael Fisher]', label: 'SONY ERICSSON · XPERIA PURENESS', retrospective: true,
+   description: { uk: 'MrMobile згадує Xperia Pureness у серії When Phones Were Fun. Мова відео — англійська.', en: 'MrMobile revisits the Xperia Pureness in the When Phones Were Fun series.' },
+ },
+ 'sony-ericsson-xperia-x10-mini-pro': {
+   id: 'OyDW93M_Rb0', author: 'PhoneArena', label: 'SONY ERICSSON · XPERIA X10 MINI PRO', demonstration: true,
+   description: { uk: 'Огляд Xperia X10 mini pro від PhoneArena. Точний рік зйомки не підтверджено.', en: 'PhoneArena’s review of the Xperia X10 mini pro. The exact filming year has not been verified.' },
+ },
  'sony-ericsson-w890i': {
    id: 'Q-IBEEQX0FM', author: 'PhoneArena', label: 'SONY ERICSSON · W890I', demonstration: true,
    description: { uk: 'Огляд Sony Ericsson W890 від PhoneArena. Точний рік зйомки не підтверджено.', en: 'PhoneArena’s review of the Sony Ericsson W890. The exact filming year has not been verified.' },

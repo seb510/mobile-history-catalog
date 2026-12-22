@@ -9,11 +9,13 @@ display:
   sizeInches: 2
   resolution: "240 × 320"
   type: "TFT, 262 тис. кольорів"
+storageMb: 10
 storageExpandable: "Немає"
 camera:
   rear: "1,3 Мп"
   front: "Немає"
 battery:
+  mah: 700
   type: "Li-Ion (BL-4B)"
   removable: true
 network: "GSM 900/1800/1900, GPRS, EDGE"
@@ -37,6 +39,6 @@ Nokia показала 7370 у жовтні 2005 року разом із 7360 �
 
 У вересні 2006 року вийшла близька 7373 з камерою 2 Мп і підтримкою microSD. Її дані до цієї сторінки не перенесено.
 
-Ємність батареї BL-4B джерела називають різну (700 і 840 мА·год), як і обсяг пам’яті (8 і 10 МБ), тому ці поля не заповнено.
+Ємність батареї BL-4B, 700 мА·год, узято з [посібника Nokia](https://www.manualsdir.com/manuals/489996/nokia-7370.html?page=94); 840 мА·год трапляється лише в одному огляді. Близько 10 МБ доступної пам’яті вказує [Mobile-review](https://mobile-review.com/phonemodels/nokia/nokia-7370-en.shtml).
 
 Джерела: [GSMArena · 7370](https://www.gsmarena.com/nokia_7370-1331.php), [огляд GSMArena](https://www.gsmarena.com/nokia_7370-review-66.php), [Mobile-review · 7370](https://mobile-review.com/review/nokia-7370-en.shtml), [Wikipedia · 7370](https://en.wikipedia.org/wiki/Nokia_7370).
