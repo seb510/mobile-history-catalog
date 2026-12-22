@@ -2,6 +2,8 @@
 import Arrow from './Arrow.astro';
 import EvolutionIcon from './EvolutionIcon.astro';
 import BrandMark from './BrandMark.astro';
+import YearBars from './YearBars.astro';
+import { phoneCountText } from '../lib/plural';
 import PhoneCard from './PhoneCard.astro';
 import { render, type CollectionEntry } from 'astro:content';
 import { getPhonesForLocale } from '../lib/phones';
@@ -42,15 +44,6 @@ const first = phones[0];
 const last = phones.at(-1);
 const yearRange = first && last ? first.data.year === last.data.year ? String(first.data.year) : `${first.data.year}–${last.data.year}` : '—';
 const forms = [...new Set(phones.flatMap(phone => phone.data.formFactor ? [phone.data.formFactor] : []))];
-const phoneCountText = (count: number) => {
-  const forms = strings.brands.phoneCount;
-  if (locale === 'en') return count === 1 ? forms.one : forms.many;
-  const lastTwo = count % 100;
-  const last = count % 10;
-  if (last === 1 && lastTwo !== 11) return forms.one;
-  if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return 'few' in forms ? forms.few : forms.many;
-  return forms.many;
-};
 ---
 
 <div>
@@ -58,7 +51,7 @@ const phoneCountText = (count: number) => {
     <div>
       <BrandMark name={data.name} logo={data.logo} class="min-h-24 w-full max-w-xs px-6 py-6" />
       {data.logoCredit && (
-        <p class="mt-2 max-w-xs text-xs leading-relaxed text-neutral-500">
+        <p class="brand-logo-credit mt-2 max-w-xs text-xs leading-relaxed text-neutral-500">
           {data.logoSourceUrl ? (
             <a href={data.logoSourceUrl} class="text-orange-500 underline decoration-current/45 underline-offset-2 transition-colors motion-ui hover-desktop:text-orange-400" target="_blank" rel="noopener noreferrer nofollow">
               {data.logoCredit}
@@ -88,7 +81,7 @@ const phoneCountText = (count: number) => {
         )}
         <div class="brand-fact min-w-0 border-l-2 border-neutral-700 bg-neutral-900/50 px-3 py-2">
           <p class="text-xs tracking-wide text-neutral-500 uppercase">{strings.nav.catalog}</p>
-          <p class="mt-1 font-semibold text-neutral-100">{phones.length} {phoneCountText(phones.length)}</p>
+          <p class="mt-1 font-semibold text-neutral-100">{phones.length} {phoneCountText(phones.length, locale)}</p>
         </div>
       </div>
       {officialSite && <div class="mt-4">
@@ -137,6 +130,7 @@ const phoneCountText = (count: number) => {
           {last && slugOf(last) !== slugOf(first) && <a class="brand-archive-link" href={localePath(locale, `/phones/${slugOf(last)}/`)}><span class="text-xs font-normal text-neutral-500">{editorial.last}</span><span>{last.data.model} <span class="font-normal text-neutral-400">· {last.data.year}</span></span></a>}
         </div>}
       </div>
+      {phones.length > 0 && <YearBars locale={locale} years={phones.map(phone => phone.data.year)} />}
       {forms.length > 0 && <div class="brand-archive-forms">
         <h3 class="text-xs text-neutral-500">{editorial.forms}</h3>
         <ul class="flex flex-wrap gap-2">

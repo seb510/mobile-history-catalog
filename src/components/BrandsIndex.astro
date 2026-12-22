@@ -1,29 +1,20 @@
 ---
 import Arrow from './Arrow.astro';
+import ArchiveSpan from './ArchiveSpan.astro';
 import BrandMark from './BrandMark.astro';
+import { phoneCountText } from '../lib/plural';
 import FilterSelect from './FilterSelect.astro';
 import { getBrandsForLocale, slugOfBrand } from '../lib/brands';
 import { getPhonesForLocale } from '../lib/phones';
 import { localePath, type Locale } from '../lib/locales';
-import { t } from '../lib/ui-strings';
 import { BRAND_EDITION, BRAND_NOTES } from '../lib/brand-editorial';
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
-const strings = t(locale);
 const copy = BRAND_EDITION[locale];
 
-const phoneCountText = (count: number) => {
-  const forms = strings.brands.phoneCount;
-  if (locale === 'en') return count === 1 ? forms.one : forms.many;
-  const lastTwo = count % 100;
-  const last = count % 10;
-  if (last === 1 && lastTwo !== 11) return forms.one;
-  if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return 'few' in forms ? forms.few : forms.many;
-  return forms.many;
-};
 
 const brands = await getBrandsForLocale(locale);
 const phones = await getPhonesForLocale(locale);
@@ -43,6 +34,11 @@ for (const phone of phones) {
 const sorted = brands.slice().sort((a, b) => a.data.name.localeCompare(b.data.name, locale));
 ---
 
+<ArchiveSpan locale={locale} rows={sorted.map(brand => ({
+  name: brand.data.name,
+  href: localePath(locale, `/brands/${slugOfBrand(brand)}/`),
+  years: phones.filter(phone => phone.data.brand === brand.data.name).map(phone => phone.data.year),
+}))} />
 <div class="mb-4 w-full sm:w-64" data-brand-sort hidden>
   <FilterSelect name="brand-order" label={copy.sort.label} options={[
     { value: 'name', label: copy.sort.name },
@@ -75,7 +71,7 @@ const sorted = brands.slice().sort((a, b) => a.data.name.localeCompare(b.data.na
                 <p class="text-xs text-neutral-500">{copy.archiveYears}</p>
                 <p class="mt-1 font-semibold tabular-nums text-neutral-200">{yearRange}</p>
               </div>
-              <p class="text-neutral-400"><span class="font-semibold text-neutral-200">{count}</span> {phoneCountText(count)}</p>
+              <p class="text-neutral-400"><span class="font-semibold text-neutral-200">{count}</span> {phoneCountText(count, locale)}</p>
             </div>
             <p class="brand-index-action mt-4 flex items-center justify-between border-t border-neutral-800 pt-3 text-sm font-semibold text-orange-500"><span>{copy.open}</span><Arrow direction="right" /></p>
           </div>

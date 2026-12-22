@@ -42,6 +42,7 @@
 - [Фото й відео Siemens SL45i — 10 листопада](siemens-sl45i-assets-2026-11-10.json).
 - [Фото Sony Ericsson Xperia X1i](retro-seven-2026-11-09-images.json).
 - [Motorola L6 і SLVR L9 — 21 грудня](motorola-l6-l9-2026-12-21.json): фото, відео, джерела й пропущені через розбіжності дані.
+- [Сім моделей Nokia і Sony Ericsson — 22 грудня](nokia-se-seven-2026-12-22.json): фото, відео й пропущені через розбіжності дані.
 - [Нова десятка 8 листопада](retro-ten-2026-11-08.md), [фото](retro-ten-2026-11-08-images.json), [відео](retro-ten-2026-11-08-videos.json).
 - [Добірка 2005–2008](retro-ten-2005-2008.md): джерела характеристик, ліцензії фото й відео для десяти моделей.
 - [Siemens A65 → SXG75](siemens-four-refresh.md).

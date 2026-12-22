@@ -1,0 +1,41 @@
+---
+import type { Locale } from '../lib/locales';
+import { phoneCountText } from '../lib/plural';
+
+// Креслення «Роки в архіві»: рядок на бренд чи платформу, позначка на кожен рік, з якого є телефон.
+// Показує лише сучасна редакція. Це охоплення добірки, а не роки існування бренду.
+interface Props { locale: Locale; rows: { name: string; href: string; years: number[] }[] }
+const { locale, rows } = Astro.props;
+const copy = {
+  uk: { title: 'Роки в архіві', note: 'Позначка — рік, із якого в добірці є телефон; що вона вища, то більше моделей. Це охоплення архіву, а не вся історія.' },
+  en: { title: 'Years in the archive', note: 'A mark is a year with a phone in the selection; the taller it is, the more models. It shows archive coverage, not the full history.' },
+}[locale];
+const all = rows.flatMap(row => row.years);
+const from = Math.min(...all), to = Math.max(...all);
+const at = (year: number) => ((year - from + .5) / (to - from + 1) * 100).toFixed(2) + '%';
+const marks = Array.from({ length: to - from + 1 }, (_, i) => from + i).filter(year => year % 5 === 0);
+const lines = rows.filter(row => row.years.length).map(row => {
+  const byYear = [...Map.groupBy(row.years, year => year)].map(([year, list]) => ({ year, count: list.length }));
+  return { ...row, byYear, first: Math.min(...row.years), last: Math.max(...row.years) };
+}).sort((a, b) => a.first - b.first || b.years.length - a.years.length);
+const peak = Math.max(...lines.flatMap(line => line.byYear.map(item => item.count)));
+---
+<section class="archive-span hidden" aria-label={copy.title}>
+  <h2 class="section-label">{copy.title}</h2>
+  <div class="archive-span-axis" aria-hidden="true"><span></span><span class="archive-span-track">{marks.map(year => <i style={`left:${at(year)}`}>{year}</i>)}</span><span></span></div>
+  <ul>
+    {lines.map(line => {
+      const range = line.first === line.last ? String(line.first) : `${line.first}–${line.last}`;
+      return <li><a href={line.href} aria-label={`${line.name}: ${range}, ${line.years.length} ${phoneCountText(line.years.length, locale)}`}>
+        <span class="archive-span-name">{line.name}</span>
+        <span class="archive-span-track" aria-hidden="true">
+          {marks.map(year => <u style={`left:${at(year)}`}></u>)}
+          <b style={`left:${at(line.first)};right:calc(100% - ${at(line.last)})`}></b>
+          {line.byYear.map(({ year, count }) => <s style={`left:${at(year)};height:${Math.round(5 + count / peak * 19)}px`}></s>)}
+        </span>
+        <span class="archive-span-count" aria-hidden="true">{line.years.length}</span>
+      </a></li>;
+    })}
+  </ul>
+  <p>{copy.note}</p>
+</section>

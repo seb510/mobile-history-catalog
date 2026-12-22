@@ -196,6 +196,23 @@ export const PLATFORMS: Platform[] = [
     match:/\bmotomagx\b/i,
   },
   {
+    id:'maemo-meego', name:copy('Maemo / MeeGo','Maemo / MeeGo'),
+    summary:copy('Maemo і MeeGo — платформи Nokia на основі Linux. В архіві їх представляють N900 із висувною клавіатурою та N9, яким керують змахами.','Maemo and MeeGo are Nokia’s Linux-based platforms. In this archive they appear on the N900 with its slide-out keyboard and the swipe-driven N9.'),
+    history: copy(
+      'Maemo з’явилася на інтернет-планшетах: Nokia 770 компанія показала у травні 2005 року. N900 додав до платформи стільниковий зв’язок. MeeGo об’єднала Maemo від Nokia та Moblin від Intel; на N9 працювала версія MeeGo 1.2 Harmattan, яку Nokia розробила сама. Далі компанія зробила ставку на Windows Phone.',
+      'Maemo began on internet tablets: Nokia showed the 770 in May 2005. The N900 brought cellular connectivity to the platform. MeeGo merged Nokia’s Maemo with Intel’s Moblin; the N9 ran MeeGo 1.2 Harmattan, developed by Nokia itself. The company then moved on to Windows Phone.',
+    ),
+    usage: copy(
+      'На N900 можна тримати відкритими багато вікон, торкатися їх на екрані й писати на QWERTY-клавіатурі. На N9 клавіш під екраном немає: змах від краю повертає до одного з трьох екранів — застосунків, сповіщень або відкритих програм.',
+      'The N900 keeps many windows open, to be tapped on screen, with a QWERTY keyboard for writing. The N9 has no keys below the display: a swipe from the edge returns to one of three views, apps, notifications or open programs.',
+    ),
+    sources: [
+      { name: 'Mobile Phone Museum · Nokia N900', url: 'https://www.mobilephonemuseum.com/phone-detail/nokia-n900' },
+      { name: 'Mobile Phone Museum · Nokia N9', url: 'https://www.mobilephonemuseum.com/phone-detail/nokia-n9' },
+    ],
+    match:/^(?:maemo|meego)\b/i,
+  },
+  {
     id:'proprietary', name:copy('Власні платформи','Собственные платформы','Proprietary platforms'),
     summary:copy('Ця рубрика збирає різні платформи кнопкових телефонів Siemens, Samsung, Motorola та інших виробників. Можливості й доступні застосунки залежали від моделі.', 'Эта рубрика объединяет разные платформы кнопочных телефонов Siemens, Samsung, Motorola и других производителей. Возможности и доступные приложения зависели от модели.', 'This group brings together different feature-phone platforms from Siemens, Samsung, Motorola and other manufacturers. Features and available applications varied by model.'),
     history: copy(

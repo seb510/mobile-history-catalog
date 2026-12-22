@@ -136,3 +136,7 @@ Source page: <https://www.mobilephonemuseum.com/phone-detail/motorola-v70>. Four
 ## Motorola L6
 
 Source page: <https://www.mobilephonemuseum.com/phone-detail/motorola-slvr-l6>. Three views of the pink unit (front, back, side), added 2026-12-21 as quality-90 WebP without resizing, cropping, retouching or AI. Original image URLs and sizes are in [motorola-l6-l9-2026-12-21.json](motorola-l6-l9-2026-12-21.json).
+
+## Sony Ericsson W850i, Nokia N900 and Nokia N9
+
+Source pages: <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850i> (four views), <https://www.mobilephonemuseum.com/phone-detail/nokia-n900> (four views), <https://www.mobilephonemuseum.com/phone-detail/nokia-n9> (three views). Added 2026-12-22 as quality-90 WebP without resizing, cropping, retouching or AI. The file list is in [nokia-se-seven-2026-12-22.json](nokia-se-seven-2026-12-22.json).

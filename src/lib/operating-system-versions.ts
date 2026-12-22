@@ -114,7 +114,7 @@ export function versionFor(platform: string, os: string): Omit<Version, 'match'>
     const [, edition, pack] = series;
     return { id: edition.toLowerCase().replace(' ', '-') + (pack ? '-fp' + pack : ''), title: 'Series 40 ' + edition + (pack ? ' FP' + pack : '') };
   }
-  const version = os.match(/^(Android|iOS|iPhone OS|Windows Mobile|Windows Phone|HarmonyOS)\s+(\d+(?:\.\d+)*)/i);
+  const version = os.match(/^(Android|iOS|iPhone OS|Windows Mobile|Windows Phone|HarmonyOS|Maemo|MeeGo)\s+(\d+(?:\.\d+)*)/i);
   if (version) {
     const [, family, number] = version;
     return { id: family.toLowerCase().replaceAll(' ', '-') + '-' + number.replaceAll('.', '-'), title: family + ' ' + number };

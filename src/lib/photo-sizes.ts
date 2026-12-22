@@ -1,5 +1,5 @@
 /** Widths of the reduced copies built by src/pages/thumbs/[width]/[...file].webp.ts. */
-export const THUMB_WIDTHS = [480, 960] as const;
+export const THUMB_WIDTHS = [160, 480, 960] as const;
 
 /** Rendered width of a phone photo inside a card: narrow on phones, wider on desktop. */
 export const CARD_SIZES = '(min-width: 640px) 250px, 150px';

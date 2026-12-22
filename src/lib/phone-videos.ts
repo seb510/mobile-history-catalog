@@ -1,5 +1,33 @@
 import type { Localized } from './locales';
 export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: string; year?: number; retrospective?: boolean; demonstration?: boolean; promo?: boolean; walkthrough?: boolean; description: Localized<string> }> = {
+ 'sony-ericsson-w850i': {
+   id: 'WDRWfEj4BZA', author: 'Eddie Charles', label: 'SONY ERICSSON · W850I', retrospective: true,
+   description: { uk: 'Випуск The Phone Box про Sony Ericsson W850i у 2025 році.', en: 'An episode of The Phone Box about the Sony Ericsson W850i in 2025.' },
+ },
+ 'sony-ericsson-w890i': {
+   id: 'Q-IBEEQX0FM', author: 'PhoneArena', label: 'SONY ERICSSON · W890I', demonstration: true,
+   description: { uk: 'Огляд Sony Ericsson W890 від PhoneArena. Точний рік зйомки не підтверджено.', en: 'PhoneArena’s review of the Sony Ericsson W890. The exact filming year has not been verified.' },
+ },
+ 'sony-ericsson-w995': {
+   id: 'Ui2TCoqmTqc', author: 'PhoneArena', label: 'SONY ERICSSON · W995', demonstration: true,
+   description: { uk: 'Огляд Sony Ericsson W995 від PhoneArena. Точний рік зйомки не підтверджено.', en: 'PhoneArena’s review of the Sony Ericsson W995. The exact filming year has not been verified.' },
+ },
+ 'nokia-5500-sport': {
+   id: 'XiDSxNrrVtQ', author: 'Mobile Phone Museum', label: 'NOKIA · 5500 SPORT', retrospective: true,
+   description: { uk: 'Огляд сірої Nokia 5500 Sport від Mobile Phone Museum.', en: 'A Mobile Phone Museum review of the grey Nokia 5500 Sport.' },
+ },
+ 'nokia-7370': {
+   id: 'aXCcWbma2A4', author: 'NokiaNostalgia', label: 'NOKIA · 7370', demonstration: true,
+   description: { uk: 'Розпакування золотистої Nokia 7370 від NokiaNostalgia.', en: 'NokiaNostalgia unboxes a gold Nokia 7370.' },
+ },
+ 'nokia-n900': {
+   id: 'ukRo46tHvcU', author: 'MobileTechReview', label: 'NOKIA · N900', demonstration: true,
+   description: { uk: 'Відеоогляд Nokia N900 від MobileTechReview. Точний рік зйомки не підтверджено.', en: 'MobileTechReview’s video review of the Nokia N900. The exact filming year has not been verified.' },
+ },
+ 'nokia-n9': {
+   id: 'jWJTBI3S4tg', author: 'MobileTechReview', label: 'NOKIA · N9', demonstration: true,
+   description: { uk: 'Огляд Nokia N9 від MobileTechReview. Точний рік зйомки не підтверджено.', en: 'MobileTechReview’s review of the Nokia N9. The exact filming year has not been verified.' },
+ },
  'motorola-l6': {
    id: 'j1YHiLeJqfQ', author: 'Random Repairs', label: 'MOTOROLA · L6', retrospective: true,
    description: { uk: 'Random Repairs перевіряє, чи можна користуватися Motorola L6 у 2025 році. Мова відео — англійська.', en: 'Random Repairs tries using a Motorola L6 in 2025.' },

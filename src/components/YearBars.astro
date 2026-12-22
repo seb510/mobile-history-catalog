@@ -1,0 +1,18 @@
+---
+import type { Locale } from '../lib/locales';
+
+// Стовпчики «Моделі за роками» для сторінки бренду чи платформи. Лише сучасна редакція.
+interface Props { locale: Locale; years: number[] }
+const { locale, years } = Astro.props;
+const counts = Map.groupBy(years, year => year);
+const from = Math.min(...years), to = Math.max(...years);
+const max = Math.max(...[...counts.values()].map(list => list.length));
+const span = Array.from({ length: to - from + 1 }, (_, i) => ({ year: from + i, count: counts.get(from + i)?.length ?? 0 }));
+const title = locale === 'en' ? 'Models by year' : 'Моделі за роками';
+---
+{counts.size > 2 && <figure class:list={['year-bars hidden', span.length > 14 && 'year-bars--dense']}>
+  <figcaption class="section-label">{title}</figcaption>
+  <div role="img" aria-label={`${title}. ${span.filter(item => item.count).map(item => `${item.year}: ${item.count}`).join(', ')}`} style={`--columns:${span.length}`}>
+    {span.map(({ year, count }) => <span aria-hidden="true"><em>{count || ''}</em><b style={`height:${count ? Math.max(4, Math.round(count / max * 72)) : 0}px`}></b><i>{`’${String(year).slice(2)}`}</i></span>)}
+  </div>
+</figure>}
