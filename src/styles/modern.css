@@ -26,7 +26,7 @@ html[data-design="modern"] .cover-year { font-weight: 400; letter-spacing: -.04e
 /* ═══ Смуги «креслення» ═══
    Синя плашка логотипа незалежно від теми; усередині нейтральна шкала стає світлою на синьому,
    тож утиліти Tailwind у розмітці працюють без змін. */
-html[data-design="modern"] :is(.site-header, .home-cover, .generation-feature, .site-footer, [data-year-heading], .phone-masthead, .page-stamp, .mobile-menu-panel, .compare-table-head, .compare-picker-label, .compare-selected > .editorial-kicker, .header-navigation) {
+html[data-design="modern"] :is(.site-header, .home-cover, .generation-feature, .site-footer, [data-year-heading], .phone-masthead, .page-stamp, .mobile-menu-panel, .compare-table-head, .compare-picker-label, .compare-selected > .editorial-kicker, .header-navigation, .feedback-heading, .period-dialog-header, .card-video-header, .ownership-heading) {
   --color-neutral-50: var(--bp-50);
   --color-neutral-100: var(--bp-100);
   --color-neutral-200: var(--bp-200);
@@ -147,7 +147,9 @@ html[data-design="modern"] .site-header :is(.language-dropdown summary, .design-
   html[data-design="modern"] .header-nav-link[aria-current] { box-shadow: inset 0 3px var(--color-orange-500); }
   html[data-design="modern"] .header-nav-link :is(.favorite-count, .account-indicator) { position: absolute; top: .25rem; inset-inline: calc(50% + .5rem) auto; min-width: 1rem; height: 1rem; padding: 0 .25rem; font-size: .625rem; line-height: 1rem; margin: 0; }
   html[data-design="modern"] body { padding-bottom: calc(3.5rem + 3px + env(safe-area-inset-bottom)); }
-  html[data-design="modern"] .site-float-actions { bottom: calc(4.25rem + env(safe-area-inset-bottom)); }
+  /* Кнопки стоять над нижньою панеллю, а не під нею. */
+  html[data-design="modern"] .feedback-launch { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+  html[data-design="modern"] .site-float-actions { bottom: calc(8.1rem + env(safe-area-inset-bottom)); }
   /* Розділи вже внизу — у меню лишаються налаштування. */
   html[data-design="modern"] .mobile-menu-panel nav { display: none; }
 }
@@ -661,6 +663,48 @@ html[data-design="modern"] .evolution-dialog .evolution .scene {
 html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after,
 html[data-design="modern"] .evolution-dialog .evolution .photo-inspect svg { background: #1f3d52; }
 html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after { color: #f2a674; }
+
+/* Тло фото — аркуш із крапковою сіткою, як у картках. */
+html[data-design="modern"] :is(#phone-evolution, #brand-evolution) .photo-surface {
+  background: radial-gradient(circle at center, #5a789066 .7px, transparent 1px) 0 0 / 12px 12px, #fff;
+  box-shadow: none;
+}
+html[data-design="modern"] :is(#phone-evolution, #brand-evolution) .details:first-child { background: var(--accent-solid); color: #fff; }
+html[data-design="modern"] .evolution-dialog .evolution .year-innovation > p { font-family: var(--font-data); letter-spacing: .06em; text-transform: uppercase; }
+
+/* ═══ Вікна: синя шапка з подвійною мідною лінією, рамка аркуша, однакове тло ═══ */
+html[data-design="modern"] :is(.feedback-dialog, .period-dialog, .card-video-dialog) { border: 1px solid var(--frame); background: var(--surface-panel); box-shadow: none; }
+html[data-design="modern"] :is(.feedback-dialog, .period-dialog, .card-video-dialog)::backdrop { background: #0f1922cc; backdrop-filter: none; }
+html[data-design="modern"] :is(.feedback-heading, .period-dialog .period-dialog-header.period-dialog-header, .card-video-header) { padding: 1rem 1.25rem; border-bottom: 3px double var(--bp-accent); background: var(--bp-950); }
+html[data-design="modern"] .feedback-dialog { padding-top: 0; }
+html[data-design="modern"] .feedback-heading { margin-inline: -1.5rem; }
+@media (max-width: 639.98px) { html[data-design="modern"] .feedback-heading { margin-inline: -1rem; } }
+html[data-design="modern"] .card-video-body { padding-top: 0; }
+html[data-design="modern"] .card-video-header { margin-inline: calc(-1 * clamp(.75rem, 3vw, 1.25rem)); }
+html[data-design="modern"] :is(.feedback-heading, .period-dialog-header, .card-video-header) .control-button { border-color: var(--frame); background: transparent; color: #fff; }
+html[data-design="modern"] :is(.timeline-design-options, .collection-picker .ownership-form) { margin-top: 1rem; }
+
+/* ═══ Кабінет: період — синя смуга, як рік у каталозі ═══ */
+html[data-design="modern"] .ownership-item .ownership-heading { border-color: var(--bp-950); background: var(--bp-950); }
+
+/* ═══ Приватність і cookies: пункти, як на сторінці «Про проєкт» ═══ */
+html[data-design="modern"] .privacy-sections { max-width: none; }
+html[data-design="modern"] .privacy-sections > section { margin: 0; padding: 1.5rem 0; border: 0; border-bottom: 1px dashed var(--line-strong); background: transparent; }
+@media (min-width: 768px) { html[data-design="modern"] .privacy-sections > section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; } html[data-design="modern"] .privacy-sections > section > p { margin-top: 0; } }
+html[data-design="modern"] .privacy-table { border: 1px solid var(--frame); background: var(--surface-panel); }
+html[data-design="modern"] .privacy-table th { border-color: var(--bp-700); background: var(--bp-950); color: #fff; font-family: var(--font-data); font-size: .8125rem; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; }
+html[data-design="modern"] .privacy-table td { border-color: var(--line); }
+
+/* ═══ Аркуш плаский: об'єм передають лінії, а не тіні ═══ */
+html[data-design="modern"] :is(.language-options, .feedback-launch, .site-float-button, .platform-logo, .video-play, .info-tooltip-bubble, .compare-table-head, .filter-select-popup, .brand-header .bg-white) { box-shadow: none; }
+html[data-design="modern"] .video-cover .video-play { background: var(--accent-solid); }
+html[data-design="modern"] .video-cover.has-photo { text-shadow: none; }
+html[data-design="modern"] .video-cover.has-photo.has-photo .video-cover-photo.video-cover-photo::after { background: #193341bf; }
+html[data-design="modern"] .phone-gallery-stage .gallery-expand-icon { box-shadow: none; }
+
+/* Найдрібніший текст — 12 px. */
+html[data-design="modern"] :is(.filter-label, .editorial-kicker, .phone-colors-note, .phone-photo-label, [class*="text-[0.6"]) { font-size: .75rem; }
+html[data-design="modern"] .header-brand-line { font-size: .625rem; }
 
 /* ═══ Креслення «У масштабі» під специфікацією ═══ */
 html[data-design="modern"] .phone-scale { display: block; margin: 1.5rem 0 0; padding: 1.25rem; border: 1px solid var(--frame); background: var(--ticks), var(--surface-panel); }

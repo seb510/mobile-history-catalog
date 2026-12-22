@@ -70,6 +70,8 @@ html:has(.period-dialog[open]) { overflow:hidden; }
 .period-dialog-help { padding-inline:1.5rem; margin-top:.85rem; max-width:28rem; font-size:.875rem; line-height:1.6; color:var(--color-neutral-400); }
 .ownership-form { padding:0 1.5rem 1.5rem; gap:1.125rem; }
 .period-years { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+/* Narrow screens: stack the years so four digits fit beside the month. */
+@media (max-width:479.98px) { .period-years { grid-template-columns:minmax(0,1fr); } }
 .ownership-form .period-years label { font-size:.75rem; font-weight:600; }
 .ownership-form input[type="number"] { appearance:textfield; min-height:3.25rem; font-size:1.35rem; font-weight:600; font-variant-numeric:tabular-nums; background:var(--color-neutral-950); }
 .ownership-form input::-webkit-inner-spin-button,.ownership-form input::-webkit-outer-spin-button { -webkit-appearance:none; margin:0; }
