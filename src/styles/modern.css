@@ -452,6 +452,8 @@ html[data-design="modern"] .page-stamp.page-stamp {
 }
 html[data-design="modern"] .page-stamp .page-title { color: #fff; font-size: clamp(2rem, 6vw, 4rem); line-height: 1; overflow-wrap: anywhere; }
 html[data-design="modern"] .page-stamp > p { max-width: 48rem; }
+html[data-design="modern"] .page-stamp > p:last-child { margin-bottom: 0; }
+html[data-design="modern"] header.page-stamp + .compare-intro { margin-top: 1.5rem; }
 html[data-design="modern"] .page-stamp .about-identity { background: var(--ticks), var(--bp-900); }
 html[data-design="modern"] .page-stamp .favorites-account { border: 1px solid var(--frame); background: var(--bp-900); }
 
