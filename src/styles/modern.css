@@ -145,7 +145,7 @@ html[data-design="modern"] .site-header :is(.language-dropdown summary, .design-
   html[data-design="modern"] .header-nav-link > span:not(.favorite-count, .account-indicator) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   html[data-design="modern"] .header-nav-link .header-nav-icon { display: block; width: 20px; height: 20px; }
   html[data-design="modern"] .header-nav-link[aria-current] { box-shadow: inset 0 3px var(--color-orange-500); }
-  html[data-design="modern"] .header-nav-link :is(.favorite-count, .account-indicator) { position: absolute; top: .375rem; inset-inline-end: 22%; margin: 0; }
+  html[data-design="modern"] .header-nav-link :is(.favorite-count, .account-indicator) { position: absolute; top: .25rem; inset-inline: calc(50% + .5rem) auto; min-width: 1rem; height: 1rem; padding: 0 .25rem; font-size: .625rem; line-height: 1rem; margin: 0; }
   html[data-design="modern"] body { padding-bottom: calc(3.5rem + 3px + env(safe-area-inset-bottom)); }
   html[data-design="modern"] .site-float-actions { bottom: calc(4.25rem + env(safe-area-inset-bottom)); }
   /* Розділи вже внизу — у меню лишаються налаштування. */
@@ -468,6 +468,55 @@ html[data-design="modern"] .update-phone > div:first-child { width: 6rem; height
 html[data-design="modern"] .update-phone h3 { font-size: 1.25rem; }
 html[data-design="modern"] .compare-slots .compare-slot-image { width: 9rem; height: 11rem; }
 @media (max-width: 639.98px) { html[data-design="modern"] .compare-slots .compare-slot-image { width: 100%; height: 8rem; } }
+
+/* ═══ Головна: рубрика над картками, картки великі, дії — рядком унизу, а не поверх фото ═══ */
+html[data-design="modern"] .home-story-section > div { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+html[data-design="modern"] .home-story-section h2 { font-size: clamp(2rem, 4vw, 3rem); }
+html[data-design="modern"] .home-story-section > div > div > p { max-width: 48rem; }
+html[data-design="modern"] :is(.home-story-section ul, #siemens-journey ol) { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+@media (min-width: 640px) { html[data-design="modern"] :is(.home-story-section ul, #siemens-journey ol) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .editorial-card[data-phone-card] > .phone-card-media.phone-card-art { position: static; display: block; width: auto; height: clamp(13rem, 26vw, 19rem); aspect-ratio: auto; padding: 1rem; }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .editorial-card[data-phone-card] .phone-card-media-visual { width: 100%; height: 100%; }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .editorial-card[data-phone-card] > .card-copy { padding: 1.25rem 1.5rem 4.25rem; }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .editorial-card[data-phone-card] .card-title { font-size: 1.75rem; }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .editorial-card[data-phone-card] .phone-card-media-actions { position: absolute; z-index: 10; inset: auto 0 0; display: flex; flex-direction: row; gap: 0; width: auto; height: 3rem; border-top: 1px dashed var(--line-strong); }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .editorial-card[data-phone-card] .phone-card-media-actions > .phone-card-media-action { position: static; width: 3.5rem; height: 100%; border-width: 0; border-inline-end: 1px dashed var(--line-strong); background: transparent; }
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .phone-card-price { inset-inline-end: 6px; inset-block-end: 6px; }
+
+html[data-design="modern"] :is(.home-story-section, #siemens-journey) .card-copy > div { justify-content: flex-start; }
+
+/* ═══ Телефон: паспорт і схожі моделі ═══ */
+html[data-design="modern"] .phone-passport dt { font-size: .8125rem; }
+html[data-design="modern"] .phone-passport dd { font-size: 1.0625rem; }
+html[data-design="modern"] .phone-spec-table th { font-size: .8125rem; }
+html[data-design="modern"] .related-phones > h2 { font-size: 1.75rem; }
+html[data-design="modern"] .related-phones > ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+html[data-design="modern"] .related-phones > ul > li { padding: 1.5rem; border-color: var(--frame); background: var(--ticks), var(--surface-panel); }
+html[data-design="modern"] .related-phones > ul > li > a:first-of-type { gap: 1.25rem; font-size: 1.25rem; line-height: 1.2; }
+html[data-design="modern"] .related-phones > ul > li > a:first-of-type > span:first-child { width: 6.5rem; height: 8rem; background: var(--surface-stage); }
+
+/* ═══ Сторінка ОС: більший логотип біля назви, більші картки моделей ═══ */
+html[data-design="modern"] .page-stamp .platform-logo { width: 8rem; height: 4.5rem; }
+html[data-design="modern"] .platform-version-phones { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: .75rem; }
+html[data-design="modern"] .platform-version-phones .platform-link { padding: 1.125rem 1.25rem; border-color: var(--frame); font-size: 1.125rem; }
+html[data-design="modern"] .platform-version-card > h3 { font-size: 1.625rem; }
+
+/* ═══ Пошук ═══ */
+html[data-design="modern"] main .phone-search-results { max-width: none; }
+html[data-design="modern"] .search-page-results { max-width: none; gap: 1rem; }
+html[data-design="modern"] .search-page-results > li > a { height: 100%; padding: 1.5rem; border: 1px solid var(--frame); background: var(--ticks), var(--surface-panel); }
+html[data-design="modern"] .search-page-results .phone-search-result-title { font-size: 1.5rem; line-height: 1.2; }
+html[data-design="modern"] .search-page-results .phone-search-result-meta { font-size: .875rem; }
+html[data-design="modern"] .search-page-results .phone-search-result-description { font-size: 1rem; }
+
+/* ═══ Порівняння й кабінет ═══ */
+html[data-design="modern"] .compare-pair { padding: 1.5rem; }
+html[data-design="modern"] .compare-pair .compare-pair-model { font-size: 1.5rem; line-height: 1.2; }
+html[data-design="modern"] .compare-slots .compare-selected p.text-lg { font-size: 2rem; }
+html[data-design="modern"] .favorites-timeline { grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); gap: 1rem; }
+html[data-design="modern"] .brand-header.page-stamp { align-items: start; }
+html[data-design="modern"] .page-stamp .brand-fact { padding: 1rem 1.25rem; }
+html[data-design="modern"] .page-stamp .brand-fact p + p { font-size: 1.375rem; }
 
 /* ═══ Штамп сторінки: бренд, ОС, оновлення, кабінет, про проєкт ═══ */
 html[data-design="modern"] .page-stamp.page-stamp {

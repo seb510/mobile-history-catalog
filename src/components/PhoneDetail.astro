@@ -261,7 +261,7 @@ const related = allPhones
 </section>}
 
 {related.length > 0 && (
-  <section class="mt-12 border-t border-neutral-800 pt-6" aria-labelledby="related-phones">
+  <section class="related-phones mt-12 border-t border-neutral-800 pt-6" aria-labelledby="related-phones">
     <h2 id="related-phones" class="text-xl font-bold">{stories.length ? discovery.related : `${RELATED_PHONES[locale].title} ${data.brand}`}</h2>
     {stories.length > 0 && <p class="mt-2 max-w-2xl text-sm text-neutral-400">{discovery.note}</p>}
     <ul class="mt-4 grid gap-3 sm:grid-cols-3">
