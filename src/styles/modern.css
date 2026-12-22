@@ -675,6 +675,15 @@ html[data-design="modern"] .phone-scale figcaption { color: var(--color-neutral-
 /* Мідна лінія внизу штампа. */
 html[data-design="modern"] .page-stamp.page-stamp::after { content: ''; position: absolute; inset: auto 7px 7px; height: 2px; background: var(--bp-accent); pointer-events: none; transform-origin: 0 50%; }
 
+/* ═══ Зима: дріт креслярським кольором, на синьому підвалі — гранований сніг ═══ */
+html[data-design="modern"] { --garland-wire: var(--bp-600); }
+html[data-design="modern"][data-theme="dark"] { --garland-wire: var(--bp-400); }
+html[data-design="modern"][data-season="winter"] .site-footer.site-footer::before {
+  inset: -1px 0 auto;
+  background: #fff;
+  --snow-drift-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 16'%3E%3Cpath d='M0 0H240V6L212 12 180 5 150 9 118 15 84 7 52 11 24 4 0 6Z'/%3E%3C/svg%3E");
+}
+
 /* ═══ Рух: аркуш креслиться. Лише за дозволу системи; без підтримки view() усе видно одразу ═══ */
 @media (prefers-reduced-motion: no-preference) {
   html[data-design="modern"] .page-stamp.page-stamp::after { animation: sheet-line 900ms var(--motion-easing) both; }

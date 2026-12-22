@@ -31,6 +31,7 @@ const copy = locale === 'en'
 
 <script>
   import { privacyChoice } from '../lib/privacy';
+  import { createSnowPile } from '../scripts/snow-pile';
 
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -55,47 +56,69 @@ const copy = locale === 'en'
     });
   }
 
-  // Garland: a wire sagging between hooks, with capped bulbs hanging along it,
-  // each tilted to follow the wire. Rebuilt for the viewport width.
+  // Garland, one per edition. Magazine: a spruce string with berries and warm
+  // glass balls. Modern: a drafted wire with hexagonal lamps and tick marks.
+  // Rebuilt when the viewport width or the edition changes.
   const garland = document.querySelector<SVGSVGElement>('[data-garland]');
-  const COLORS = ['#e2463a', '#f4b63f', '#2f9e6e', '#3f83d6', '#f7e7c4'];
-  let garlandWidth = 0;
+  const isModern = () => root.dataset.design === 'modern';
+  const WARM = ['#b8452a', '#e0a33a', '#f0dfb8', '#8f2f27'];
+  const LAMPS = ['#f2a674', '#b9c98f', '#a9cbe0'];
+  let garlandKey = '';
   function buildGarland() {
     if (!garland) return;
     const width = Math.ceil(innerWidth);
-    if (width === garlandWidth) return;
-    garlandWidth = width;
-    const span = width < 640 ? 96 : 132;
-    const sag = width < 640 ? 9 : 12;
-    const hook = 3;
-    const segments = Math.max(2, Math.round(width / span));
+    const modern = isModern();
+    const key = `${width}:${modern}`;
+    if (key === garlandKey) return;
+    garlandKey = key;
+    const colors = modern ? LAMPS : WARM;
+    const segments = Math.max(2, Math.round(width / (width < 640 ? 96 : 144)));
     const step = width / segments;
-    let path = `M 0 ${hook}`;
-    const bulbs: string[] = [];
+    const hook = 3;
+    const sag = width < 640 ? 7 : 10;
+    const wire: string[] = [];
+    const needles: [string[], string[]] = [[], []];
+    const lights: string[] = [];
+    const hooks: string[] = [];
+    const n = (value: number) => value.toFixed(1);
     let index = 0;
     for (let s = 0; s < segments; s += 1) {
-      const x0 = s * step, x1 = x0 + step, cx = x0 + step / 2, cy = hook + sag * 2;
-      path += ` Q ${cx} ${cy} ${x1} ${hook}`;
-      for (const t of [.22, .5, .78]) {
-        const x = (1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t ** 2 * x1;
-        const y = (1 - t) ** 2 * hook + 2 * (1 - t) * t * cy + t ** 2 * hook;
-        const dx = 2 * (1 - t) * (cx - x0) + 2 * t * (x1 - cx);
-        const dy = 2 * (1 - t) * (cy - hook) + 2 * t * (hook - cy);
-        const angle = Math.atan2(dy, dx) * 180 / Math.PI;
-        const color = COLORS[index % COLORS.length];
-        const tone = index % COLORS.length;
-        // A wave of light runs along the string; each bulb also breathes at its own pace.
-        const wave = (index * .14).toFixed(2);
-        const pace = (2.4 + (index * 7 % 5) * .25).toFixed(2);
-        bulbs.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${angle.toFixed(1)})"><g class="garland-bulb" style="--wave:${wave}s;--pace:${pace}s"><circle class="garland-halo" cx="0" cy="8" r="13" fill="url(#halo-${tone})"/><rect x="-2.1" y="0" width="4.2" height="3.4" rx=".9" fill="#4a4035"/><ellipse class="garland-glass" cx="0" cy="8.2" rx="3.5" ry="5.4" fill="url(#glass-${tone})"/><ellipse cx="-1.15" cy="6.3" rx=".85" ry="1.9" fill="#fff" opacity=".7"/></g></g>`);
+      const x0 = s * step;
+      const at = (t: number) => ({ x: x0 + step * t, y: hook + 4 * sag * t * (1 - t), slope: 4 * sag * (1 - 2 * t) / step });
+      if (modern) {
+        wire.push(`M${n(x0)} ${hook}`, ...[.25, .5, .75, 1].map(t => `L${n(at(t).x)} ${n(at(t).y)}`));
+        hooks.push(`M${n(x0 - 4)} ${hook}h8M${n(x0)} ${hook - 3}v7`);
+      } else {
+        wire.push(`M${n(x0)} ${hook}Q${n(x0 + step / 2)} ${hook + sag * 2} ${n(x0 + step)} ${hook}`);
+        const count = Math.round(step / 4);
+        for (let i = 0; i < count; i += 1) {
+          const { x, y, slope } = at((i + .5) / count);
+          const length = 5 + (i * 7 % 4);
+          const lean = Math.atan(slope) + (i % 2 ? .95 : -.95);
+          needles[i % 3 ? 0 : 1].push(`M${n(x)} ${n(y)}l${n(Math.cos(lean) * length)} ${n(Math.sin(lean) * length)}`);
+        }
+        hooks.push(`<circle cx="${n(x0 - 3)}" cy="5" r="2.3"/><circle cx="${n(x0 + 3)}" cy="5.5" r="2.3"/><circle cx="${n(x0)}" cy="9" r="2.3"/>`);
+      }
+      for (const t of [.25, .5, .75]) {
+        const { x, y } = at(t);
+        const tone = index % colors.length;
+        // A wave of light runs along the string; each light also breathes at its own pace.
+        const style = `--wave:${(index * .18).toFixed(2)}s;--pace:${(2.6 + (index * 7 % 5) * .25).toFixed(2)}s`;
+        const body = modern
+          ? `<path class="garland-wire" d="M0 0V4"/><path class="garland-glass" d="M0 4l4 2.3v4.6l-4 2.3-4-2.3V6.3z" fill="${colors[tone]}"/><path class="garland-wire" d="M0 4l4 2.3v4.6l-4 2.3-4-2.3V6.3z"/>`
+          : `<path class="garland-wire" d="M0 0V4"/><circle class="garland-glass" cy="8.6" r="4.4" fill="url(#glass-${tone})"/><circle cx="-1.4" cy="7.1" r="1.1" fill="#fff" opacity=".65"/>`;
+        lights.push(`<g transform="translate(${n(x)} ${n(y)})" style="${style}"><circle class="garland-halo" cy="8.6" r="12" fill="url(#halo-${tone})"/>${body}</g>`);
         index += 1;
       }
     }
     garland.setAttribute('viewBox', `0 0 ${width} 34`);
     garland.setAttribute('width', String(width));
     garland.setAttribute('height', '34');
-    const defs = COLORS.map((color, i) => `<radialGradient id="halo-${i}"><stop offset="0" stop-color="${color}" stop-opacity=".75"/><stop offset=".35" stop-color="${color}" stop-opacity=".32"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient><radialGradient id="glass-${i}" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fffbe8"/><stop offset=".35" stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity=".85"/></radialGradient>`).join('');
-    garland.innerHTML = `<defs>${defs}</defs><path d="${path}" fill="none" stroke="#3b342c" stroke-width="1.4" stroke-linecap="round"/>${bulbs.join('')}`;
+    const defs = colors.map((color, i) => `<radialGradient id="halo-${i}"><stop offset="0" stop-color="${color}" stop-opacity=".6"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient><radialGradient id="glass-${i}" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#fff3d6"/><stop offset=".3" stop-color="${color}"/><stop offset="1" stop-color="${color}"/></radialGradient>`).join('');
+    const line = `<path class="garland-wire" d="${wire.join('')}"/>`;
+    garland.innerHTML = `<defs>${defs}</defs>` + (modern
+      ? `${line}<path class="garland-wire" d="${hooks.join('')}"/>${lights.join('')}`
+      : `${line}<path class="garland-needles" d="${needles[0].join('')}"/><path class="garland-needles garland-needles-light" d="${needles[1].join('')}"/>${lights.join('')}<g class="garland-berries">${hooks.join('')}</g>`);
   }
 
   // Winter season: 1 December – 14 January, by the visitor's local date.
@@ -109,35 +132,74 @@ const copy = locale === 'en'
     root.dataset.season = 'winter';
     const header = document.getElementById('site-header');
     if (header) {
-      const place = () => root.style.setProperty('--garland-top', `${Math.max(0, header.getBoundingClientRect().bottom) - 2}px`);
+      // While reading, the garland is put away: it must not cover the section menu.
+      const place = () => {
+        root.style.setProperty('--garland-top', `${Math.max(0, header.getBoundingClientRect().bottom) - 2}px`);
+        root.toggleAttribute('data-garland-away', scrollY > 120);
+      };
       new ResizeObserver(place).observe(header);
       addEventListener('scroll', place, { passive: true });
       place();
     }
     buildGarland();
     addEventListener('resize', buildGarland, { passive: true });
+    new MutationObserver(() => { buildGarland(); settle(); }).observe(root, { attributes: true, attributeFilter: ['data-design'] });
     const ctx = canvas.getContext('2d');
     let stored: string | null = null;
     try { stored = privacyChoice() === true ? localStorage.getItem(SNOW_KEY) : null; } catch {}
     let enabled = stored !== 'off';
-    type Flake = { x: number; y: number; r: number; speed: number; drift: number; phase: number; alpha: number };
+    type Flake = { x: number; y: number; r: number; speed: number; drift: number; phase: number; alpha: number; crystal: boolean };
     let flakes: Flake[] = [];
     let frame = 0;
     let width = 0;
     let height = 0;
     let last = 0;
+    let density = 1;
+    const pile = createSnowPile();
+    // On small screens the modern edition docks its navigation at the bottom:
+    // the snow then settles on top of that bar.
+    const settle = () => {
+      const bar = document.querySelector<HTMLElement>('.header-navigation');
+      const docked = bar && getComputedStyle(bar).position === 'fixed' && bar.offsetHeight > 0;
+      pile.resize(width, docked ? bar.getBoundingClientRect().top : height);
+    };
 
     const resize = () => {
       const ratio = Math.min(devicePixelRatio || 1, 2);
       width = innerWidth; height = innerHeight;
       canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
       ctx?.setTransform(ratio, 0, 0, ratio, 0, 0);
-      const count = Math.round(Math.min(70, Math.max(24, width / 22)));
+      const count = Math.round(Math.min(64, Math.max(22, width / 22)));
       flakes = Array.from({ length: count }, (_, i) => flakes[i] ?? {
         x: Math.random() * width, y: Math.random() * height,
-        r: .8 + Math.random() * 2.2, speed: 14 + Math.random() * 28,
+        // Every fourth flake is a drawn crystal, the rest are small dots.
+        crystal: i % 4 === 0,
+        r: i % 4 === 0 ? 4 + Math.random() * 3.5 : .8 + Math.random() * 1.6, speed: 14 + Math.random() * 28,
         drift: 6 + Math.random() * 14, phase: Math.random() * Math.PI * 2, alpha: .45 + Math.random() * .45,
       });
+      settle();
+    };
+
+    const crystal = (x: number, y: number, r: number, turn: number, modern: boolean) => {
+      if (!ctx) return;
+      ctx.beginPath();
+      for (let arm = 0; arm < 6; arm += 1) {
+        const a = turn + arm * Math.PI / 3;
+        const cos = Math.cos(a), sin = Math.sin(a);
+        ctx.moveTo(x, y); ctx.lineTo(x + cos * r, y + sin * r);
+        if (modern) {
+          // Drafted crystal: a hexagon on three axes.
+          const next = a + Math.PI / 3;
+          ctx.moveTo(x + cos * r * .6, y + sin * r * .6);
+          ctx.lineTo(x + Math.cos(next) * r * .6, y + Math.sin(next) * r * .6);
+        } else {
+          for (const side of [-.6, .6]) {
+            ctx.moveTo(x + cos * r * .55, y + sin * r * .55);
+            ctx.lineTo(x + cos * r * .55 + Math.cos(a + side) * r * .38, y + sin * r * .55 + Math.sin(a + side) * r * .38);
+          }
+        }
+      }
+      ctx.stroke();
     };
 
     const draw = (time: number) => {
@@ -146,16 +208,32 @@ const copy = locale === 'en'
       last = time;
       ctx.clearRect(0, 0, width, height);
       const dark = root.dataset.theme === 'dark' || (!root.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
-      for (const f of flakes) {
+      const modern = isModern();
+      // Full snowfall on the opening screen, a sparse one while reading.
+      density += ((scrollY > innerHeight * .6 ? .4 : 1) - density) * Math.min(1, dt * 2);
+      ctx.lineWidth = 1;
+      ctx.lineCap = modern ? 'butt' : 'round';
+      flakes.forEach((f, i) => {
         f.y += f.speed * dt;
         f.phase += dt * .8;
         const x = f.x + Math.sin(f.phase) * f.drift;
-        if (f.y - f.r > height) { f.y = -f.r; f.x = Math.random() * width; }
+        // The last flakes of the list melt first, one by one.
+        const visible = Math.min(1, Math.max(0, density * flakes.length - i));
+        if (f.y > pile.surfaceAt(x)) {
+          if (visible) pile.land(x, f.r);
+          f.y = -f.r; f.x = Math.random() * width;
+        }
+        if (!visible) return;
+        const alpha = f.alpha * visible;
+        const color = dark ? `rgba(255,255,255,${alpha})` : `rgba(128,155,186,${alpha})`;
+        if (f.crystal) { ctx.strokeStyle = color; crystal(x, f.y, f.r, f.phase * .3, modern); return; }
+        ctx.fillStyle = color;
         ctx.beginPath();
         ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = dark ? `rgba(255,255,255,${f.alpha})` : `rgba(150,170,195,${f.alpha})`;
         ctx.fill();
-      }
+      });
+      pile.update(dt);
+      pile.draw(ctx, dark, modern);
       frame = requestAnimationFrame(draw);
     };
 
@@ -179,6 +257,7 @@ const copy = locale === 'en'
     toggle.addEventListener('click', () => {
       enabled = !enabled;
       try { if (privacyChoice() === true) localStorage.setItem(SNOW_KEY, enabled ? 'on' : 'off'); } catch {}
+      if (!enabled) pile.clear();
       sync(); start();
     });
     reduced.addEventListener('change', () => { toggle.hidden = reduced.matches; start(); });
@@ -225,12 +304,27 @@ const copy = locale === 'en'
   :global(html[data-season="winter"]) .site-garland {
     display: block; position: fixed; left: 0; z-index: 49; pointer-events: none; overflow: visible;
     top: var(--garland-top, 55px);
-    transition: top var(--motion-image) var(--motion-easing), opacity var(--motion-image) var(--motion-easing);
+    color: var(--garland-wire, #3b342c);
+    transition: top var(--motion-image) var(--motion-easing), opacity var(--motion-image) var(--motion-easing), translate var(--motion-image) var(--motion-easing);
   }
-  :global(html[data-season="winter"][data-header-hidden="true"]) .site-garland { opacity: 0; }
+  :global(html[data-season="winter"]:is([data-header-hidden="true"], [data-garland-away])) .site-garland { opacity: 0; translate: 0 -12px; }
   /* Room for the hanging bulbs above the clock and weather row. */
-  :global(html[data-season="winter"] .global-info-bar) { padding-top: 1.35rem; }
-  :global(html[data-theme="dark"]) .site-garland :global(path) { stroke: #8a7d6c; }
+  :global(html[data-season="winter"] .global-info-bar) { padding-top: 1.75rem; }
+  :global(html[data-theme="dark"]) .site-garland { color: var(--garland-wire, #8a7d6c); }
+  .site-garland :global(.garland-wire) { fill: none; stroke: currentColor; stroke-width: 1; }
+  .site-garland :global(.garland-needles) { fill: none; stroke: #3f5f45; stroke-width: 1.3; stroke-linecap: round; }
+  .site-garland :global(.garland-needles-light) { stroke: #6f9070; }
+  .site-garland :global(.garland-berries) { fill: #a8322a; }
+
+  /* Snow settled along the footer edge. The modern edition cuts it in facets. */
+  :global(html[data-season="winter"] .site-footer) { position: relative; }
+  :global(html[data-season="winter"] .site-footer)::before {
+    content: ''; position: absolute; inset: auto 0 calc(100% + var(--rule-accent, 2px)); height: 16px; pointer-events: none;
+    background: var(--snow-drift, #dfe8ef);
+    -webkit-mask: var(--snow-drift-shape) 0 100% / 240px 16px repeat-x; mask: var(--snow-drift-shape) 0 100% / 240px 16px repeat-x;
+    --snow-drift-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 16'%3E%3Cpath d='M0 16V9C25 2 45 3 70 8S120 13 145 6 205 1 240 9V16Z'/%3E%3C/svg%3E");
+  }
+  :global(html[data-season="winter"][data-theme="dark"] .site-footer)::before { opacity: .8; }
   .site-garland :global(.garland-halo) { opacity: .85; mix-blend-mode: normal; }
   :global(html[data-theme="dark"]) .site-garland :global(.garland-halo) { mix-blend-mode: screen; }
   @media (prefers-reduced-motion: no-preference) {

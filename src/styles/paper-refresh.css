@@ -60,7 +60,7 @@ html[lang] .phone-passport dd { margin: .25rem 0 0; color: var(--color-neutral-2
 }
 
 /* ── Іконки й вкладки: навігація сторінки телефону як журнальні рубрики ── */
-html[lang] .phone-magazine-nav { gap: 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: 0; }
+html[lang] .phone-magazine-nav { gap: 0; border: 0; border-bottom: 1px solid var(--line); background: var(--color-neutral-950); padding: 0; }
 html[lang] .phone-magazine-nav .control-button {
   display: inline-flex; align-items: center; justify-content: center; gap: .4rem;
   min-height: 2.75rem; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px;
