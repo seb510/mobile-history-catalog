@@ -10,40 +10,36 @@ import path from 'node:path';
 const root = path.dirname(fileURLToPath(import.meta.url)) + '/..';
 const faviconSvg = readFileSync(path.join(root, 'public/favicon.svg'));
 
+// iOS rounds the corners itself, so the home-screen icon gets a square, opaque tile.
+const squareSvg = faviconSvg.toString().replace('rx="6" class="tile"', 'class="tile"');
+// On a background of the tile's own colour only the handset is needed.
+const handset = faviconSvg.toString().replace(/<rect width="64"[^>]*\/>/, '');
+
 async function renderFavicons() {
   await sharp(faviconSvg).resize(32, 32).png().toFile(path.join(root, 'public/favicon-32.png'));
-  await sharp(faviconSvg).resize(180, 180).png().toFile(path.join(root, 'public/apple-touch-icon.png'));
+  await sharp(Buffer.from(squareSvg)).resize(180, 180).flatten({ background: '#193341' }).png().toFile(path.join(root, 'public/apple-touch-icon.png'));
   console.log('favicon-32.png, apple-touch-icon.png written');
 }
 
 function ogSvg({ siteName, tagline }) {
-  // Same badge + keypad handset as LogoMark/favicon, scaled up, for one consistent brand mark
-  // across the header, the favicon, and this share image.
+  // Drafting sheet in the --bp-* blues of the technical passport.
+  const tick = (x, y, dx, dy) => `<path d="M${x + 22 * dx} ${y}H${x}V${y + 22 * dy}" fill="none" stroke="#f2a674" stroke-width="3" />`;
   return `
   <svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <linearGradient id="badge" x1="0" y1="0" x2="176" y2="176">
-        <stop offset="0" stop-color="#fb923c" />
-        <stop offset="1" stop-color="#c2410c" />
-      </linearGradient>
-      <radialGradient id="glow" cx="50%" cy="50%" r="55%">
-        <stop offset="0%" stop-color="#f97316" stop-opacity="0.25" />
-        <stop offset="100%" stop-color="#f97316" stop-opacity="0" />
-      </radialGradient>
-      <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-        <circle cx="1.5" cy="1.5" r="1.5" fill="#ffffff" fill-opacity="0.04" />
+      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+        <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".08" />
       </pattern>
     </defs>
-    <rect width="1200" height="630" fill="#0a0a0a" />
-    <rect width="1200" height="630" fill="url(#dots)" />
-    <rect x="0" y="0" width="1200" height="8" fill="#ea580c" />
-
-    <circle cx="208" cy="251" r="170" fill="url(#glow)" />
-    ${faviconSvg.toString().replace('<svg ', '<svg x="120" y="163" width="176" height="176" ')}
-
-    <text x="360" y="300" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#fafafa">${siteName}</text>
-    <text x="360" y="350" font-family="Arial, sans-serif" font-size="30" fill="#a3a3a3">${tagline}</text>
-    <text x="360" y="400" font-family="Arial, sans-serif" font-size="22" fill="#fb923c">1997 — ${new Date().getFullYear()}</text>
+    <rect width="1200" height="630" fill="#193341" />
+    <rect width="1200" height="630" fill="url(#grid)" />
+    <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#5a7890" />
+    ${tick(40, 40, 1, 1)}${tick(1160, 40, -1, 1)}${tick(40, 590, 1, -1)}${tick(1160, 590, -1, -1)}
+    ${handset.replace('<svg ', '<svg x="60" y="125" width="380" height="380" ')}
+    <text x="420" y="300" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#ffffff">${siteName}</text>
+    <text x="422" y="358" font-family="Arial, sans-serif" font-size="36" fill="#c4d3de">${tagline}</text>
+    <path d="M422 398H1100" stroke="#5a7890" />
+    <text x="422" y="442" font-family="Consolas, monospace" font-size="30" fill="#f2a674">1997 — ${new Date().getFullYear()}</text>
   </svg>`;
 }
 
