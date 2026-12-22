@@ -9,6 +9,7 @@ import PhoneVideo from './PhoneVideo.astro';
 import { PHONE_VIDEOS, PHONE_VIDEO_LABELS } from '../lib/phone-videos';
 import { render, type CollectionEntry } from 'astro:content';
 import { t, RELATED_PHONES, DESIGN_EDITORIAL, HOME_EDITORIAL, RETRO_DISCOVERY, SPEC_VARIANT_NOTE, GALLERY_INTERACTION, PHONE_READING } from '../lib/ui-strings';
+import PhoneScale from './PhoneScale.astro';
 import { RETRO_STORIES } from '../lib/editorial-stories';
 import { PHONE_EDITORIAL, PHONE_EDITORIAL_LABELS } from '../lib/phone-editorial';
 import { getPhone, getPhonesForLocale, slugOf, isRecentlyAdded } from '../lib/phones';
@@ -241,6 +242,7 @@ const related = allPhones
         ))}
       </table>
     </div>
+    <PhoneScale locale={locale} name={`${data.brand} ${data.model}`} dimensions={data.dimensionsMm} />
     </section>
   </div>
 </div>

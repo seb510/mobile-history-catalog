@@ -1,0 +1,48 @@
+---
+import type { Locale } from '../lib/locales';
+
+// Креслення «У масштабі»: контур корпуса поруч із банківською карткою (ISO/IEC 7810 ID-1).
+// Показує лише сучасна редакція. Складні записи габаритів (розкладений стан, діапазони) не малюємо.
+interface Props { locale: Locale; name: string; dimensions?: string }
+const { locale, name, dimensions } = Astro.props;
+
+const match = dimensions?.replaceAll(',', '.').match(/^\s*([\d.]+)\s*×\s*([\d.]+)\s*×\s*([\d.]+)\s*(?:мм|mm)?\s*$/i);
+const sizes = match?.slice(1, 4).map(Number);
+const card = { height: 85.6, width: 54 };
+const copy = {
+  uk: { title: 'У масштабі', card: 'Картка', caption: 'Пунктир — банківська картка, 85,6 × 54 мм. Контур спрощений, за габаритами з таблиці.', alt: 'поруч із банківською карткою', mm: 'мм' },
+  ru: { title: 'В масштабе', card: 'Карта', caption: 'Пунктир — банковская карта, 85,6 × 54 мм. Контур упрощён, по габаритам из таблицы.', alt: 'рядом с банковской картой', mm: 'мм' },
+  en: { title: 'To scale', card: 'Card', caption: 'The dashed outline is a bank card, 85.6 × 54 mm. The phone outline is simplified and follows the dimensions in the table.', alt: 'next to a bank card', mm: 'mm' },
+}[locale];
+const number = (value: number) => String(value).replace('.', locale === 'en' ? '.' : ',');
+
+const drawing = sizes && (() => {
+  const [first, second, depth] = sizes;
+  const height = Math.max(first, second), width = Math.min(first, second);
+  const base = Math.max(height, card.height) + 6;
+  const front = 20, side = front + width + 14, cardX = side + depth + 16;
+  return { height, width, depth, base, front, side, cardX, top: base - height, total: cardX + card.width + 4, bottom: base + 18 };
+})();
+---
+{drawing && <figure class="phone-scale hidden">
+  <p class="section-label">{copy.title}</p>
+  <svg viewBox={`0 0 ${drawing.total} ${drawing.bottom}`} style={`width:${Math.round(drawing.total * 2.4)}px`} role="img" aria-label={`${name}: ${number(drawing.height)} × ${number(drawing.width)} × ${number(drawing.depth)} ${copy.mm}, ${copy.alt}`}>
+    <g class="phone-scale-body">
+      <rect pathLength="1" x={drawing.front} y={drawing.top} width={drawing.width} height={drawing.height} />
+      <rect pathLength="1" x={drawing.side} y={drawing.top} width={drawing.depth} height={drawing.height} />
+    </g>
+    <rect class="phone-scale-card" x={drawing.cardX} y={drawing.base - card.height} width={card.width} height={card.height} />
+    <g class="phone-scale-lines">
+      <path d={`M${drawing.front - 5} ${drawing.top}V${drawing.base}M${drawing.front - 8} ${drawing.top}h6M${drawing.front - 8} ${drawing.base}h6`} />
+      <path d={`M${drawing.front} ${drawing.base + 5}h${drawing.width}M${drawing.front} ${drawing.base + 2}v6M${drawing.front + drawing.width} ${drawing.base + 2}v6`} />
+      <path d={`M${drawing.side} ${drawing.base + 5}h${drawing.depth}M${drawing.side} ${drawing.base + 2}v6M${drawing.side + drawing.depth} ${drawing.base + 2}v6`} />
+    </g>
+    <g class="phone-scale-text" text-anchor="middle">
+      <text transform={`translate(${drawing.front - 9} ${drawing.top + drawing.height / 2}) rotate(-90)`}>{number(drawing.height)}</text>
+      <text x={drawing.front + drawing.width / 2} y={drawing.base + 15}>{number(drawing.width)}</text>
+      <text x={drawing.side + drawing.depth / 2} y={drawing.base + 15}>{number(drawing.depth)}</text>
+      <text x={drawing.cardX + card.width / 2} y={drawing.base - card.height / 2 + 2}>{copy.card}</text>
+    </g>
+  </svg>
+  <figcaption>{copy.caption}</figcaption>
+</figure>}

@@ -19,17 +19,20 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
       if (reducedMotion.matches) continue;
       const element = entry.target as HTMLElement;
       if (element.querySelector(animatedContent)) continue;
+      // After a fast scroll the block may already be on screen. Moving it now
+      // would read as a flicker, so only blocks still below the edge animate.
+      if (element.getBoundingClientRect().top < innerHeight) continue;
       const motion = getComputedStyle(document.documentElement);
       const isCard = element.matches('[data-phone-card],.brand-index-card,.home-cover-feature');
       const parentIndex = element.parentElement ? Array.from(element.parentElement.children).indexOf(element) : 0;
       const animation = element.animate([
-        { opacity: 0, translate: `0 ${isCard ? 12 : 8}px` },
-        { opacity: 1, translate: '0 0' },
+        { translate: `0 ${isCard ? 16 : 10}px` },
+        { translate: '0 0' },
       ], {
         duration: 480,
         delay: isCard ? (parentIndex % 4) * 45 : 0,
-        // Hold the start state during the stagger delay, so a card never shows,
-        // vanishes and then fades in again.
+        // Position only, never opacity: a fading block blinks while scrolling.
+        // Hold the start position during the stagger delay.
         fill: 'backwards',
         easing: motion.getPropertyValue('--motion-easing').trim() || 'ease-out',
       });

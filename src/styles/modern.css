@@ -661,3 +661,26 @@ html[data-design="modern"] .evolution-dialog .evolution .scene {
 html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after,
 html[data-design="modern"] .evolution-dialog .evolution .photo-inspect svg { background: #1f3d52; }
 html[data-design="modern"] .evolution-dialog .evolution .photo-surface::after { color: #f2a674; }
+
+/* ═══ Креслення «У масштабі» під специфікацією ═══ */
+html[data-design="modern"] .phone-scale { display: block; margin: 1.5rem 0 0; padding: 1.25rem; border: 1px solid var(--frame); background: var(--ticks), var(--surface-panel); }
+html[data-design="modern"] .phone-scale svg { display: block; max-width: 100%; height: auto; margin: 1rem auto; overflow: visible; }
+html[data-design="modern"] .phone-scale :is(rect, path) { fill: none; stroke: var(--color-neutral-400); stroke-width: .5; }
+html[data-design="modern"] .phone-scale .phone-scale-body rect { fill: color-mix(in srgb, var(--line) 35%, transparent); stroke: var(--color-neutral-50); stroke-width: 1; }
+html[data-design="modern"] .phone-scale .phone-scale-card { stroke-dasharray: 3 2; stroke-width: .75; }
+html[data-design="modern"] .phone-scale text { fill: var(--color-neutral-200); font: 500 6.5px var(--font-data); }
+html[data-design="modern"] .phone-scale figcaption { color: var(--color-neutral-400); font-size: .875rem; line-height: 1.5; }
+
+@media (max-width: 479.98px) { html[data-design="modern"] .phone-scale { padding: 1rem .75rem; } html[data-design="modern"] .phone-scale text { font-size: 8.5px; } }
+/* Мідна лінія внизу штампа. */
+html[data-design="modern"] .page-stamp.page-stamp::after { content: ''; position: absolute; inset: auto 7px 7px; height: 2px; background: var(--bp-accent); pointer-events: none; transform-origin: 0 50%; }
+
+/* ═══ Рух: аркуш креслиться. Лише за дозволу системи; без підтримки view() усе видно одразу ═══ */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-design="modern"] .page-stamp.page-stamp::after { animation: sheet-line 900ms var(--motion-easing) both; }
+  @supports (animation-timeline: view()) {
+    html[data-design="modern"] .phone-scale-body rect { stroke-dasharray: 1; animation: sheet-draw linear both; animation-timeline: view(); animation-range: entry 20% cover 45%; }
+  }
+}
+@keyframes sheet-line { from { transform: scaleX(0); } }
+@keyframes sheet-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }

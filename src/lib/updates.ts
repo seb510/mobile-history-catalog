@@ -5,6 +5,11 @@ export const UPDATES_COPY = {
 } as const;
 // Curated public changelog. Add completed changes only; no speculative release dates.
 export const UPDATES = [{
+  date: "2026-12-22", phones: [], changes: {
+    uk: ["Сучасна редакція стала «Технічним паспортом»: сині креслярські шапки, білі аркуші характеристик, нові піктограми й більші картки. Вона вмикається кнопкою стилю в шапці; «Журнал» лишився таким, як був.", "На сторінках телефонів у сучасній редакції з’явилося креслення «У масштабі»: корпус спереду й збоку поруч із банківською карткою. Воно є в моделей, для яких відомі габарити.", "Під час прокрутки блоки більше не блимають, коли з’являються на екрані."],
+    en: ["The modern edition is now a “Technical passport”: blue drafting headers, white specification sheets, new icons and larger cards. Switch it on with the style button in the header; the magazine edition stays as it was.", "Phone pages in the modern edition gained a “To scale” drawing: the body from the front and side next to a bank card. It appears for models with known dimensions.", "Blocks no longer flicker as they scroll into view."]
+  }
+}, {
   date: "2026-12-21", phones: ["motorola-l6", "motorola-slvr-l9"], changes: {
     uk: ["Дві моделі з родини SLVR: доступніша Motorola L6 (2005) з хвилястою клавіатурою і SLVR L9 (2007) з FM-радіо та камерою 2 МП. Обидві мають фото, відео й джерела."],
     en: ["Two models from the SLVR family: the more affordable Motorola L6 (2005) with its wave-shaped keypad, and the SLVR L9 (2007) with an FM radio and a 2 MP camera. Both come with photos, video and sources."]
