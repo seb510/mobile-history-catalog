@@ -258,6 +258,13 @@ export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: s
      en: 'A review of the third-generation iPhone SE with A15 Bionic and the Home button.',
    },
  },
+ 'google-pixel-11': {
+   id: 'tg2RY4vMtdQ', author: 'Geekyranjit', label: 'GOOGLE · PIXEL 11', year: 2026,
+   description: {
+     uk: 'Огляд базового Pixel 11 від Geekyranjit.',
+     en: 'Geekyranjit reviews the standard Pixel 11.',
+   },
+ },
  'google-pixel-11-pro': {
    id: '6IwthvMnIkc', author: 'GSMArena Official', label: 'GOOGLE · PIXEL 11 PRO', year: 2026,
    description: {

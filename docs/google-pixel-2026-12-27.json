@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "note": "WebP quality 90, fitted within 1440 px without upscaling, cropping, retouching or AI. The YouTube images are the stills YouTube serves for the video; each video page showed \"Creative Commons Attribution license (reuse allowed)\" on 2026-12-27. No free photograph of Pixel 11 or 11 Pro was found on Wikimedia Commons, only drawings. Commons answered 429, so Camera_of_Google_Pixel_9_-_5.jpg and the Pixel 11 drawings were not downloaded.",
+  "specifications": [
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
+    "https://blog.google/products-and-platforms/devices/pixel/google-pixel-9-pro-xl/"
+  ],
+  "videos": [
+    {
+      "slug": "google-pixel-11",
+      "id": "tg2RY4vMtdQ",
+      "author": "Geekyranjit",
+      "oembed": 200
+    }
+  ],
+  "images": [
+    {
+      "slug": "google-pixel-11",
+      "file": "public/images/phones/google-pixel-11/front-in-hand.webp",
+      "source": "https://www.youtube.com/watch?v=jwyf76onX6E",
+      "originalImage": "https://i.ytimg.com/vi/jwyf76onX6E/maxres1.jpg",
+      "license": "CC BY (YouTube Creative Commons Attribution)",
+      "author": "Tech Made Easy"
+    },
+    {
+      "slug": "google-pixel-11",
+      "file": "public/images/phones/google-pixel-11/back-with-skin.webp",
+      "source": "https://www.youtube.com/watch?v=jwyf76onX6E",
+      "originalImage": "https://i.ytimg.com/vi/jwyf76onX6E/maxres2.jpg",
+      "license": "CC BY (YouTube Creative Commons Attribution)",
+      "author": "Tech Made Easy"
+    },
+    {
+      "slug": "google-pixel-11-pro",
+      "file": "public/images/phones/google-pixel-11-pro/back-in-hand.webp",
+      "source": "https://www.youtube.com/watch?v=wQusZ3JdWRU",
+      "originalImage": "https://i.ytimg.com/vi/wQusZ3JdWRU/maxresdefault.jpg",
+      "license": "CC BY (YouTube Creative Commons Attribution)",
+      "author": "SimplyPops"
+    },
+    {
+      "slug": "google-pixel-9",
+      "file": "public/images/phones/google-pixel-9/camera-bar.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Camera_of_Google_Pixel_9_-_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kyu3a"
+    },
+    {
+      "slug": "google-pixel-9",
+      "file": "public/images/phones/google-pixel-9/camera-bar-side.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Camera_of_Google_Pixel_9_-_4.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Kyu3a"
+    }
+  ]
+}

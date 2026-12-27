@@ -45,6 +45,7 @@
 - [Сім моделей Nokia і Sony Ericsson — 22 грудня](nokia-se-seven-2026-12-22.json): фото, відео й пропущені через розбіжності дані.
 - [Прогалини характеристик Nokia/Siemens — 27 грудня](nokia-siemens-gaps-2026-12-27.json): 224 заповнені поля у 78 моделях і джерела кожного значення.
 - [Nokia 7650, Xperia Pureness, X10 mini pro](nokia-se-three-2026-12-22.json): фото, відео й пропущені дані.
+- [Google Pixel 9, 11 і 11 Pro — 27 грудня](google-pixel-2026-12-27.json): джерела характеристик, фото, ліцензії й відео.
 - [Нова десятка 8 листопада](retro-ten-2026-11-08.md), [фото](retro-ten-2026-11-08-images.json), [відео](retro-ten-2026-11-08-videos.json).
 - [Добірка 2005–2008](retro-ten-2005-2008.md): джерела характеристик, ліцензії фото й відео для десяти моделей.
 - [Siemens A65 → SXG75](siemens-four-refresh.md).
