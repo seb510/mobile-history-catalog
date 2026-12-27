@@ -9,6 +9,7 @@ display:
   sizeInches: 2
   resolution: "240 × 320"
   type: "TFT, 262K colours"
+storageMb: 32
 storageExpandable: "Memory Stick Micro (M2), up to 4 GB"
 camera:
   rear: "3.2 MP, no autofocus"
@@ -46,6 +47,6 @@ The W890i was announced in November 2007 and went on sale in early 2008. It cont
 - **What the W880i lacked.** It gained an FM radio and HSDPA, and the camera grew to 3.2 MP. It has neither autofocus nor a flash.
 - **Music by mood.** SensMe in the Walkman 3.0 player sorted songs by tempo and mood. According to manufacturer figures quoted by GSMArena, the battery lasted 20 hours of playback.
 
-Sources differ on the body material: Wikipedia mentions polished aluminium, GSMArena a plastic back with a metallic finish. They also disagree on memory (26, 28 or 32 MB), so that field is left blank.
+Sources differ on the body material: Wikipedia mentions polished aluminium, GSMArena a plastic back with a metallic finish. Memory follows Sony Ericsson’s own document: up to 32 MB, with the free amount depending on software and stored files.
 
-Sources: [GSMArena · W890](https://www.gsmarena.com/sony_ericsson_w890-2172.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_w890-review-201.php), [Wikipedia · W890i](https://en.wikipedia.org/wiki/Sony_Ericsson_W890i), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w890i).
+Sources: [Sony Ericsson · W890i white paper](https://archive.org/download/sony-ericsson-k800-white-paper_202503/sony-ericsson-w890-white-paper_r2a.pdf), [GSMArena · W890](https://www.gsmarena.com/sony_ericsson_w890-2172.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_w890-review-201.php), [Wikipedia · W890i](https://en.wikipedia.org/wiki/Sony_Ericsson_W890i), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w890i).

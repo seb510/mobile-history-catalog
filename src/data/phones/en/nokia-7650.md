@@ -54,6 +54,11 @@ gallery:
     caption: "The smiley beside the camera, visible with the cover removed."
     imageCredit: "Photo: Mobile Phone Museum"
     imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/nokia-7650"
+  - image: "/images/phones/nokia-7650/silver-open.webp"
+    alt: "Another unit with its keypad out. The screen is scratched."
+    caption: "Another unit with its keypad out. The screen is scratched."
+    imageCredit: "Photo: Miguel Durán, CC BY-SA 2.5, Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Nokia_7650_01.jpg"
 ---
 
 Nokia unveiled the 7650 in Barcelona on 19 November 2001, and it went on sale in 2002. The company called it an “imaging phone”: one device could take a picture and send it by MMS.

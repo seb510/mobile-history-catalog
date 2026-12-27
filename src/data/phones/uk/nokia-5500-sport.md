@@ -9,6 +9,7 @@ display:
   sizeInches: 1.7
   resolution: "208 × 208"
   type: "TFT, 262 тис. кольорів"
+storageMb: 8
 storageExpandable: "microSD, до 2 ГБ (слот під батареєю)"
 camera:
   rear: "2 Мп"
@@ -43,6 +44,6 @@ Nokia представила 5500 Sport 10 травня 2006 року. Захи�
 
 Кришка батареї тримається на маленькому гвинті: GSMArena радила відкручувати його викруткою або монетою, а не нігтем. У жовтні 2006 року вийшла версія Music Edition з іншими кольорами й аксесуарами.
 
-Обсяг вбудованої пам’яті джерела називають різний (8 і близько 10 МБ), тому поле не заповнено.
+Пам’ять наведено за сторінкою Nokia для розробників: користувачеві доступно до 8 МБ.
 
-Джерела: [GSMArena · 5500 Sport](https://www.gsmarena.com/nokia_5500_sport-1557.php), [огляд GSMArena](https://www.gsmarena.com/nokia_5500_sport-review-112.php), [Mobile-review · 5500](https://mobile-review.com/review/nokia-5500-en.shtml), [Wikipedia · 5500 Sport](https://en.wikipedia.org/wiki/Nokia_5500_Sport).
+Джерела: [Forum Nokia · характеристики 5500 Sport](https://web.archive.org/web/20100627042433/http://www.forum.nokia.com:80/Devices/Device_specifications/5500_Sport/), [GSMArena · 5500 Sport](https://www.gsmarena.com/nokia_5500_sport-1557.php), [огляд GSMArena](https://www.gsmarena.com/nokia_5500_sport-review-112.php), [Mobile-review · 5500](https://mobile-review.com/review/nokia-5500-en.shtml), [Wikipedia · 5500 Sport](https://en.wikipedia.org/wiki/Nokia_5500_Sport).

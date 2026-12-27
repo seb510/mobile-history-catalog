@@ -9,18 +9,20 @@ display:
   sizeInches: 2
   resolution: "240 × 320"
   type: "TFT, 262K colours"
+storageMb: 16
 storageExpandable: "Memory Stick PRO Duo, up to 4 GB"
 camera:
   rear: "2 MP, LED light"
   front: "Yes, for video calls"
 battery:
+  mah: 900
   type: "Li-Polymer (BST-33)"
   removable: true
 network: "GSM 900/1800/1900, UMTS 2100"
 connectivity: ["Bluetooth 2.0 (A2DP)","Infrared","USB (Fast Port)","FM radio with RDS"]
 os: "Sony Ericsson proprietary platform"
 dimensionsMm: "98 × 47 × 21"
-weightGrams: 116
+weightGrams: 118
 colors: ["Precious Black", "Golden White"]
 simType: "Mini-SIM"
 image: "/images/phones/sony-ericsson-w850i/museum-open.webp"
@@ -58,6 +60,6 @@ The W850i was announced in May 2006 and went on sale in September. It is a Walkm
 
 According to GSMArena, the phone can be seen in the 2006 film The Da Vinci Code, where it is used for browsing the web rather than for music.
 
-Sources disagree on battery capacity (900 or 950 mAh) and memory (10 or 16 MB), so those fields are left blank.
+Battery capacity, memory and weight follow Sony Ericsson’s own document: 900 mAh, up to 16 MB and 118 g. Some reviews give other figures.
 
-Sources: [GSMArena · W850](https://www.gsmarena.com/sony_ericsson_w850-1563.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_w850-review-114.php), [Mobile-review · W850i](https://mobile-review.com/review/sonyericsson-w850-en.shtml), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850i).
+Sources: [Sony Ericsson · W850 white paper](https://archive.org/download/sony-ericsson-k800-white-paper_202503/sony-ericsson-w850-white-paper.pdf), [GSMArena · W850](https://www.gsmarena.com/sony_ericsson_w850-1563.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_w850-review-114.php), [Mobile-review · W850i](https://mobile-review.com/review/sonyericsson-w850-en.shtml), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850i).

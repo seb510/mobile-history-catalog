@@ -11,6 +11,7 @@ display:
   sizeInches: 1.8
   resolution: "240 × 320"
   type: "Transparent monochrome"
+storageNote: "88 MB + up to 2 GB for media"
 storageExpandable: "None"
 camera:
   rear: "None"
@@ -50,6 +51,6 @@ The Xperia Pureness arrived in November 2009 and was an Xperia in name only: a f
 
 There is no camera at all. The Pureness cost $990 and weighs just 70 g.
 
-Sources differ on memory: 88 MB in the specification announcement, 2 GB in GSMArena’s database. None gives the battery capacity. Those fields are left blank.
+Memory is split in two: up to 88 MB of phone memory and up to 2 GB for media. Sony Ericsson’s document does not state the battery capacity, so that field is left blank.
 
-Sources: [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness), [GSMArena specifications](https://www.gsmarena.com/sony_ericsson_xperia_pureness-3015.php), [specification announcement](https://www.gsmarena.com/sony_ericsson_xperia_pureness_specs_revealed-news-1241.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_xperia_pureness-review-459.php), [price and concierge service](https://www.gsmarena.com/sony_ericsson_xperia_pureness_is_available_has_concierge_service-news-1326.php).
+Sources: [Sony Ericsson · Pureness white paper](https://www-support-downloads.sonymobile.com/x5/whitepaper_EN_x5_xperia_pureness.pdf), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness), [GSMArena specifications](https://www.gsmarena.com/sony_ericsson_xperia_pureness-3015.php), [specification announcement](https://www.gsmarena.com/sony_ericsson_xperia_pureness_specs_revealed-news-1241.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_xperia_pureness-review-459.php), [price and concierge service](https://www.gsmarena.com/sony_ericsson_xperia_pureness_is_available_has_concierge_service-news-1326.php).

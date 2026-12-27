@@ -9,6 +9,7 @@ display:
   sizeInches: 1.7
   resolution: "208 × 208"
   type: "TFT, 262K colours"
+storageMb: 8
 storageExpandable: "microSD, up to 2 GB (slot under the battery)"
 camera:
   rear: "2 MP"
@@ -43,6 +44,6 @@ Nokia announced the 5500 Sport on 10 May 2006. It paired a rugged body with Symb
 
 The battery cover is held by a small screw: GSMArena advised using a screwdriver or a coin rather than a fingernail. A Music Edition with different colours and accessories followed in October 2006.
 
-Sources disagree on internal memory (8 or about 10 MB), so that field is left blank.
+Memory follows Nokia’s developer page: up to 8 MB available to the user.
 
-Sources: [GSMArena · 5500 Sport](https://www.gsmarena.com/nokia_5500_sport-1557.php), [GSMArena review](https://www.gsmarena.com/nokia_5500_sport-review-112.php), [Mobile-review · 5500](https://mobile-review.com/review/nokia-5500-en.shtml), [Wikipedia · 5500 Sport](https://en.wikipedia.org/wiki/Nokia_5500_Sport).
+Sources: [Forum Nokia · 5500 Sport specifications](https://web.archive.org/web/20100627042433/http://www.forum.nokia.com:80/Devices/Device_specifications/5500_Sport/), [GSMArena · 5500 Sport](https://www.gsmarena.com/nokia_5500_sport-1557.php), [GSMArena review](https://www.gsmarena.com/nokia_5500_sport-review-112.php), [Mobile-review · 5500](https://mobile-review.com/review/nokia-5500-en.shtml), [Wikipedia · 5500 Sport](https://en.wikipedia.org/wiki/Nokia_5500_Sport).

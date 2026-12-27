@@ -143,4 +143,4 @@ Source pages: <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850
 
 ## Nokia 7650, Sony Ericsson Xperia Pureness and Xperia X10 mini pro
 
-Source pages: <https://www.mobilephonemuseum.com/phone-detail/nokia-7650> (six views), <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness> (three views), <https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro> (four views). Added 2026-12-22 as quality-90 WebP without resizing, cropping, retouching or AI. The file list is in [nokia-se-three-2026-12-22.json](nokia-se-three-2026-12-22.json).
+Source pages: <https://www.mobilephonemuseum.com/phone-detail/nokia-7650> (six views), <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness> (three views), <https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro> (side view; the other three were replaced with Commons photos on 2026-12-27). Added 2026-12-22 as quality-90 WebP without resizing, cropping, retouching or AI. The file list is in [nokia-se-three-2026-12-22.json](nokia-se-three-2026-12-22.json).

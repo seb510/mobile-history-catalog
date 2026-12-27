@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "note": "Photos: original museum size, WebP quality 90, no resizing, cropping, retouching or AI, used under the permission recorded in mobile-phone-museum-permission.md. Wikimedia answered HTTP 429, so Commons was not searched for these models. Videos checked via YouTube oEmbed (HTTP 200) on 2026-12-22.",
+  "note": "Photos: original museum size, WebP quality 90, no resizing, cropping, retouching or AI, used under the permission recorded in mobile-phone-museum-permission.md. Wikimedia answered HTTP 429, so Commons was not searched for these models. Videos checked via YouTube oEmbed (HTTP 200) on 2026-12-22. Update 2026-12-27: Commons was searched for all three. X10 mini pro now uses Commons photos except the side view; Nokia 7650 gained one, its other free photos show glare and wear; none were found for Pureness. Commons photos are fitted within 1440 px, WebP quality 90, without upscaling, cropping, retouching or AI.",
   "images": [
     {
       "slug": "nokia-7650",
@@ -58,27 +58,45 @@
     },
     {
       "slug": "sony-ericsson-xperia-x10-mini-pro",
-      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-keyboard.webp",
-      "source": "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro",
-      "credit": "Photo: Mobile Phone Museum"
-    },
-    {
-      "slug": "sony-ericsson-xperia-x10-mini-pro",
-      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-front.webp",
-      "source": "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro",
-      "credit": "Photo: Mobile Phone Museum"
-    },
-    {
-      "slug": "sony-ericsson-xperia-x10-mini-pro",
-      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-back.webp",
-      "source": "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro",
-      "credit": "Photo: Mobile Phone Museum"
-    },
-    {
-      "slug": "sony-ericsson-xperia-x10-mini-pro",
       "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-side.webp",
       "source": "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro",
       "credit": "Photo: Mobile Phone Museum"
+    },
+    {
+      "slug": "sony-ericsson-xperia-x10-mini-pro",
+      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/black-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Front_(Open).jpg",
+      "credit": "Photo: Beamish4, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+      "slug": "sony-ericsson-xperia-x10-mini-pro",
+      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/black-front.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Front_(Closed).jpg",
+      "credit": "Photo: Beamish4, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+      "slug": "sony-ericsson-xperia-x10-mini-pro",
+      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/black-back-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Back_(Open).jpg",
+      "credit": "Photo: Beamish4, CC BY 4.0, Wikimedia Commons"
+    },
+    {
+      "slug": "sony-ericsson-xperia-x10-mini-pro",
+      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/black-back.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Back_(Closed).jpg",
+      "credit": "Photo: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "slug": "sony-ericsson-xperia-x10-mini-pro",
+      "file": "public/images/phones/sony-ericsson-xperia-x10-mini-pro/battery.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_cover_removed-4354.jpg",
+      "credit": "Photo: Raimond Spekking, CC BY-SA 4.0, Wikimedia Commons"
+    },
+    {
+      "slug": "nokia-7650",
+      "file": "public/images/phones/nokia-7650/silver-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_7650_01.jpg",
+      "credit": "Photo: Miguel Durán, CC BY-SA 2.5, Wikimedia Commons"
     }
   ],
   "videos": [
@@ -100,15 +118,25 @@
   ],
   "omittedData": {
     "sony-ericsson-xperia-pureness": {
-      "battery.mah": "Not stated in the sources used",
-      "storageMb": "88 MB (specification announcement) vs 2 GB (GSMArena database)"
-    },
-    "sony-ericsson-xperia-x10-mini-pro": {
-      "battery.mah": "930 (GSMArena) vs 970 (Mobile-review)",
-      "storageMb": "128 MB (GSMArena) vs over 150 MB user-available (Mobile-review)"
+      "battery.mah": "Not stated in the Sony Ericsson white paper; databases give 1150, 1200 and other unsourced values"
     },
     "nokia-7650": {
       "prices": "EUR 600 at launch (museum), mentioned in the text only"
+    }
+  },
+  "resolvedData": {
+    "sony-ericsson-xperia-pureness": {
+      "checked": "2026-12-27",
+      "source": "https://www-support-downloads.sonymobile.com/x5/whitepaper_EN_x5_xperia_pureness.pdf",
+      "storageNote": "up to 88 MB phone memory + up to 2 GB media memory"
+    },
+    "sony-ericsson-xperia-x10-mini-pro": {
+      "checked": "2026-12-27",
+      "source": "https://powertool.manualsonline.com/manuals/mfg/sony_ericsson_mobile_communications/u20a.html?p=8",
+      "battery.mah": "970 (GSMArena: 930)",
+      "storageMb": "up to 128 MB",
+      "storageExpandable": "microSD up to 32 GB",
+      "colors": "Black, Red, Pearl White, Pink, Lime"
     }
   }
 }

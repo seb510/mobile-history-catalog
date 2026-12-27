@@ -167,17 +167,7 @@
     }
   ],
   "omittedData": {
-    "sony-ericsson-w850i": {
-      "battery.mah": "950 (GSMArena, Wikipedia) vs 900 (Mobile-review)",
-      "storageMb": "16 MB (GSMArena) vs 10 MB available to the user (Mobile-review)"
-    },
-    "nokia-5500-sport": {
-      "storageMb": "8 MB (GSMArena, Wikipedia) vs about 10 MB available to the user (Mobile-review) vs 64 MB (GSMArena preview)"
-    },
-    "prices": "No USD launch prices; the museum gives EUR 599 for N900 and EUR 450 for N9, mentioned in the text only",
-    "sony-ericsson-w890i": {
-      "storageMb": "32 MB (GSMArena), 28 MB (Wikipedia), 26 MB user-available (GSMArena review)"
-    }
+    "prices": "No USD launch prices; the museum gives EUR 599 for N900 and EUR 450 for N9, mentioned in the text only"
   },
   "resolvedData": {
     "sony-ericsson-w995": {
@@ -186,6 +176,24 @@
     "nokia-7370": {
       "battery.mah": "700, BL-4B: Nokia user guide, p. 94",
       "storageMb": "10 MB: GSMArena, Mobile-review and Phone Scoop"
+    },
+    "sony-ericsson-w850i": {
+      "checked": "2026-12-27",
+      "source": "https://archive.org/download/sony-ericsson-k800-white-paper_202503/sony-ericsson-w850-white-paper.pdf",
+      "battery.mah": "900, BST-33 (GSMArena and Wikipedia: 950)",
+      "storageMb": "up to 16 MB (Mobile-review: 10)",
+      "weightGrams": "118 (was 116)"
+    },
+    "sony-ericsson-w890i": {
+      "checked": "2026-12-27",
+      "source": "https://archive.org/download/sony-ericsson-k800-white-paper_202503/sony-ericsson-w890-white-paper_r2a.pdf",
+      "battery.mah": "950, BST-33",
+      "storageMb": "up to 32 MB (Wikipedia: 28, GSMArena review: 26)"
+    },
+    "nokia-5500-sport": {
+      "checked": "2026-12-27",
+      "source": "https://web.archive.org/web/20100627042433/http://www.forum.nokia.com:80/Devices/Device_specifications/5500_Sport/",
+      "storageMb": "Maximum User Storage 8 MB; 64 MB is SDRAM"
     }
   }
 }

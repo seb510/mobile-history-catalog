@@ -9,18 +9,20 @@ display:
   sizeInches: 2
   resolution: "240 × 320"
   type: "TFT, 262 тис. кольорів"
+storageMb: 16
 storageExpandable: "Memory Stick PRO Duo, до 4 ГБ"
 camera:
   rear: "2 Мп, світлодіод"
   front: "Є, для відеодзвінків"
 battery:
+  mah: 900
   type: "Li-Polymer (BST-33)"
   removable: true
 network: "GSM 900/1800/1900, UMTS 2100"
 connectivity: ["Bluetooth 2.0 (A2DP)","ІЧ-порт","USB (Fast Port)","FM-радіо з RDS"]
 os: "Власна платформа Sony Ericsson"
 dimensionsMm: "98 × 47 × 21"
-weightGrams: 116
+weightGrams: 118
 colors: ["Precious Black", "Golden White"]
 simType: "Mini-SIM"
 image: "/images/phones/sony-ericsson-w850i/museum-open.webp"
@@ -58,6 +60,6 @@ W850i показали у травні 2006 року, а у вересні ві�
 
 За словами GSMArena, телефон можна побачити у фільмі «Код да Вінчі», що вийшов у 2006 році. Там ним користуються для перегляду вебсторінок, а не для музики.
 
-Ємність батареї джерела називають різну (900 і 950 мА·год), як і обсяг пам’яті (10 і 16 МБ), тому ці поля не заповнено.
+Ємність батареї, пам’ять і вагу наведено за документом Sony Ericsson: 900 мА·год, до 16 МБ і 118 г. В оглядах трапляються й інші числа.
 
-Джерела: [GSMArena · W850](https://www.gsmarena.com/sony_ericsson_w850-1563.php), [огляд GSMArena](https://www.gsmarena.com/sony_ericsson_w850-review-114.php), [Mobile-review · W850i](https://mobile-review.com/review/sonyericsson-w850-en.shtml), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850i).
+Джерела: [Sony Ericsson · W850 white paper](https://archive.org/download/sony-ericsson-k800-white-paper_202503/sony-ericsson-w850-white-paper.pdf), [GSMArena · W850](https://www.gsmarena.com/sony_ericsson_w850-1563.php), [огляд GSMArena](https://www.gsmarena.com/sony_ericsson_w850-review-114.php), [Mobile-review · W850i](https://mobile-review.com/review/sonyericsson-w850-en.shtml), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850i).

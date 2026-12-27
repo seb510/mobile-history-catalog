@@ -9,6 +9,7 @@ display:
   sizeInches: 2
   resolution: "240 × 320"
   type: "TFT, 262 тис. кольорів"
+storageMb: 32
 storageExpandable: "Memory Stick Micro (M2), до 4 ГБ"
 camera:
   rear: "3,2 Мп, без автофокуса"
@@ -46,6 +47,6 @@ W890i анонсували в листопаді 2007 року, у продаж 
 - **Те, чого бракувало W880i.** З’явилися FM-радіо та HSDPA, а камера зросла до 3,2 Мп. Автофокуса й спалаху в неї немає.
 - **Музика за настроєм.** SensMe у плеєрі Walkman 3.0 сортувала пісні за темпом і настроєм. За даними виробника, які наводить GSMArena, батареї вистачало на 20 годин відтворення.
 
-Про матеріал корпуса джерела пишуть по-різному: Wikipedia згадує полірований алюміній, а GSMArena — пластикову задню панель із металевим покриттям. Обсяг пам’яті теж вказують різний (26, 28 і 32 МБ), тому поле не заповнено.
+Про матеріал корпуса джерела пишуть по-різному: Wikipedia згадує полірований алюміній, а GSMArena — пластикову задню панель із металевим покриттям. Пам’ять наведено за документом Sony Ericsson — до 32 МБ; скільки з них вільно, залежало від прошивки й записаних файлів.
 
-Джерела: [GSMArena · W890](https://www.gsmarena.com/sony_ericsson_w890-2172.php), [огляд GSMArena](https://www.gsmarena.com/sony_ericsson_w890-review-201.php), [Wikipedia · W890i](https://en.wikipedia.org/wiki/Sony_Ericsson_W890i), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w890i).
+Джерела: [Sony Ericsson · W890i white paper](https://archive.org/download/sony-ericsson-k800-white-paper_202503/sony-ericsson-w890-white-paper_r2a.pdf), [GSMArena · W890](https://www.gsmarena.com/sony_ericsson_w890-2172.php), [огляд GSMArena](https://www.gsmarena.com/sony_ericsson_w890-review-201.php), [Wikipedia · W890i](https://en.wikipedia.org/wiki/Sony_Ericsson_W890i), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w890i).

@@ -54,6 +54,11 @@ gallery:
     caption: "Усмішка біля камери: її видно, коли зняти кришку."
     imageCredit: "Фото: Mobile Phone Museum"
     imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/nokia-7650"
+  - image: "/images/phones/nokia-7650/silver-open.webp"
+    alt: "Інший екземпляр із висунутою клавіатурою. На екрані подряпини."
+    caption: "Інший екземпляр із висунутою клавіатурою. На екрані подряпини."
+    imageCredit: "Фото: Miguel Durán, CC BY-SA 2.5, Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Nokia_7650_01.jpg"
 ---
 
 Nokia показала 7650 у Барселоні 19 листопада 2001 року, а в продажу він з’явився 2002-го. Компанія називала його «телефоном для зображень»: зняти кадр і надіслати його MMS можна було з одного апарата.

@@ -11,11 +11,13 @@ display:
   type: "Capacitive TFT touchscreen, 65K colours"
 chipset: "Qualcomm MSM7227, 600 MHz"
 ramMb: 128
-storageExpandable: "microSDHC, 2 GB card included"
+storageMb: 128
+storageExpandable: "microSD, up to 32 GB; 2 GB card included"
 camera:
   rear: "5 MP, autofocus, LED flash"
   front: "None"
 battery:
+  mah: 970
   type: "Li-Polymer (BST-38)"
   removable: true
 network: "GSM 850/900/1800/1900, UMTS/HSPA 900/2100"
@@ -23,23 +25,33 @@ connectivity: ["Wi-Fi 802.11 b/g","Bluetooth 2.1 (A2DP)","GPS/A-GPS","microUSB 2
 os: "Android 1.6 (Donut), upgradable to 2.1 (Eclair)"
 dimensionsMm: "90 × 52 × 17"
 weightGrams: 120
-colors: ["Black","Red","Pink"]
+colors: ["Black","Red","White","Pink","Lime"]
 simType: "Mini-SIM"
-image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-keyboard.webp"
-imageCaption: "The X10 mini pro with its QWERTY keyboard out."
-imageCredit: "Photo: Mobile Phone Museum"
-imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro"
+image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/black-open.webp"
+imageCaption: "The X10 mini pro in hand, with its QWERTY keyboard out and the screen on."
+imageCredit: "Photo: Beamish4, CC BY 4.0, Wikimedia Commons"
+imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Front_(Open).jpg"
 gallery:
-  - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-front.webp"
-    alt: "The phone closed: a 2.55-inch screen and three keys."
-    caption: "The phone closed: a 2.55-inch screen and three keys."
-    imageCredit: "Photo: Mobile Phone Museum"
-    imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro"
-  - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-back.webp"
-    alt: "The back with its camera and flash."
-    caption: "The back with its camera and flash."
-    imageCredit: "Photo: Mobile Phone Museum"
-    imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro"
+  - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/black-front.webp"
+    alt: "The closed phone in hand, with icons in the four corners of the screen."
+    caption: "The closed phone in hand, with icons in the four corners of the screen."
+    imageCredit: "Photo: Beamish4, CC BY 4.0, Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Front_(Closed).jpg"
+  - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/black-back-open.webp"
+    alt: "The back of the open phone."
+    caption: "The back of the open phone."
+    imageCredit: "Photo: Beamish4, CC BY 4.0, Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Back_(Open).jpg"
+  - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/black-back.webp"
+    alt: "The back of the closed phone, with its camera and flash."
+    caption: "The back of the closed phone, with its camera and flash."
+    imageCredit: "Photo: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_Back_(Closed).jpg"
+  - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/battery.webp"
+    alt: "The replaceable BST-38 battery under the cover. This unit shows signs of use."
+    caption: "The replaceable BST-38 battery under the cover. This unit shows signs of use."
+    imageCredit: "Photo: Raimond Spekking, CC BY-SA 4.0, Wikimedia Commons"
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Xperia_X10_mini_pro_-_cover_removed-4354.jpg"
   - image: "/images/phones/sony-ericsson-xperia-x10-mini-pro/museum-side.webp"
     alt: "The side shows the line along which the body slides open."
     caption: "The side shows the line along which the body slides open."
@@ -55,6 +67,6 @@ The X10 mini pro was shown in February 2010 alongside the X10 mini and went on s
 
 The body is chunky, with a soft rubbery back and a snappy slider. Compare it with the [full-size X10](/en/compare/?a=sony-ericsson-xperia-x10&b=sony-ericsson-xperia-x10-mini-pro) from the same year.
 
-Sources differ on battery capacity (930 or 970 mAh) and internal memory (128 or over 150 MB), so those fields are left blank.
+Battery capacity and memory follow Sony Ericsson’s own document: 970 mAh and up to 128 MB. Some databases list 930 mAh.
 
-Sources: [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro), [GSMArena specifications](https://www.gsmarena.com/sony_ericsson_xperia_x10_mini_pro-3147.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_xperia_x10_mini_pro-review-491.php), [Mobile-review](https://mobile-review.com/review/sonyericsson-x10-mini-pro-en.shtml).
+Sources: [Sony Ericsson · X10 mini pro white paper](https://powertool.manualsonline.com/manuals/mfg/sony_ericsson_mobile_communications/u20a.html?p=8), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro), [GSMArena specifications](https://www.gsmarena.com/sony_ericsson_xperia_x10_mini_pro-3147.php), [GSMArena review](https://www.gsmarena.com/sony_ericsson_xperia_x10_mini_pro-review-491.php), [Mobile-review](https://mobile-review.com/review/sonyericsson-x10-mini-pro-en.shtml).

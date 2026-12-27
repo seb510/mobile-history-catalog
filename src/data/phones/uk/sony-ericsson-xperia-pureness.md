@@ -11,6 +11,7 @@ display:
   sizeInches: 1.8
   resolution: "240 × 320"
   type: "Прозорий монохромний"
+storageNote: "88 МБ + до 2 ГБ для медіа"
 storageExpandable: "Немає"
 camera:
   rear: "Немає"
@@ -50,6 +51,6 @@ Xperia Pureness вийшов у листопаді 2009 року і був Xperi
 
 Камери немає зовсім. Коштував Pureness 990 доларів. Важить він лише 70 г.
 
-Обсяг пам’яті вказують різний: 88 МБ в анонсі характеристик і 2 ГБ у базі GSMArena. Ємності батареї в джерелах немає. Тому ці поля не заповнено.
+Пам’ять поділена на дві частини: до 88 МБ телефонної і до 2 ГБ для медіа. Ємності батареї Sony Ericsson у своєму документі не вказала, тому поле не заповнено.
 
-Джерела: [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness), [GSMArena · характеристики](https://www.gsmarena.com/sony_ericsson_xperia_pureness-3015.php), [анонс характеристик](https://www.gsmarena.com/sony_ericsson_xperia_pureness_specs_revealed-news-1241.php), [огляд GSMArena](https://www.gsmarena.com/sony_ericsson_xperia_pureness-review-459.php), [ціна й консьєрж-служба](https://www.gsmarena.com/sony_ericsson_xperia_pureness_is_available_has_concierge_service-news-1326.php).
+Джерела: [Sony Ericsson · Pureness white paper](https://www-support-downloads.sonymobile.com/x5/whitepaper_EN_x5_xperia_pureness.pdf), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness), [GSMArena · характеристики](https://www.gsmarena.com/sony_ericsson_xperia_pureness-3015.php), [анонс характеристик](https://www.gsmarena.com/sony_ericsson_xperia_pureness_specs_revealed-news-1241.php), [огляд GSMArena](https://www.gsmarena.com/sony_ericsson_xperia_pureness-review-459.php), [ціна й консьєрж-служба](https://www.gsmarena.com/sony_ericsson_xperia_pureness_is_available_has_concierge_service-news-1326.php).
