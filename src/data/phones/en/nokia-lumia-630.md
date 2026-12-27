@@ -14,8 +14,14 @@ storageMb: 8192
 storageExpandable: microSD
 camera:
   rear: 5 MP
+  front: "None"
+connectivity:
+  - "Wi-Fi 802.11b/g/n"
+  - "Bluetooth 4.0"
+  - "micro-USB 2.0"
 battery:
   mah: 1830
+  type: "Li-Ion"
   removable: true
 network: GSM / HSPA
 simType: Micro-SIM
@@ -38,3 +44,5 @@ The Lumia 630 put Windows Phone 8.1 in a simpler body with a replaceable rear sh
 Action Center opened with a swipe from the top and grouped notifications with quick settings. That changed daily use more than the handset’s visual differences from earlier affordable Lumia models.
 
 [Microsoft Devices · Lumia 630 launch](https://news.microsoft.com/en-in/microsoft-devices-launches-lumia-630-the-first-device-on-windows-phone-8-1-in-india/).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_lumia_630-6232.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/lumia630/).

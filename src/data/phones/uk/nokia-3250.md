@@ -14,6 +14,7 @@ storageMb: 10
 storageExpandable: microSD, до 2 ГБ за специфікацією
 camera:
   rear: 2 МП, цифровий зум
+  front: "Немає"
 battery:
   mah: 1100
   type: BP-6M
@@ -63,3 +64,5 @@ Nokia представила 3250 26 вересня 2005 року як перш�
 3250 започаткував лінійку XpressMusic, до якої пізніше увійшла й представлена в цьому каталозі Nokia 5700. Поворотний твіст-механізм — окремий від розкладачок і слайдерів спосіб пристосувати кнопковий телефон під різні задачі, що відрізняло 3250 від класичних моноблоків того самого покоління.
 
 Джерела: [Nokia 3250 formally announced with XpressMusic brand, allaboutsymbian.com](https://www.allaboutsymbian.com/news/item/Nokia_3250_formally_announced_with_XpressMusic_brand.php), [Nokia 3250 — характеристики, GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [Nokia 3250, Wikipedia](https://en.wikipedia.org/wiki/Nokia_3250).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3250/).

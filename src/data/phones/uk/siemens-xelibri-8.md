@@ -2,9 +2,14 @@
 brand: Siemens
 model: Xelibri 8
 year: 2003
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 dateAdded: '2026-11-09'
 milestone: "Підвіска-телефон із голосовим керуванням і вбудованим FM/VHF-радіо"
 display:
+  resolution: "101 × 80 px"
   type: "Кольоровий, 4096 кольорів"
 weightGrams: 67
 connectivity:
@@ -39,3 +44,5 @@ Xelibri 8 завершував другу колекцію бренду як п�
 За зовнішністю ховалося більше, ніж у суто декоративного аксесуара: телефон підтримував голосове керування й мав вбудоване VHF-радіо для музики. Xelibri 8 випускали у виконаннях Diamond pink і Silver glam, поєднуючи комунікацію з ювелірним жестом.
 
 Джерело: [Mobile Phone Museum — Xelibri 8](https://www.mobilephonemuseum.com/phone-detail/xelibri-8).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_xelibri_8-554.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/xelibri8/).

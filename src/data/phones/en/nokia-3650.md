@@ -25,6 +25,7 @@ imageCredit: "Photo: nlitement · CC BY-SA 3.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia3650cutout.png
 camera:
   rear: VGA, stills and video
+  front: "None"
 storageExpandable: MMC; 16 MB in the standard sales package
 ---
 
@@ -33,3 +34,5 @@ The circular keypad makes the 3650 recognisable before it powers on. Series 60, 
 Announced in September 2002, it began shipping in 2003, the year used here. Nokia specifies 3.4 MB of user memory, rather than a rounded 4 MB.
 
 [Manufacturer document](https://www.globenewswire.com/news-release/2003/02/26/1846083/0/en/The-Nokia-3650-imaging-phone-is-now-shipping-globally.html) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-3650).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_3650-345.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3650/).

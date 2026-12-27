@@ -2,6 +2,15 @@
 brand: Nokia
 model: "7710"
 year: 2004
+camera:
+  rear: "1 MP (1152 × 864)"
+  front: "None"
+connectivity:
+  - "Bluetooth"
+  - "USB (Pop-Port)"
+battery:
+  mah: 1300
+  type: "Li-Po (BP-5L)"
 dateAdded: '2026-11-09'
 formFactor: candybar
 milestone: "Nokia’s first commercial touchscreen phone with a wide display"
@@ -36,3 +45,5 @@ The Nokia 7710 belongs to an early branch of touchscreen smartphones. Its 3.5-in
 It was the only commercial model to use Symbian’s Series 90 interface. The supplied 128 MB MMC card was separate media; up to 90 MB refers to available internal storage, not RAM or card capacity. Nokia’s external DVB-H Streamer SU-22 was used in trials, rather than sold as a standard consumer accessory.
 
 Source: [Mobile Phone Museum — Nokia 7710](https://www.mobilephonemuseum.com/phone-detail/nokia-7710).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/7710/), [GSMArena](https://www.gsmarena.com/nokia_7710-921.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7710/).

@@ -9,8 +9,11 @@ display:
   resolution: "128 × 128 px"
 camera:
   rear: "0.3 МП (VGA, 640 × 480)"
+  front: "Немає"
+storageExpandable: "MMC"
 battery:
   mah: 850
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band), GPRS/EDGE"
 connectivity: ["Bluetooth 1.1", "IrDA", "USB (Pop-Port)"]
@@ -45,3 +48,5 @@ Nokia анонсувала 6230 28 жовтня 2003 року, запланув�
 Джерело: [Nokia — анонс 6230, класичний дизайн і функції для мобільних професіоналів](https://www.globenewswire.com/news-release/2003/10/28/1846253/0/en/Nokia-6230-classic-design-and-advanced-functionality-for-mobile-professionals.html).
 
 [Порівняти Nokia 6230 і Siemens S65](/compare/?a=nokia-6230&b=siemens-s65).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6230-566.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6230/).

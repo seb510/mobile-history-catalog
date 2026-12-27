@@ -12,6 +12,7 @@ storageMb: 6
 storageExpandable: "microSD до 2 ГБ"
 camera:
   rear: "2 МП; відео до VGA (640 × 480)"
+  front: "Немає"
 battery:
   mah: 1100
   type: "BP-6M"
@@ -45,3 +46,5 @@ Nokia 6233 з’явилася у 2005 році як моноблок, у яко
 Джерела: [Mobile Phone Museum — Nokia 6233](https://mobilephonemuseum.com/phone-detail/nokia-6233) (анонс 2005 року, вага); [посібник Nokia 6233](https://archive.org/details/manualzilla-id-6044188); [характеристики GSMArena](https://www.gsmarena.com/nokia_6233-1387.php).
 
 [Порівняти Nokia 6233 і Nokia N70](/compare/?a=nokia-6233&b=nokia-n70).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6233-1387.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6233/).

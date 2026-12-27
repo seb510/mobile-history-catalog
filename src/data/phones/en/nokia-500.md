@@ -15,6 +15,7 @@ storageMb: 2048
 storageExpandable: microSD up to 32 GB
 camera:
   rear: 5 MP, full focus, no flash
+  front: "None"
 battery:
   mah: 1100
   type: BL-4U
@@ -36,3 +37,5 @@ In 2011, the Nokia 500 brought touchscreen smartphone features to a more afforda
 The 5-megapixel fixed-focus camera had no flash. Music, photos and other files could be kept in internal storage or expanded with a microSD card; the removable BL-4U battery could be swapped without a service visit.
 
 Sources: [Nokia — Nokia 500 announcement](https://blogs.windows.com/devices/2011/08/01/launch-the-nokia-500-fast-light-and-multicoloured/); [All About Symbian — specifications and quick look](https://allaboutsymbian.com/reviews/item/14184_Nokia_500_quick_look_video.php).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_500-4085.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/500/).

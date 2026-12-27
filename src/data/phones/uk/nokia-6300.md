@@ -11,10 +11,12 @@ display:
   type: TFT
 camera:
   rear: 2 Мп
+  front: "Немає"
 storageMb: 9
 storageExpandable: microSD, до 2 ГБ
 battery:
   mah: 860
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900; окремо існували регіональні версії
 connectivity:
@@ -42,3 +44,5 @@ Nokia 6300 поєднала знайому клавіатуру-моноблок
 Екран QVGA, камера на 2 Мп і карта microSD робили 6300 універсальним апаратом на щодень. Модель анонсували наприкінці 2006-го, а до каталогу вона увійшла як телефон 2007 року.
 
 [Технічна сторінка Nokia Developer](https://web.archive.org/web/20080223003807/http://www.forum.nokia.com/devices/6300) · [Історія моделі](https://en.wikipedia.org/wiki/Nokia_6300).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6300-1800.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6300/).

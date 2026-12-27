@@ -55,7 +55,11 @@ html[data-design="modern"] :is(.home-cover, .generation-feature, .phone-masthead
     linear-gradient(var(--bp-grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--bp-grid) 1px, transparent 1px);
   background-size: 32px 32px;
+  /* Ціла кількість клітинок: остання лінія не лягає впритул до рамки аркуша. */
+  background-repeat: round;
 }
+/* Поверх сітки лінії не малюємо: дані лежать на суцільних плитках, кнопки з контуром непрозорі. */
+html[data-design="modern"] :is(.home-cover, .phone-masthead, .page-stamp) :is(.secondary-cta, .favorite-toggle:not([aria-pressed="true"])) { background-color: var(--bp-950); }
 
 /* Кутові мітки креслення: вісім смужок по кутах, без псевдоелементів. */
 html[data-design="modern"] {
@@ -193,7 +197,7 @@ html[data-design="modern"] .home-cover h1 {
   letter-spacing: -.045em;
   text-wrap: balance;
 }
-html[data-design="modern"] .home-cover-intro > .editorial-kicker { margin: 0; padding-bottom: .75rem; border-bottom: 1px solid var(--line); color: var(--bp-accent); }
+html[data-design="modern"] .home-cover-intro > .editorial-kicker { margin: 0; color: var(--bp-accent); }
 html[data-design="modern"] .home-cover-intro > .editorial-kicker > span { background: var(--bp-accent); }
 html[data-design="modern"] .home-cover-intro > p:not(.editorial-kicker) { margin: 0; max-width: 36rem; color: var(--bp-300); }
 html[data-design="modern"] .home-cover-actions { margin: 0; }
@@ -204,7 +208,7 @@ html[data-design="modern"] .home-cover-stats {
   margin: 0;
   padding: 0;
   border: 1px solid var(--frame);
-  background: #0000001f;
+  background: var(--bp-900);
 }
 html[data-design="modern"] .home-cover-stats > :is(div, a) { padding: .75rem 1rem; }
 html[data-design="modern"] .home-cover-stats p:first-child { color: #fff; font-size: 2rem; font-weight: 500; font-family: var(--font-data); letter-spacing: -.04em; }
@@ -470,6 +474,11 @@ html[data-design="modern"] .recent-phone p { font-size: .9375rem; }
 html[data-design="modern"] .update-phone { padding: 1rem; gap: 1rem; }
 html[data-design="modern"] .update-phone > div:first-child { width: 6rem; height: 7.5rem; }
 html[data-design="modern"] .update-phone h3 { font-size: 1.25rem; }
+@media (max-width: 479.98px) {
+  html[data-design="modern"] .update-entry > div > div { min-width: 0; }
+  html[data-design="modern"] .update-phone > div:first-child { width: 4.5rem; height: 5.625rem; }
+  html[data-design="modern"] .update-phone h3 { overflow-wrap: anywhere; }
+}
 html[data-design="modern"] .compare-slots .compare-slot-image { width: 9rem; height: 11rem; }
 @media (max-width: 639.98px) { html[data-design="modern"] .compare-slots .compare-slot-image { width: 100%; height: 8rem; } }
 
@@ -688,6 +697,10 @@ html[data-design="modern"] :is(.timeline-design-options, .collection-picker .own
 
 /* ═══ Кабінет: період — синя смуга, як рік у каталозі ═══ */
 html[data-design="modern"] .ownership-item .ownership-heading { border-color: var(--bp-950); background: var(--bp-950); }
+
+/* Лічильники кабінету — суцільні плитки без ліній, як факти на сторінках брендів. */
+html[data-design="modern"] .favorites-overview .favorites-stats { gap: .5rem; padding: 0; border: 0; }
+html[data-design="modern"] .favorites-overview .favorites-stats > div { padding: .75rem 1rem; border: 0; background: var(--bp-900); }
 
 /* Шапка кабінету: панель акаунта — картка на всю висоту, кнопка завжди внизу, на рівні «Додати телефон». */
 html[data-design="modern"] .favorites-overview.favorites-overview { background-color: var(--bp-950); }

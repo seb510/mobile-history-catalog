@@ -2,6 +2,13 @@
 brand: Siemens
 model: "S10"
 year: 1997
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
+battery:
+  mah: 1800
+  type: "Li-Ion"
 dateAdded: "2026-11-15"
 formFactor: candybar
 display:
@@ -20,3 +27,5 @@ Siemens анонсувала S10 у березні 1997 року. На дисп�
 Окрема бічна кнопка запускала запис голосової нотатки до 20 секунд. Зовнішня антена й цифрова клавіатура зберігали знайомий вигляд GSM-телефона кінця 1990-х.
 
 [Mobile Phone Museum · Siemens S10](https://www.mobilephonemuseum.com/phone-detail/siemens-s10) · [Schwaben Tech Park · Siemens S10](https://vm.schwaben-tech-park.de/siemens/siemens-mobiltelefon-s10s)
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_s10-86.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/s10/).

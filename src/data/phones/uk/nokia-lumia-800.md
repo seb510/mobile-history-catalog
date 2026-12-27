@@ -13,8 +13,15 @@ ramMb: 512
 storageMb: 16384
 camera:
   rear: 8 MP · Carl Zeiss
+  front: "Немає"
+storageExpandable: "Немає"
+connectivity:
+  - "Wi-Fi 802.11b/g/n"
+  - "Bluetooth 2.1 + EDR"
+  - "micro-USB 2.0"
 battery:
   mah: 1450
+  type: "Li-Ion"
   removable: false
 network: GSM / HSPA
 simType: Micro-SIM
@@ -37,3 +44,5 @@ Lumia 800 перенесла впізнаваний силует Nokia N9 у н�
 На старті телефон працював із Windows Phone 7.5 Mango. Людей і розмови збирали в People Hub, а Nokia доповнила систему голосовою навігацією Nokia Drive.
 
 [Nokia · Lumia 800 announcement](https://blogs.windows.com/devices/2011/10/26/nokia-lumia-800-light-fantastic/).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_lumia_800-4240.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/lumia800/).

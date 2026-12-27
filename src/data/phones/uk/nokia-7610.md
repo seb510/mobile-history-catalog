@@ -14,8 +14,10 @@ storageMb: 8
 storageExpandable: RS-MMC, 64 МБ картка в комплекті
 camera:
   rear: 1 МП (1152 × 864)
+  front: "Немає"
 battery:
   mah: 900
+  type: "Li-Ion (BL-5C)"
   removable: true
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
@@ -49,3 +51,5 @@ Movie Director додавав до кліпів музику, текст і еф
 Nokia планувала вихід у другому кварталі 2004 року приблизно за €500. Цю оцінку з анонсу не перетворюємо на універсальну доларову ціну. У порівнянні з Siemens S65 модель показує спільний для епохи перехід до мегапіксельних фото, але з іншим акцентом — на смартфонних програмах і виразному дизайні.
 
 Джерело: [Nokia — Sharpen and smarten your image, анонс 7610](https://www.globenewswire.com/news-release/2004/03/17/1846830/0/en/sharpen-and-smarten-your-image-with-the-new-nokia-megapixel-phone.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_7610-703.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7610/).

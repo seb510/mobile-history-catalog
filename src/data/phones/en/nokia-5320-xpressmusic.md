@@ -12,6 +12,9 @@ camera:
   rear: "2 MP, LED flash"
   front: "VGA for video calls"
 storageExpandable: "microSD, up to 8 GB"
+storageMb: 140
+ramMb: 128
+chipset: "ARM11, 369 MHz"
 battery:
   mah: 890
   type: "Li-Ion, BL-5B"
@@ -48,3 +51,5 @@ Nokia announced the 5320 XpressMusic on 22 April 2008 alongside the 5220. It is 
 Nokia priced the 5320 at about 220 euros before taxes and subsidies, and sales began in the third quarter of 2008. The 5630 and 5730 XpressMusic followed it in the range.
 
 Sources: [GSMArena on the 5320 and 5220 announcement](https://www.gsmarena.com/nokia_announces_xpressmusic_5320_and_5220-news-488.php), [Engadget on the announcement, 22.04.2008](https://www.engadget.com/2008/04/22/nokia-outs-hsdpa-5320-and-5220-xpressmusic-candybars-wake-us-wh/), [archived Nokia Europe page](https://web.archive.org/web/20081219043416/http://europe.nokia.com/A4995458).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5320_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5320_xpressmusic-2348.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5320/).

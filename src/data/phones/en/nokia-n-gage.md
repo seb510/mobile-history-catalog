@@ -12,8 +12,12 @@ display:
 chipset: ARM920T, 104 MHz
 storageMb: 3
 storageExpandable: MMC
+camera:
+  rear: "None"
+  front: "None"
 battery:
   mah: 850
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
@@ -46,3 +50,5 @@ The 2003 N-Gage attempted to combine mobile communication and dedicated games. N
 The N-Gage remains an early experiment in mobile gaming platforms before modern smartphone app stores. This page covers the original 2003 device; the later N-Gage QD and software service sharing the name are separate stages.
 
 Source: [Nokia — N-Gage Tour and global launch date, 21 July 2003](https://www.globenewswire.com/news-release/2003/07/21/1846957/0/en/nokia-n-gage-tm-tour-announced.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_n_gage-390.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/ngage/).

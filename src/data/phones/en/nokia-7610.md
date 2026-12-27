@@ -14,8 +14,10 @@ storageMb: 8
 storageExpandable: RS-MMC, 64 MB card included
 camera:
   rear: 1 MP (1152 × 864)
+  front: "None"
 battery:
   mah: 900
+  type: "Li-Ion (BL-5C)"
   removable: true
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
@@ -48,3 +50,5 @@ On 17 March 2004 at CeBIT, Nokia introduced the 7610 as its first megapixel came
 Nokia planned a second-quarter 2004 release at approximately €500. That announcement estimate is not a universal dollar price. Compared with the Siemens S65, it represents the same move towards megapixel photography with a different emphasis: smartphone applications and expressive design.
 
 Source: [Nokia — Sharpen and smarten your image, 7610 announcement](https://www.globenewswire.com/news-release/2004/03/17/1846830/0/en/sharpen-and-smarten-your-image-with-the-new-nokia-megapixel-phone.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_7610-703.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7610/).

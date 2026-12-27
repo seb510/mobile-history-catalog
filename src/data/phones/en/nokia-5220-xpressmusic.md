@@ -10,10 +10,13 @@ display:
   type: "TFT, 256K colours"
 camera:
   rear: "2 MP"
+  front: "None"
 storageMb: 30
 storageExpandable: "microSD, up to 8 GB (512 MB in the box)"
+ramMb: 32
 battery:
   mah: 1020
+  type: "Li-Ion"
 network: "GSM 850/900/1800/1900 (depending on version), EDGE"
 connectivity:
   - "Bluetooth"
@@ -47,3 +50,5 @@ Nokia unveiled the 5220 XpressMusic on 22 April 2008, alongside the 5320 smartph
 The 2 MP camera and QVGA screen were standard for low-cost Nokias of 2008. Later, the 5130 carried on the affordable XpressMusic line.
 
 Sources: [GSMArena on the 5320 and 5220 announcement](https://www.gsmarena.com/nokia_announces_xpressmusic_5320_and_5220-news-488.php), [The Register on the announcement, 22.04.2008](https://www.theregister.co.uk/2008/04/22/nokia_xpress_music_5320_5220/), [archived Nokia Europe page](https://web.archive.org/web/20080911191454/http://europe.nokia.com/A4995453).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5220_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5220_xpressmusic-2349.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5220/).

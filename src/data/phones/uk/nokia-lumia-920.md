@@ -14,8 +14,14 @@ storageMb: 32768
 camera:
   rear: 8.7 MP · PureView · OIS
   front: 1.2 MP
+storageExpandable: "Немає"
+connectivity:
+  - "Wi-Fi 802.11a/b/g/n"
+  - "Bluetooth"
+  - "micro-USB 2.0"
 battery:
   mah: 2000
+  type: "Li-Ion"
   removable: false
 network: GSM / HSPA / LTE
 simType: Micro-SIM
@@ -40,3 +46,5 @@ Lumia 920 зберегла кольоровий корпус ранніх Lumia 
 Камера PureView з оптичною стабілізацією допомагала знімати в слабкому світлі. Бездротова зарядка Qi дозволяла залишати телефон на підставці без підключення кабелю до корпуса.
 
 [Nokia · Lumia 920 datasheet](https://fs.siteor.com/gsmonline/article_attachments/attachments/37087/original/lumia_920_datasheet_final.pdf?1353379755=).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_lumia_920-4967.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/lumia920/).

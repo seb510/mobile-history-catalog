@@ -11,6 +11,8 @@ display:
 storageMb: 10
 camera:
   rear: "VGA · video"
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 1000
   type: Li-Ion
@@ -45,3 +47,5 @@ A swivel cover protected the rear VGA camera: closed, it shielded the lens from 
 
 Sources · [Mobile Phone Museum — ME75](https://www.mobilephonemuseum.com/phone-detail/me-75) · [GSMArena — Siemens ME75](https://www.gsmarena.com/siemens_me75-1324.php).
 Exact RAM and Bluetooth support aren't confirmed by any source — the spec table lists only verified fields.
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_me75-1324.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/me75/).

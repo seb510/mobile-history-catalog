@@ -6,6 +6,10 @@ dateAdded: "2026-11-15"
 formFactor: candybar
 display:
   type: "Monochrome LCD"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   removable: true
 network: "GSM 900"
@@ -22,3 +26,5 @@ Nokia представила 6110 у грудні 1997 року, а серійн
 На 6110 Nokia вперше встановила Snake. Через вбудований інфрачервоний порт двоє могли грати на окремих телефонах, якщо спрямувати їхні порти один на одного.
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Nokia 6110 User’s Guide](https://altehandys.de/downloads/man-no-6110.pdf) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-6110)
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6110-8.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6110/).

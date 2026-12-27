@@ -21,6 +21,7 @@ dimensionsMm: "109.8 × 45 × 11 mm"
 weightGrams: 116
 camera:
   rear: "5 MP, autofocus, LED flash"
+  front: "None"
 storageExpandable: "microSD up to 8 GB"
 image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nokia_6700_classic_%28Chrome%29_-_Front.jpg/500px-Nokia_6700_classic_%28Chrome%29_-_Front.jpg"
 imageCredit: "Beamish4, CC BY-SA 4.0, Wikimedia Commons"
@@ -44,3 +45,5 @@ In 2009, Nokia introduced the 6700 classic as a successor to the 6300. Its stain
 Series 40 kept calls and messages familiar. With 3G and A-GPS, Nokia Maps made downloading maps and finding your way possible on a conventional keypad phone.
 
 Sources · [Nokia · 6700 classic data sheet](https://media.corporate-ir.net/media_files/irol/10/107224/data_sheets/6700datasheet.pdf) · [Nokia · launch announcement](https://www.globenewswire.com/news-release/2009/01/29/1859090/0/en/new-arrivals-in-the-world-s-most-successful-mobile-phone-range.html) · [Nokia · RM-470 service manual](https://manuals.plus/m/8268ff16f3e80bc36efb133394a990cc8145eb0d286391fe9c49cd1a353e4992).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6700_classic-2659.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6700classic/).

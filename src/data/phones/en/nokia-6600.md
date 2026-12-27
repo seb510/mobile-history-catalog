@@ -14,6 +14,7 @@ storageMb: 6
 storageExpandable: MMC, 32 MB card included
 camera:
   rear: 0.3 MP (VGA, 640 × 480), digital zoom
+  front: "None"
 battery:
   mah: 850
   type: Li-ion, BL-5C
@@ -49,3 +50,5 @@ Its openness also belongs to the history of mobile security. F-Secure describes 
 The original launch battery was the 850 mAh BL-5C; later batteries carrying the same name could have a different capacity.
 
 Sources: [Nokia — 3GSM update, 23 February 2004](https://www.globenewswire.com/fr/news-release/2004/02/23/1846653/0/en/Nokia-at-the-3GSM-World-Congress-in-Cannes-2004-Multimedia-Enterprise-and-3G-key-drivers-in-the-expanding-Mobility-era.html), [F-Secure — Cabir](https://www.f-secure.com/v-descs/commwarrior-b), [Nokia 6600 service documentation, NHL-10, 30 October 2003](https://www.mobilgyujtemeny.hu/letolt/Service%20manual/Nokia/nokia_6600_servicemanual_en.pdf).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6600-454.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6600/).

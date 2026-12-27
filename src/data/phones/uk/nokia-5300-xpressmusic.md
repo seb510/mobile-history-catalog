@@ -11,9 +11,12 @@ display:
   type: TFT
 camera:
   rear: 1,3 Мп
+  front: "Немає"
 storageExpandable: microSD, до 2 ГБ
+storageMb: 7
 battery:
   mah: 820
+  type: "Li-Ion"
   removable: true
 network: GSM 850/900/1800/1900, залежно від версії
 connectivity:
@@ -54,3 +57,5 @@ Nokia анонсувала 5300 XpressMusic 26 вересня 2006 року ра
 Через білі вставки з кольоровими акцентами 5300 легко впізнати. Модель варто відрізняти від Nokia 5200: силует схожий, але 5200 простіша й не входила до XpressMusic. У США телефон продавав T-Mobile з 1 березня 2007 року.
 
 Джерела: [Mobile Gazette — анонс 5300 і 5200](https://www.mobilegazette.com/nokia-5300-5200-06x09x27.htm), [архівна сторінка Nokia Asia](https://web.archive.org/web/20061211120649/http://www.nokia-asia.com/nokia/0,,96559,00.html), [Вікіпедія — Nokia 5300](https://en.wikipedia.org/wiki/Nokia_5300).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5300_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5300-1718.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5300/).

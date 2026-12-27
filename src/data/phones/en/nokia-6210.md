@@ -5,6 +5,7 @@ year: 2000
 formFactor: candybar
 milestone: "A business phone with WAP and faster HSCSD data"
 display:
+  resolution: "96 × 60 px"
   type: "Monochrome graphical LCD"
 network: "GSM 900/1800 (dual-band)"
 connectivity:
@@ -12,6 +13,12 @@ connectivity:
   - "HSCSD up to 43.2 kbps"
   - "IrDA"
 os: "Nokia proprietary platform"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
+battery:
+  type: "Li-Ion"
 image: https://upload.wikimedia.org/wikipedia/commons/6/64/Nokia_6210.jpg
 imageCredit: "Photo: Timak, public domain, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_6210.jpg
@@ -26,3 +33,5 @@ Alongside the mass-market Nokia 3310, the 6210 represents another side of 2000: 
 Sources: [Nokia — 6210 specifications, manufacturer archive](https://web.archive.org/web/20010331041118/http://www.nokia.com/phones/6210/specifications.html), [Mobile Phone Museum — Nokia 6210](https://www.mobilephonemuseum.com/phone-detail/nokia-6210), [Nokia 6210 on Wikimedia Commons — public domain](https://commons.wikimedia.org/wiki/File:Nokia_6210.jpg).
 
 [Compare Nokia 6210 and Nokia 7110](/en/compare/?a=nokia-6210&b=nokia-7110).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6210-12.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6210/).

@@ -3,6 +3,12 @@ brand: Nokia
 model: "5510"
 year: 2001
 formFactor: candybar
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
+battery:
+  type: "Li-Ion"
 dateAdded: "2026-11-08"
 milestone: A landscape keyboard and music wrapped around a tiny screen
 display:
@@ -25,3 +31,5 @@ The 5510 puts keys on both sides of its screen for two-handed messaging. Nokia p
 Its 64 MB music store relied on Nokia Audio Manager for transferring tracks. This is a pre-Walkman music phone rather than a pocket computer.
 
 [Manufacturer document](https://www.globenewswire.com/news-release/2001/10/11/1845156/0/en/Nokia-introduces-a-new-entertainment-category-for-mobile-phones.html) · [Mobile Phone Museum](https://mobilephonemuseum.com/phone-detail/nokia-5510).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_5510-284.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5510/).

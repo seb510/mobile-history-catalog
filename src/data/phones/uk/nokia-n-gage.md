@@ -12,8 +12,12 @@ display:
 chipset: "ARM920T, 104 МГц"
 storageMb: 3
 storageExpandable: "MMC"
+camera:
+  rear: "Немає"
+  front: "Немає"
 battery:
   mah: 850
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["Bluetooth", "HSCSD", "GPRS"]
@@ -44,3 +48,5 @@ Bluetooth дозволяв грати з людьми поруч, а GPRS від
 N-Gage важливий як ранній експеримент із мобільною ігровою платформою до магазинів застосунків на сучасних смартфонах. У цій сторінці йдеться про початковий пристрій 2003 року; пізніший N-Gage QD та програмний сервіс із такою самою назвою — окремі етапи.
 
 Джерело: [Nokia — N-Gage Tour і дата глобального запуску, 21 липня 2003](https://www.globenewswire.com/news-release/2003/07/21/1846957/0/en/nokia-n-gage-tm-tour-announced.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_n_gage-390.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/ngage/).

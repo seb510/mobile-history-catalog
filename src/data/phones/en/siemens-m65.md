@@ -10,8 +10,12 @@ display:
   resolution: "132 × 176 px"
 camera:
   rear: "VGA (640 × 480), video recording"
+  front: "None"
+storageExpandable: "None"
+storageMb: 11
 battery:
   mah: 750
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["IrDA"]
@@ -44,3 +48,5 @@ Protective styling does not mean unlimited resistance to water, impact or dust. 
 Compared with the ME45, the M65 shows how this branch of Siemens developed: a practical enclosure gained color imagery, photography and new ways to exchange content. Unlike the business-focused S65, the M65 put more emphasis on its body and on use away from the office.
 
 Source: [original Siemens M65 manual — construction, assembly and features](https://www.manualslib.com/manual/152428/Siemens-M65.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_m65-701.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/m65/).

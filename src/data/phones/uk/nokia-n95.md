@@ -18,6 +18,7 @@ camera:
   front: "CIF-камера для відеодзвінків"
 battery:
   mah: 950
+  type: "Li-Ion"
   removable: true
 network: "GSM 850/900/1800/1900 (quad-band) + UMTS/HSDPA"
 connectivity: ["Wi-Fi 802.11b/g", "Bluetooth 2.0", "GPS (A-GPS)", "USB", "FM-радіо"]
@@ -81,3 +82,5 @@ Nokia оголосила початок поставок N95 8GB 15 жовтня
 Це характеристики міжнародної версії 2007 року; американську модифікацію Nokia представила окремо у 2008-му. До 100 МБ пам’яті для програм і персональних даних, які Nokia зазначала додатково, не слід плутати з RAM. У «Технічному портреті» нижче спільні характеристики наведено один раз, а відмінності версії 8GB позначено поруч із початковими значеннями N95.
 
 Джерела для N95 8GB: [Nokia — початок поставок](https://www.globenewswire.com/news-release/2007/10/15/1848830/0/en/Ship-Me-says-the-Nokia-N95-8GB.html), [Nokia — архівна специфікація](https://web.archive.org/web/20071016071744/http://www.nseries.com/nseries/v3/media/sections/products/tech_specs/en-R1/tech_specs_n95_8gb_en_R1.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_n95-1716.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n95/).

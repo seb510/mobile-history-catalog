@@ -21,6 +21,8 @@ connectivity:
   - "GPS (A-GPS)"
   - "Bluetooth 2.0"
   - "USB (mini-USB)"
+storageMb: 40
+chipset: "ARM11, 369 MHz"
 battery:
   removable: true
 dateAdded: "2026-12-13"
@@ -44,3 +46,5 @@ Nokia unveiled the 6110 Navigator on 12 February 2007 at 3GSM in Barcelona. Afte
 The phone went on sale in summer 2007. The 6210 Navigator succeeded it.
 
 Sources: [Nokia — 3GSM 2007 announcement (ecoustics)](https://www.ecoustics.com/products/nokia-6110-navigator-mobile-phone/), [Engadget, 12 February 2007](https://www.engadget.com/2007/02/12/nokias-6110-quad-band-hsdpa-gps-navigator/), [All About Symbian — 6110 Navigator review](https://allaboutsymbian.com/reviews/item/Nokia_6110_Navigator_Review.php).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6110_Navigator/), [GSMArena](https://www.gsmarena.com/nokia_6110_navigator-1861.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6110navigator/).

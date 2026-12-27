@@ -25,6 +25,7 @@ imageCredit: "Фото: nlitement · CC BY-SA 3.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia3650cutout.png
 camera:
   rear: VGA, фото й відео
+  front: "Немає"
 storageExpandable: MMC; 16 МБ у стандартному комплекті
 ---
 
@@ -33,3 +34,5 @@ storageExpandable: MMC; 16 МБ у стандартному комплекті
 Модель анонсували у вересні 2002-го; у каталозі вказаний 2003 рік початку продажів. Підтверджена користувацька пам’ять — 3,4 МБ, а не округлені 4 МБ.
 
 [Джерело виробника](https://www.globenewswire.com/news-release/2003/02/26/1846083/0/en/The-Nokia-3650-imaging-phone-is-now-shipping-globally.html) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-3650).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_3650-345.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3650/).

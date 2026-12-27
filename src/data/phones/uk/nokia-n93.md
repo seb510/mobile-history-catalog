@@ -3,6 +3,11 @@ brand: Nokia
 model: N93
 year: 2006
 formFactor: swivel
+ramMb: 64
+chipset: "ARM11, 332 МГц"
+battery:
+  mah: 1100
+  type: "Li-Po"
 dateAdded: "2026-11-08"
 milestone: Поворотний екран і хват кишенькової відеокамери
 display:
@@ -21,6 +26,7 @@ imageCredit: "Фото: affemitwaffe · CC BY-SA 3.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_n93-1.jpg
 camera:
   rear: 3,2 МП, Carl Zeiss, автофокус, 3× оптичний зум; VGA-відео 30 кадр/с
+  front: "CIF для відеодзвінків"
 storageExpandable: miniSD, до 2 ГБ
 weightGrams: 180
 specVariant:
@@ -57,3 +63,5 @@ Nokia представила N93i 8 січня 2007 року. Дзеркальн
 Фото N93i є в галереї; відмінності позначено в спільному «Технічному портреті». Відео на цій сторінці показує оригінальну N93.
 
 Джерела: [Nokia — N93i](https://www.globenewswire.com/news-release/2007/01/08/1848247/0/en/unleash-your-story-in-video-with-the-nokia-n93i.html), [Mobile Phone Museum — N93i](https://www.mobilephonemuseum.com/phone-detail/n93i).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N93/), [GSMArena](https://www.gsmarena.com/nokia_n93-1551.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n93/).

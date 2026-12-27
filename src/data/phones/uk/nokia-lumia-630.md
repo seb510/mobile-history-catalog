@@ -14,8 +14,14 @@ storageMb: 8192
 storageExpandable: microSD
 camera:
   rear: 5 MP
+  front: "Немає"
+connectivity:
+  - "Wi-Fi 802.11b/g/n"
+  - "Bluetooth 4.0"
+  - "micro-USB 2.0"
 battery:
   mah: 1830
+  type: "Li-Ion"
   removable: true
 network: GSM / HSPA
 simType: Micro-SIM
@@ -38,3 +44,5 @@ Lumia 630 показала Windows Phone 8.1 у простішому корпу�
 Центр дій відкривався свайпом згори й збирав сповіщення та швидкі налаштування. Це змінило щоденне користування помітніше, ніж зовнішні відмінності від попередніх доступних Lumia.
 
 [Microsoft Devices · Lumia 630 launch](https://news.microsoft.com/en-in/microsoft-devices-launches-lumia-630-the-first-device-on-windows-phone-8-1-in-india/).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_lumia_630-6232.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/lumia630/).

@@ -14,6 +14,8 @@ camera:
   front: "0.3 MP for video calls"
 ramMb: 128
 storageExpandable: "microSD, up to 16 GB (4 GB in the box)"
+storageMb: 60
+chipset: "ARM11, 600 MHz"
 battery:
   mah: 860
   type: "Li-Ion, BL-4CT"
@@ -48,3 +50,5 @@ Nokia announced the 5630 XpressMusic on 10 February 2009, just before Mobile Wor
 Nokia priced the 5630 at about 200 euros before taxes and subsidies. The same year the 5730 with its slide-out QWERTY joined the range, and Nokia's music smartphones later moved to the touchscreen X6 and C5.
 
 Sources: [GSMArena on the 5630 announcement, 10.02.2009](https://www.gsmarena.com/slim_3_megapixel_nokia_5630_xpressmusic_gets_flirty_with_ngage-news-785.php), [All About Symbian on the announcement and price](https://allaboutsymbian.com/news/item/8925_Nokia_5630_XpressMusic-thin_an.php), [archived Nokia Forum specifications](https://web.archive.org/web/20090831121224/http://www.forum.nokia.com/devices/5630_XpressMusic).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5630_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5630_xpressmusic-2670.php).

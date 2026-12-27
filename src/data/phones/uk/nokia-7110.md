@@ -5,10 +5,17 @@ year: 1999
 formFactor: slider
 milestone: "WAP-медіателефон із NaviRoller та прогнозованим введенням тексту"
 display:
+  resolution: "96 × 65 px"
   type: "монохромний графічний LCD"
 network: "GSM 900/1800 (dual-band)"
 weightGrams: 141
 os: "власна платформа Nokia"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
+connectivity:
+  - "IrDA"
 image: https://upload.wikimedia.org/wikipedia/commons/8/85/Nokia_7110_open.png
 imageCredit: "Фото: Falense; обробка: Opspin, CC BY-SA 3.0, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png
@@ -23,3 +30,5 @@ imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png
 Джерела: [Nokia — анонс 7110 на GSM World Congress, лютий 1999](https://web.archive.org/web/20010827093408/http://press.nokia.com/PR/199902/777256_5.html), [Nokia 7110 на Wikimedia Commons — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png).
 
 [Порівняти Nokia 7110 і Nokia 6210](/compare/?a=nokia-7110&b=nokia-6210).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_7110-15.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7110/).

@@ -11,6 +11,8 @@ display:
 storageMb: 10
 camera:
   rear: VGA (640 × 480), відео; зовнішній спалах як аксесуар
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 750
   type: Li-ion
@@ -60,3 +62,5 @@ imageCaption: "CX65 на фото 2005 року: сріблясті клавіш
 [Далі цією лінією: CX75](/phones/siemens-cx75/) · [Порівняти](/compare/?a=siemens-cx65&b=siemens-cx75)
 
 Джерела: [Siemens — CX65 User’s Guide](https://altehandys.de/downloads/man-si-cx65.pdf), [Siemens — contemporary service comparison](https://firmware.center/firmware/Siemens/SL65%20%28Iris%29/Service%20Docs/SL65%20SVC%20Manual_V1.1.pdf).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_cx65-657.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/cx65/).

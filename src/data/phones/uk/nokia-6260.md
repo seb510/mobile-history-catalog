@@ -15,12 +15,15 @@ milestone: "Розкладачка на Series 60, екран якої пове�
 network: "Трьохдіапазонний GSM, GPRS"
 camera:
   rear: "VGA (0,3 Мп)"
+  front: "Немає"
 connectivity:
   - "Bluetooth"
   - "ІЧ-порт"
   - "USB (Pop-Port)"
 storageExpandable: "Так, слот для карти пам’яті"
 battery:
+  mah: 760
+  type: "Li-Ion (BL-4C)"
   removable: true
 dateAdded: "2026-12-13"
 image: "/images/phones/nokia-6260/front.webp"
@@ -37,3 +40,5 @@ Nokia показала 6260 14 червня 2004 року на конферен�
 Продажі в Європі, Азії та Америці почалися у вересні 2004 року; рекомендована ціна без податків становила близько 400 євро.
 
 Джерела: [Nokia — анонс 6260 (GlobeNewswire, 14.06.2004)](https://globenewswire.com/news-release/2004/06/14/1847264/0/en/Multifaceted-Nokia-6260-smartphone-gives-new-angle-to-mobility.html), [Nokia — початок поставок (вересень 2004)](https://tech-insider.org/mobile/research/2004/0924.html), [GSMArena — огляд Nokia 6260](https://www.gsmarena.com/nokia_6260-review-17.php).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6260-815.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6260/).

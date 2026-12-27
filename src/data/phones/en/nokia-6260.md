@@ -15,12 +15,15 @@ milestone: "A Series 60 clamshell whose screen swivels through 180°"
 network: "Tri-band GSM, GPRS"
 camera:
   rear: "VGA (0.3 MP)"
+  front: "None"
 connectivity:
   - "Bluetooth"
   - "Infrared"
   - "USB (Pop-Port)"
 storageExpandable: "Yes, memory card slot"
 battery:
+  mah: 760
+  type: "Li-Ion (BL-4C)"
   removable: true
 dateAdded: "2026-12-13"
 image: "/images/phones/nokia-6260/front.webp"
@@ -37,3 +40,5 @@ Nokia unveiled the 6260 on 14 June 2004 at its Nokia Connection event. It was th
 Shipments began in Europe, Asia and the Americas in September 2004, at a suggested price of around €400 before tax.
 
 Sources: [Nokia — 6260 announcement (GlobeNewswire, 14 June 2004)](https://globenewswire.com/news-release/2004/06/14/1847264/0/en/Multifaceted-Nokia-6260-smartphone-gives-new-angle-to-mobility.html), [Nokia — shipping announcement (September 2004)](https://tech-insider.org/mobile/research/2004/0924.html), [GSMArena — Nokia 6260 review](https://www.gsmarena.com/nokia_6260-review-17.php).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6260-815.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6260/).

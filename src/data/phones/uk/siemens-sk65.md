@@ -9,8 +9,13 @@ display:
   type: кольоровий TFT, 65K кольорів
   resolution: 132 × 176 px
 storageMb: 30
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 750
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
@@ -57,3 +62,5 @@ SK65 вирішував типову проблему початку епохи 
 
 Джерела: [повідомлення Siemens про SK65 від серпня 2004 року](https://www.itrn.ru/news/detail.php?id=40469), [опис і архів документації Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/siemens-sk65).
 Загальний обсяг пам’яті становив 64 МБ, але користувачу для даних було доступно близько 30 МБ — саме цей обсяг наведено в таблиці. Механізм клавіатури поворотний, а не висувний.
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_sk65-861.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/sk65/).

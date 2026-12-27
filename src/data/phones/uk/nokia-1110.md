@@ -7,8 +7,15 @@ formFactor: candybar
 milestone: "Інверсний екран і режим навчання для перших дзвінків"
 unitsSoldMillions: 250
 display:
+  resolution: "96 × 68 px"
   type: інверсний монохромний LCD
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
+  mah: 900
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800 · GSM 850/1900 (залежно від ринку)"
 image: "/images/phones/nokia-1110/front.webp"
@@ -28,3 +35,5 @@ Nokia 1110 орієнтувалася на тих, хто купував сві�
 За ретроспективою Nokia Conversations, продажі сягнули приблизно 250 млн апаратів. Це приклад того, як доступний кнопковий телефон став масовим завдяки зрозумілому керуванню й простим щоденним функціям.
 
 Джерела: [Анонс Nokia](https://www.globenewswire.com/news-release/2005/06/02/1847935/0/en/The-Road-to-Three-Billion-Subscribers-Nokia-outlines-strategy-to-reduce-total-cost-of-mobile-phone-ownership-for-consumers-in-new-growth-markets.html) · [Сервісний посібник Nokia](https://www.mobilgyujtemeny.hu/letolt/Service%20manual/Nokia/nokia_1600_1110_servicemanual_en.pdf) · [Тираж](https://blogs.windows.com/devices/2013/04/03/40-years-of-mobile-phones/).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_1110-1187.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/1110/).

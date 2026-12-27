@@ -14,6 +14,8 @@ camera:
   front: "0,3 Мп для відеодзвінків"
 ramMb: 128
 storageExpandable: "microSD, до 16 ГБ (4 ГБ у комплекті)"
+storageMb: 60
+chipset: "ARM11, 600 МГц"
 battery:
   mah: 860
   type: "Li-Ion, BL-4CT"
@@ -48,3 +50,5 @@ Nokia анонсувала 5630 XpressMusic 10 лютого 2009 року, на�
 Nokia оцінювала 5630 приблизно в 200 євро без податків і субсидій. Того ж року лінійку доповнила 5730 із висувною QWERTY, а згодом музичні смартфони Nokia перейшли на сенсорні X6 і C5.
 
 Джерела: [GSMArena — анонс 5630, 10.02.2009](https://www.gsmarena.com/slim_3_megapixel_nokia_5630_xpressmusic_gets_flirty_with_ngage-news-785.php), [All About Symbian — анонс і ціна](https://allaboutsymbian.com/news/item/8925_Nokia_5630_XpressMusic-thin_an.php), [архівна технічна сторінка Nokia Forum](https://web.archive.org/web/20090831121224/http://www.forum.nokia.com/devices/5630_XpressMusic).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5630_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5630_xpressmusic-2670.php).

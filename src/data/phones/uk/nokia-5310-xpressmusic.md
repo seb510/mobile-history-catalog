@@ -11,10 +11,12 @@ display:
   type: TFT
 camera:
   rear: 2 Мп
+  front: "Немає"
 storageMb: 30
 storageExpandable: microSD, до 4 ГБ
 battery:
   mah: 860
+  type: "Li-Ion"
 network: GSM 850/900/1800/1900, залежно від регіональної версії
 connectivity:
   - Bluetooth 2.0 + EDR
@@ -58,3 +60,5 @@ Nokia показала 5310 XpressMusic 29 серпня 2007 року в Лон�
 Кольорові вставки — синя, червона, фіолетова, рожева, помаранчева, срібна чи чорна — поєднувались із сірим, чорним або білим корпусом. Це модель 2007 року; HMD у 2020 і 2024 роках випустила однойменні перевидання з іншою начинкою.
 
 Джерела: [TechCrunch — анонс 5310, 29.08.2007](https://techcrunch.com/2007/08/29/nokia-5310-xpressmusic-ups-the-ante/), [архівна технічна сторінка Nokia Developer](https://web.archive.org/web/20080119201141/http://www.forum.nokia.com/devices/5310_XpressMusic), [Вікіпедія — Nokia 5310](https://en.wikipedia.org/wiki/Nokia_5310).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_5310_xpressmusic-2087.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5310/).

@@ -11,6 +11,7 @@ display:
   type: "Ємнісний LCD"
 chipset: "1 GHz"
 storageMb: 256
+ramMb: 128
 battery:
   mah: 1110
   type: BL-4U
@@ -22,6 +23,7 @@ dimensionsMm: "106 × 52 × 12.9 мм"
 weightGrams: 95
 camera:
   rear: "3,2 Мп"
+  front: "Немає"
 storageExpandable: "microSD до 32 ГБ"
 image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Nokia_311.jpg/960px-Nokia_311.jpg"
 imageCredit: "Nord794ub, CC BY-SA 4.0, Wikimedia Commons"
@@ -45,3 +47,5 @@ gallery:
 Wi-Fi й 3G давали змогу виходити в мережу, а Nokia Browser стискав сторінки для економії мобільного трафіку. Камера на 3,2 Мп і підтримка microSD робили телефон придатним для щоденних фото й музики.
 
 Джерела · [Nokia · Asha Touch launch](https://blogs.windows.com/devices/2012/06/06/have-a-touch-nokias-new-asha-phones/) · [Nokia · 305, 306 and 311 specifications](https://nokiapoweruser.wordpress.com/wp-content/uploads/2012/06/www-nokia-com.pdf).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_asha_311-4802.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/asha311/).

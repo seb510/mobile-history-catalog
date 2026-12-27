@@ -11,10 +11,12 @@ display:
   type: TFT
 camera:
   rear: 2 MP
+  front: "None"
 storageMb: 30
 storageExpandable: microSD, up to 4 GB
 battery:
   mah: 860
+  type: "Li-Ion"
 network: GSM 850/900/1800/1900, depending on regional version
 connectivity:
   - Bluetooth 2.0 + EDR
@@ -58,3 +60,5 @@ Nokia unveiled the 5310 XpressMusic in London on 29 August 2007, alongside the 5
 The coloured trim (blue, red, purple, pink, orange, silver or black) was paired with a grey, black or white body. This is the 2007 model; HMD released namesake remakes with different hardware in 2020 and 2024.
 
 Sources: [TechCrunch on the 5310 announcement, 29.08.2007](https://techcrunch.com/2007/08/29/nokia-5310-xpressmusic-ups-the-ante/), [archived Nokia Developer specifications](https://web.archive.org/web/20080119201141/http://www.forum.nokia.com/devices/5310_XpressMusic), [Wikipedia: Nokia 5310](https://en.wikipedia.org/wiki/Nokia_5310).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_5310_xpressmusic-2087.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5310/).

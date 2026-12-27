@@ -2,6 +2,15 @@
 brand: Siemens
 model: SL45i
 year: 2001
+camera:
+  rear: "Немає"
+  front: "Немає"
+display:
+  resolution: "101 × 80 px"
+connectivity:
+  - "IrDA"
+battery:
+  type: "Li-Ion"
 dateAdded: '2026-11-09'
 formFactor: candybar
 milestone: "Музичний сценарій із MP3-плеєром і знімною MMC-карткою"
@@ -24,3 +33,5 @@ SL45i продовжив ідею родини SL45: музику можна б�
 Літера «i» позначала оновлення програмної платформи з підтримкою Java.
 
 Джерела для моделі: [Siemens SL45i — довідка й характеристики GSMArena](https://www.gsmarena.com/siemens_sl45i-289.php), [Siemens SL45 — Wikipedia, огляд родини](https://en.wikipedia.org/wiki/Siemens_SL45).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_sl45i-265.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/sl45i/).

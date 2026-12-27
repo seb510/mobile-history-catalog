@@ -11,6 +11,8 @@ display:
   resolution: "240 × 320"
   type: "AMOLED"
 os: "Symbian OS 9.3, S60 3rd Edition Feature Pack 2"
+storageMb: 74
+chipset: "ARM11, 369 МГц"
 battery:
   mah: 1200
   type: "Li-Ion (BL-5K)"
@@ -49,3 +51,5 @@ Nokia анонсувала N85 наприкінці серпня 2008 року �
 Решта — набір флагмана Nseries 2008 року: камера 5 Мп з оптикою Carl Zeiss, GPS, Wi-Fi, FM-трансмітер і заряджання через micro-USB. У Європі телефон з’явився в жовтні 2008 року.
 
 Джерела: [All About Symbian — анонс N85, 26.08.2008](https://www.allaboutsymbian.com/news/item/7902_Nokia_N85-dual_slider_evolves_.php), [Phone Scoop — подробиці N85 і N79](https://www.phonescoop.com/articles/article.php?a=3309), [GSMArena — огляд Nokia N85](https://www.gsmarena.com/nokia_n85-review-297.php).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N85/), [GSMArena](https://www.gsmarena.com/nokia_n85-2496.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n85/).

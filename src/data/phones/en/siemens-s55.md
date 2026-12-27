@@ -9,8 +9,11 @@ display:
   resolution: 101 × 80 px
 camera:
   rear: No built-in camera; external QuickPic IQP-500 module — VGA (640 × 480) with xenon flash
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 700
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
@@ -55,3 +58,5 @@ Java applications and an organiser rounded out its business features. Compared w
 Source: [original Siemens S55 manual — QuickPic, Java, Bluetooth and IrDA](https://manualzilla.com/doc/7447241/siemens-s55-user-guide).
 
 [Compare S55 and S65](/en/compare/?a=siemens-s55&b=siemens-s65).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_s55-343.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/s55/).

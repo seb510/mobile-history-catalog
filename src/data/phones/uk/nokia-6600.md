@@ -14,6 +14,7 @@ storageMb: 6
 storageExpandable: "MMC, картка на 32 МБ у комплекті"
 camera:
   rear: "0.3 МП (VGA, 640 × 480), цифровий зум"
+  front: "Немає"
 battery:
   mah: 850
   type: "Li-ion, BL-5C"
@@ -45,3 +46,5 @@ Nokia 6600 2003 року поєднала округлий корпус із р�
 Штатна батарея на старті — BL-5C на 850 мА·год; пізніші акумулятори з такою самою назвою могли мати іншу ємність.
 
 Джерела: [Nokia — повідомлення на 3GSM, 23 лютого 2004](https://www.globenewswire.com/fr/news-release/2004/02/23/1846653/0/en/Nokia-at-the-3GSM-World-Congress-in-Cannes-2004-Multimedia-Enterprise-and-3G-key-drivers-in-the-expanding-Mobility-era.html), [F-Secure — Cabir](https://www.f-secure.com/v-descs/commwarrior-b), [сервісна документація Nokia 6600, NHL-10, 30.10.2003](https://www.mobilgyujtemeny.hu/letolt/Service%20manual/Nokia/nokia_6600_servicemanual_en.pdf).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6600-454.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6600/).

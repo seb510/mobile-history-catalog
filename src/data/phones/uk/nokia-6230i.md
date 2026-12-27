@@ -9,6 +9,7 @@ display:
   type: TFT
 camera:
   rear: 1.3 MP
+  front: "Немає"
 battery:
   mah: 900
   type: BL-5C
@@ -54,3 +55,5 @@ gallery:
 Це не лише впізнаваний дизайн: у звіті Nokia за 2005 рік 6230i названо моделлю, що принесла компанії найбільший дохід серед її телефонів того року. Це показник доходу, а не підтверджений тираж.
 
 Джерела: [Nokia · 2005 report](https://nokia.gcs-web.com/static-files/eac7f4a3-2b25-4871-a77f-2f5a7f6191f7); [Nokia · announcement, 01.03.2005](https://phys.org/news/2005-03-mid-range-feature-rich-voice-centric-handsets.pdf); [Nokia · user guide](https://docs.rs-online.com/f8a0/0900766b805b41f0.pdf); [Nokia · service documentation](https://manualzilla.com/doc/6920635/service-manual-service-level-1and2).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6230i-1087.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6230i/).

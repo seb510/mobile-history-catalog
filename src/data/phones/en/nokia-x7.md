@@ -8,6 +8,8 @@ display:
   type: AMOLED
   resolution: 360 × 640 (nHD)
 storageMb: 350
+ramMb: 256
+chipset: "ARM11, 680 MHz"
 battery:
   mah: 1200
   type: Li-ion, BL-5K
@@ -47,3 +49,5 @@ X7-00 focused on entertainment, with a 4-inch AMOLED screen, stainless-steel bod
 This is the 2011 X7-00, separate from the later Android Nokia X7. Its 350 MB internal storage excludes the bundled 8 GB card; Full Focus is fixed focus, not autofocus. Battery capacity follows Nokia’s specification: 1200 mAh.
 
 Sources: [Nokia — X7-00 specifications](https://cdn.cnetcontent.com/ea/b4/eab425e4-669e-4e65-958a-52d757cd218a.pdf), [Nokia — launch](https://blogs.windows.com/devices/2011/04/12/launch-nokia-x7/), [Nokia — Symbian Anna](https://blogs.windows.com/devices/2011/04/12/announcing-symbian-anna-aka-pr2/).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/X7-00/), [GSMArena](https://www.gsmarena.com/nokia_x7_00-3664.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/x7/).

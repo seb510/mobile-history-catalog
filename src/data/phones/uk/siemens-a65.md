@@ -10,6 +10,7 @@ display:
 storageMb: 1.5
 battery:
   mah: 700
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900, GPRS Class 8
 weightGrams: 85
@@ -23,6 +24,7 @@ imageCredit: "Фото: Mobile Phone Museum · mobilephonemuseum.com"
 imageSourceUrl: https://www.mobilephonemuseum.com/phone-detail/a65
 camera:
   rear: Вбудованої немає; опційна QuickPic Camera IQP-500
+  front: "Немає"
 connectivity:
   - Кабельні дані через аксесуари DCA-500 / DCA-510
 os: власна (Siemens)
@@ -57,3 +59,5 @@ A65 цікаво згадувати саме через ці щоденні др
 [Далі цією лінією: CX65](/phones/siemens-cx65/) · [Порівняти](/compare/?a=siemens-a65&b=siemens-cx65)
 
 Джерела: [Siemens — A65 User’s Guide](https://www.manualslib.com/manual/152396/Siemens-A65.html), [Siemens — A65 technical information](https://www.manualslib.com/manual/2120476/Siemens-A65-Puma.html?page=9).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_a65-849.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/a65/).

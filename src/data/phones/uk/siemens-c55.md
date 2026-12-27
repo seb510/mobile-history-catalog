@@ -7,8 +7,12 @@ milestone: "Монохромний Siemens із записом власних р
 display:
   type: "монохромний графічний LCD"
   resolution: "101 × 64 px"
+camera:
+  rear: "Немає"
+  front: "Немає"
 battery:
   mah: 700
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 os: "власна (Siemens)"
@@ -39,3 +43,5 @@ Siemens C55 показує, як на початку 2000-х персоналі�
 Для таймлайну C55 — приклад переходу від телефона лише для дзвінків до особистого пристрою з власними звуками та програмами. Його доречно читати поруч із Siemens M50: обидві моделі представляють час, коли нові можливості приходили ще на монохромний екран.
 
 Джерело: [оригінальна інструкція Siemens C55 — Surf & fun, Games & More, Sound Manager, пам’ять](https://www.manualslib.com/manual/561569/Siemens-C55.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_c55-336.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/c55/).

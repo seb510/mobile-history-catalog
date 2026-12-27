@@ -15,6 +15,7 @@ storageMb: 2048
 storageExpandable: microSD до 32 ГБ
 camera:
   rear: 5 MP, full focus, без спалаху
+  front: "Немає"
 battery:
   mah: 1100
   type: BL-4U
@@ -42,3 +43,5 @@ imageCaption: Nokia 500 — сенсорний Symbian у компактному
 П’ятимегапіксельна камера з фіксованим фокусом знімала без спалаху. Музику, фото й інші файли можна було зберігати у внутрішній пам’яті та розширювати microSD-карткою; знімний акумулятор BL-4U давав змогу замінити батарею без сервісу.
 
 Джерела: [Nokia — анонс Nokia 500](https://blogs.windows.com/devices/2011/08/01/launch-the-nokia-500-fast-light-and-multicoloured/); [All About Symbian — характеристики й огляд](https://allaboutsymbian.com/reviews/item/14184_Nokia_500_quick_look_video.php).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_500-4085.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/500/).

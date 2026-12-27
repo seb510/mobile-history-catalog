@@ -10,8 +10,11 @@ display:
 storageMb: 10
 camera:
   rear: "0.1 Мп CIF (352 × 288), без відео"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 600
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["IrDA"]
@@ -43,3 +46,5 @@ CLIPit-панелі, теми й мелодії давали змогу перс
 У парі з CX65 видно різні пріоритети однієї епохи: компактніша вхідна модель і апарат із більшим прямокутним екраном. Обидва залишалися кнопковими телефонами, але додавали до звичного листування власні знімки, кольорове оформлення й невеликі програми.
 
 Джерело: [оригінальна інструкція Siemens C65 — камера, CLIPit, MMS, програми й аксесуари](https://www.manualslib.com/manual/318745/Siemens-C65.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_c65-702.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/c65/).

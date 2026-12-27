@@ -8,8 +8,12 @@ display:
   type: "монохромний STN"
   resolution: "101 × 64 px"
 storageNote: "Спільна пам’ять для Java, мелодій та зображень; доступний обсяг не підтверджено"
+camera:
+  rear: "Немає"
+  front: "Немає"
 battery:
   mah: 650
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 os: "власна (Siemens)"
@@ -31,3 +35,5 @@ Java-застосунки (MIDP 1.0) — на практиці це означа
 
 Джерело: [сервісна документація Siemens C45 / M50 / MT50, 05/2002, розділ Flash Memory](https://www.mobilgyujtemeny.hu/letolt/Service%20manual/Siemens/siemens_c45_m50_mt50_servicemanual_en.pdf).
 Зазначені в документації 48 Мбіт флешпам’яті містять також програмне забезпечення. Це не 6 МБ вільного місця для користувача, тому таке числове значення в таблиці не наводимо. Стартову ціну в доларах також не підтверджено.
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_m50-324.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/m50/).

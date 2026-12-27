@@ -6,6 +6,10 @@ dateAdded: "2026-11-15"
 formFactor: candybar
 display:
   type: "Monochrome LCD"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
   removable: true
 network: "GSM 900"
@@ -21,3 +25,5 @@ Nokia introduced the 5110 in March 1998 as a mass-market model and began volume 
 The central Nokia Navi key changed function according to the on-screen prompt. The menus included text messaging and three games, including Snake.
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Nokia 5110 User Guide](https://www.instructionsmanuals.com/sites/default/files/2019-05/Nokia-5110-en.pdf)
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_5110-7.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5110/).

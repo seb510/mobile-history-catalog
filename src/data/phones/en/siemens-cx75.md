@@ -12,6 +12,7 @@ storageMb: 14
 storageExpandable: RS-MMC
 camera:
   rear: 1.3 MP, digital zoom, video; optional external flash
+  front: "None"
 battery:
   mah: 750
   type: Li-ion
@@ -57,3 +58,5 @@ Next, SXG75 changes the scale with a QVGA screen, UMTS, a second camera and GPS.
 [Continue this route: SXG75](/en/phones/siemens-sxg75/) · [Compare](/en/compare/?a=siemens-cx75&b=siemens-sxg75)
 
 Sources: [Siemens — CX75 User’s Guide](https://fcc.report/FCC-ID/PWX-CX75/550006.pdf).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_cx75-1099.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/cx75/).

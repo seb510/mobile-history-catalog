@@ -13,6 +13,7 @@ camera:
   rear: "3,2 Мп, фіксований фокус, LED-спалах"
 storageMb: 55
 storageExpandable: "microSD, до 16 ГБ (1 ГБ у комплекті)"
+ramMb: 128
 battery:
   mah: 1000
   type: "Li-Ion, BL-4U"
@@ -52,3 +53,5 @@ Mobile-review пише, що звичайна 5330 XpressMusic після ано
 Головне фото й два рендери надав власник архіву; рендери позначено окремо, щоб їх не плутали з фото реального телефону.
 
 Джерела: [Mobile-review — огляд 5330 XpressMusic / Mobile TV Edition](https://mobile-review.com/review/nokia-5330tv-en.shtml), [PhoneArena — анонс](https://www.phonearena.com/news/Nokia-announces-the-5330-Mobile-TV-Edition_id7898), [Вікіпедія — Nokia 5330 Mobile TV Edition](https://en.wikipedia.org/wiki/Nokia_5330_Mobile_TV_Edition).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5330_Mobile_TV_Edition/).

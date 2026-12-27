@@ -5,10 +5,17 @@ year: 1999
 formFactor: slider
 milestone: "A WAP media phone with NaviRoller and predictive text"
 display:
+  resolution: "96 × 65 px"
   type: "Monochrome graphical LCD"
 network: "GSM 900/1800 (dual-band)"
 weightGrams: 141
 os: "Nokia proprietary platform"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
+connectivity:
+  - "IrDA"
 image: https://upload.wikimedia.org/wikipedia/commons/8/85/Nokia_7110_open.png
 imageCredit: "Photo: Falense; edited by Opspin, CC BY-SA 3.0, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png
@@ -23,3 +30,5 @@ A spring-loaded cover protected the keypad and could be released by pressing a c
 Sources: [Nokia — 7110 announcement at the GSM World Congress, February 1999](https://web.archive.org/web/20010827093408/http://press.nokia.com/PR/199902/777256_5.html), [Nokia 7110 on Wikimedia Commons — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png).
 
 [Compare Nokia 7110 and Nokia 6210](/en/compare/?a=nokia-7110&b=nokia-6210).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_7110-15.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7110/).

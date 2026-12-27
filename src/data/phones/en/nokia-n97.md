@@ -11,9 +11,12 @@ display:
   type: Resistive TFT touchscreen
 camera:
   rear: 5 MP, Carl Zeiss Tessar, dual LED flash
+  front: "VGA for video calls"
   video: VGA, up to 30 fps
 storageMb: 32768
 storageExpandable: microSD, up to 16 GB
+ramMb: 128
+chipset: "ARM11, 434 MHz"
 battery:
   mah: 1500
   type: BP-4L
@@ -51,3 +54,5 @@ Closed, the Nokia N97 was a touchscreen smartphone with a 3.5-inch display. Slid
 In 2009, Nokia put widgets on the home screen. Weather, calendar entries and shortcuts could sit one tap away from standby. The 32 GB of built-in storage made room for a large music library, and a microSD card could hold more photos and video.
 
 [Nokia N97 data sheet (PDF)](https://files.dinside.no/0/2843200.pdf).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N97/), [GSMArena](https://www.gsmarena.com/nokia_n97-2615.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n97/).

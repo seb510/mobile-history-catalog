@@ -10,8 +10,11 @@ display:
 storageMb: 10
 camera:
   rear: "0.1 MP CIF (352 × 288), no video"
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 600
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["IrDA"]
@@ -43,3 +46,5 @@ CLIPit covers, themes and ringtones offered ways to personalise the device, whil
 Alongside the CX65, the C65 shows two priorities from the same era: a more compact entry model and a phone with a larger rectangular screen. Both retained keypad controls while adding personal photos, colour styling and small applications to everyday messaging.
 
 Source: [Original Siemens C65 manual — camera, CLIPit, MMS, applications and accessories](https://www.manualslib.com/manual/318745/Siemens-C65.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_c65-702.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/c65/).

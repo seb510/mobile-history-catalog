@@ -7,6 +7,10 @@ milestone: "Захищений бізнес-телефон із GPRS та інф
 display:
   type: "монохромний графічний LCD"
   resolution: "101 × 80 px"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 840
   type: "Li-ion"
@@ -41,3 +45,5 @@ ME45 поєднав можливості бізнес-лінійки Siemens і�
 
 Джерело: [оригінальний проспект Siemens S45 / ME45, 2001](https://manuals.plus/m/8a88f615163f2930749c085e2cc95692459ccb04afc7a3f5af11c544b0dc43f6).
 Для ME45 наведено акумулятор Li-ion 840 мА·год, масу 99 г і габарити 109 × 46 × 21 мм; дані сусіднього S45 не підставляються замість них.
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_me45-263.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/me45/).

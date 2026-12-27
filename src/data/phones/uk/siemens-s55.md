@@ -9,8 +9,11 @@ display:
   resolution: "101 × 80 px"
 camera:
   rear: "немає вбудованої; зовнішній модуль QuickPic IQP-500 — VGA (640 × 480) з ксеноновим спалахом"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 700
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["Bluetooth", "IrDA"]
@@ -52,3 +55,5 @@ Java-застосунки й органайзер доповнювали наб�
 Джерело: [оригінальна інструкція Siemens S55 — QuickPic, Java, Bluetooth та IrDA](https://manualzilla.com/doc/7447241/siemens-s55-user-guide).
 
 [Порівняти S55 і S65](/compare/?a=siemens-s55&b=siemens-s65).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_s55-343.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/s55/).

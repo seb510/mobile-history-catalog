@@ -7,8 +7,12 @@ milestone: "A monochrome Siemens with custom ringtone recording and Java"
 display:
   type: "Monochrome graphical LCD"
   resolution: "101 × 64 px"
+camera:
+  rear: "None"
+  front: "None"
 battery:
   mah: 700
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 os: "Siemens proprietary platform"
@@ -39,3 +43,5 @@ Games & More opened the way to downloadable Java applications, while WAP provide
 In the timeline, the C55 marks a move from a phone just for calls to a personal device with custom sounds and programs. It pairs naturally with the Siemens M50: both belong to a moment when new capabilities arrived on a monochrome screen.
 
 Source: [Original Siemens C55 manual — Surf & fun, Games & More, Sound Manager and memory](https://www.manualslib.com/manual/561569/Siemens-C55.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_c55-336.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/c55/).

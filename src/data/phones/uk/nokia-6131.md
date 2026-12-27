@@ -15,6 +15,7 @@ milestone: "Розкладачка, що відкривається натиск
 network: "GSM 900/1800/1900 (версія для США — 850/1800/1900), EDGE"
 camera:
   rear: "1,3 Мп"
+  front: "Немає"
 storageNote: "11 МБ"
 storageExpandable: "microSD до 2 ГБ"
 connectivity:
@@ -23,6 +24,7 @@ connectivity:
   - "USB (Pop-Port)"
   - "FM-радіо"
 battery:
+  type: "Li-Ion"
   removable: true
 dateAdded: "2026-12-13"
 image: "/images/phones/nokia-6131/gold-open.webp"
@@ -45,3 +47,5 @@ Nokia представила 6131 13 лютого 2006 року на 3GSM World 
 Поставки почалися в другому кварталі 2006 року; версію для Північної Америки Nokia показала окремо. Пізніше вийшла 6131 NFC — одна з перших моделей із цією технологією.
 
 Джерела: [Nokia — анонс 6131 і 6070 (GlobeNewswire, 13.02.2006)](https://rss.globenewswire.com/news-release/2006/02/13/1848101/0/en/nokia-adds-two-feature-rich-handsets-to-growing-mid-range-portfolio.html), [GSMArena — огляд Nokia 6131](https://www.gsmarena.com/nokia_6131-review-94.php).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6131-1434.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6131/).

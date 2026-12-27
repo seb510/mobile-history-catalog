@@ -12,6 +12,7 @@ storageMb: 6
 storageExpandable: "microSD up to 2 GB"
 camera:
   rear: "2 MP; video up to VGA (640 × 480)"
+  front: "None"
 battery:
   mah: 1100
   type: "BP-6M"
@@ -45,3 +46,5 @@ In this catalogue, the 6233 makes an interesting comparison with the Nokia N70 f
 Sources: [Mobile Phone Museum — Nokia 6233](https://mobilephonemuseum.com/phone-detail/nokia-6233) (announced in 2005, weight); [Nokia 6233 user guide](https://archive.org/details/manualzilla-id-6044188); [GSMArena specifications](https://www.gsmarena.com/nokia_6233-1387.php).
 
 [Compare Nokia 6233 and Nokia N70](/en/compare/?a=nokia-6233&b=nokia-n70).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6233-1387.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6233/).

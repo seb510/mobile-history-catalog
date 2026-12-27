@@ -9,6 +9,8 @@ display:
   resolution: 800 × 352 / 240 × 320
   type: Inner and outer colour displays
 storageMb: 128
+ramMb: 128
+chipset: "ARM11, 332 MHz"
 battery:
   mah: 1500
   type: BP-4L
@@ -44,6 +46,7 @@ gallery:
     caption: The Nokia 9210i, 9500 and E90 Communicator in one photograph.
 camera:
   rear: 3.2 MP, autofocus, flash
+  front: "QVGA for video calls"
 storageExpandable: microSD, up to 2 GB in the original specification
 ---
 
@@ -54,3 +57,5 @@ Earlier Communicators used Series 80 for the inner interface. Nokia moved the E9
 Quickoffice could open Word documents, Excel spreadsheets and PowerPoint presentations. Email and web browsing worked over Wi‑Fi or 3G with HSDPA, and built-in GPS worked with maps. The two displays and hinged case made for a substantial handset: it weighed 210 g and measured 20 mm thick when closed.
 
 [Nokia user guide (PDF)](https://img.orange.sk/orange_sk/data/pomoc_a_podpora/Nokia_E90-1_Communicator_UG_en%2Ce.pdf) · [Nokia data sheet](https://manualzz.com/doc/2635566/nokia-e90-communicator-datasheet) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-e90-communicator).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/E90_Communicator/), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/e90/).

@@ -8,8 +8,12 @@ display:
   type: "Monochrome STN"
   resolution: "101 × 64 px"
 storageNote: "Shared memory for Java, ringtones and images; available user storage is unconfirmed"
+camera:
+  rear: "None"
+  front: "None"
 battery:
   mah: 650
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 os: "Siemens proprietary platform"
@@ -28,3 +32,5 @@ Replaceable CLIPit colour covers and out-of-the-box Cyrillic support made it a r
 
 Source: [Siemens C45 / M50 / MT50 service documentation, 05/2002, Flash Memory section](https://www.mobilgyujtemeny.hu/letolt/Service%20manual/Siemens/siemens_c45_m50_mt50_servicemanual_en.pdf).
 The documented 48 Mbit of flash also included software. It should not be treated as 6 MB of user-available storage, so no numerical storage figure is shown. A launch price in dollars is also unconfirmed.
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_m50-324.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/m50/).

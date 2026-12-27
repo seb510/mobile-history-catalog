@@ -9,6 +9,8 @@ display:
   type: "TFT"
 camera:
   rear: "5 MP · Carl Zeiss · autofocus"
+  front: "QVGA for video calls"
+chipset: "ARM11, 600 MHz"
 battery:
   mah: 1050
   removable: true
@@ -39,3 +41,5 @@ milestone: "A curved keypad body, GPS and a Carl Zeiss camera"
 The Nokia 6720 classic had a gently curved body and a familiar numeric keypad. S60 let owners install compatible apps, use GPS and shoot with a five-megapixel autofocus camera. Understated on the outside, it offered smartphone functions with keypad controls.
 
 [Nokia · 6720 classic data sheet](https://media.corporate-ir.net/media_files/irol/10/107224/data_sheets/data_sheet_nokia_6720_classic.pdf) · [Nokia · 6720 classic introduction](https://blogs.windows.com/devices/2009/02/16/nokia-6720-classic-quietly-breaks-the-mould/)
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6720_classic/), [GSMArena](https://www.gsmarena.com/nokia_6720_classic-2686.php).

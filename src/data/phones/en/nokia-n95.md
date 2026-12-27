@@ -18,6 +18,7 @@ camera:
   front: CIF camera for video calls
 battery:
   mah: 950
+  type: "Li-Ion"
   removable: true
 network: GSM 850/900/1800/1900 (quad-band) + UMTS/HSDPA
 connectivity:
@@ -87,3 +88,5 @@ Nokia announced the start of N95 8GB shipments on 15 October 2007. Its black bod
 These are the specifications of the international 2007 version; Nokia introduced a separate US version in 2008. The additional “up to 100 MB” for applications and personal data quoted by Nokia must not be confused with RAM. The technical portrait below lists shared specifications once and places the 8GB differences alongside the original N95 values.
 
 N95 8GB sources: [Nokia — N95 8GB shipments](https://www.globenewswire.com/news-release/2007/10/15/1848830/0/en/Ship-Me-says-the-Nokia-N95-8GB.html), [Nokia — archived specifications](https://web.archive.org/web/20071016071744/http://www.nseries.com/nseries/v3/media/sections/products/tech_specs/en-R1/tech_specs_n95_8gb_en_R1.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_n95-1716.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n95/).

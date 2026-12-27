@@ -11,6 +11,8 @@ display:
 storageMb: 10
 camera:
   rear: "VGA · відео"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 1000
   type: Li-Ion
@@ -45,3 +47,5 @@ ME75 представили в жовтні 2005 року як компактн�
 
 Джерела · [Mobile Phone Museum — ME75](https://www.mobilephonemuseum.com/phone-detail/me-75) · [GSMArena — Siemens ME75](https://www.gsmarena.com/siemens_me75-1324.php).
 Точний обсяг оперативної пам'яті та підтримку Bluetooth не підтверджено жодним джерелом — у таблиці наведено лише перевірені поля.
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_me75-1324.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/me75/).

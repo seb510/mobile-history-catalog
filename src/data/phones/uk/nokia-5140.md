@@ -14,10 +14,13 @@ milestone: "Спортивний телефон із компасом, ліхт�
 network: "GSM 900/1800/1900, GPRS"
 camera:
   rear: "VGA (0,3 Мп)"
+  front: "Немає"
 connectivity:
   - "ІЧ-порт"
 storageExpandable: "Немає"
 battery:
+  mah: 760
+  type: "Li-Ion (BL-5B)"
   removable: true
 dateAdded: "2026-12-13"
 image: "/images/phones/nokia-5140/front.webp"
@@ -40,3 +43,5 @@ gallery:
 Продажі почалися на початку 2004 року. Згодом вийшла 5140i з кольоровішим екраном.
 
 Джерела: [Nokia — пресреліз 5140 (Zawya)](https://www.zawya.com/en/press-release/nokia-5140-mobile-phone-adds-mobility-to-outdoor-adventure-sport-and-fitness-h5ptwksq), [The Register — анонс, 13.11.2003](https://www.theregister.co.uk/2003/11/13/nokia_unveils_walkie_talkie_phone/), [GSMArena — огляд Nokia 5140](https://www.gsmarena.com/nokia_5140-review-4.php).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_5140-587.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5140/).

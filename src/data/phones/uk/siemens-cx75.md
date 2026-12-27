@@ -12,6 +12,7 @@ storageMb: 14
 storageExpandable: RS-MMC
 camera:
   rear: 1,3 МП, цифровий зум, відео; зовнішній спалах як аксесуар
+  front: "Немає"
 battery:
   mah: 750
   type: Li-ion
@@ -57,3 +58,5 @@ CX75 2005 року продовжує знайому ідею Siemens із дж�
 [Далі цією лінією: SXG75](/phones/siemens-sxg75/) · [Порівняти](/compare/?a=siemens-cx75&b=siemens-sxg75)
 
 Джерела: [Siemens — CX75 User’s Guide](https://fcc.report/FCC-ID/PWX-CX75/550006.pdf).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_cx75-1099.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/cx75/).

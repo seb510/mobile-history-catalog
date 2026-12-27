@@ -14,6 +14,7 @@ storageMb: 4096
 camera:
   rear: "2 MP (1600 × 1200)"
   front: "0.3 MP for video calls"
+storageExpandable: "None"
 battery:
   mah: 900
   type: "BL-5C"
@@ -49,3 +50,5 @@ The original model kept its music library on a miniature 4 GB hard drive. Nokia 
 The phone supported both GSM and third-generation UMTS networks, plus Wi-Fi — an unusual combination for 2006. The BL-5C battery is removable, and the 0.3 MP front camera was meant for video calls over 3G.
 
 [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-n91)
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_n91-1154.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n91/).

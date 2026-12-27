@@ -7,6 +7,8 @@ display:
   sizeInches: 2.2
   type: TFT LCD
   resolution: 240 × 320 (QVGA)
+ramMb: 64
+chipset: "ARM11, 369 МГц"
 battery:
   mah: 900
   type: BP-5M
@@ -73,3 +75,5 @@ Nokia анонсувала 5700 29 березня 2007 року, заплану�
 Звичайні навушники 3,5 мм під’єднувалися через комплектний адаптер AD-44; це не вбудований роз’єм 3,5 мм у корпусі.
 
 Джерела: [Nokia — 5700 XpressMusic specifications](https://cdn.billiger.com/dynimg/lOOoFyCbW4YentimIkGGPbt4H9rycHjeBa9LTdXG2DAzbL-Bmmi6Vbox98pSOv-VgoP0uEplMcf9tvAUpBnNHs/Nokia-5700-Bravo-Edition-weiss-rot-Technische-Details-3264d1.pdf), [Nokia — launch](https://www.sec.gov/Archives/edgar/data/924613/000110465907024010/a07-7067_16k.htm).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5700_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5700-1936.php).

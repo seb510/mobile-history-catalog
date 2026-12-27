@@ -11,6 +11,8 @@ display:
   resolution: "240 × 320"
   type: "AMOLED"
 os: "Symbian OS 9.3, S60 3rd Edition Feature Pack 2"
+storageMb: 74
+chipset: "ARM11, 369 MHz"
 battery:
   mah: 1200
   type: "Li-Ion (BL-5K)"
@@ -49,3 +51,5 @@ Nokia announced the N85 in late August 2008 alongside the N79. It was a two-way 
 The rest was a 2008 Nseries flagship kit: a 5 MP Carl Zeiss camera, GPS, Wi-Fi, an FM transmitter and micro-USB charging. It reached Europe in October 2008.
 
 Sources: [All About Symbian — N85 announcement, 26 August 2008](https://www.allaboutsymbian.com/news/item/7902_Nokia_N85-dual_slider_evolves_.php), [Phone Scoop — N85 and N79 details](https://www.phonescoop.com/articles/article.php?a=3309), [GSMArena — Nokia N85 review](https://www.gsmarena.com/nokia_n85-review-297.php).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N85/), [GSMArena](https://www.gsmarena.com/nokia_n85-2496.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n85/).

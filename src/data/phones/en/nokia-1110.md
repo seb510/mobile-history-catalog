@@ -7,8 +7,15 @@ formFactor: candybar
 milestone: "An inverted display and demo mode for first-time callers"
 unitsSoldMillions: 250
 display:
+  resolution: "96 × 68 px"
   type: inverted monochrome LCD
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
+  mah: 900
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800 · GSM 850/1900 (depending on the market)"
 image: "/images/phones/nokia-1110/front.webp"
@@ -28,3 +35,5 @@ Nokia aimed the 1110 at people buying their first mobile phone. Demo mode walked
 Nokia Conversations later put sales at approximately 250 million units. Straightforward controls and everyday features helped make this basic keypad phone a mass-market device.
 
 Sources: [Nokia launch announcement](https://www.globenewswire.com/news-release/2005/06/02/1847935/0/en/The-Road-to-Three-Billion-Subscribers-Nokia-outlines-strategy-to-reduce-total-cost-of-mobile-phone-ownership-for-consumers-in-new-growth-markets.html) · [Nokia service manual](https://www.mobilgyujtemeny.hu/letolt/Service%20manual/Nokia/nokia_1600_1110_servicemanual_en.pdf) · [Sales retrospective](https://blogs.windows.com/devices/2013/04/03/40-years-of-mobile-phones/).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_1110-1187.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/1110/).

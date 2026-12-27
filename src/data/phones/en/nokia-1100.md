@@ -7,8 +7,13 @@ milestone: "An affordable phone for people new to mobile service"
 display:
   type: "Monochrome graphic LCD"
   resolution: "96 × 65 px"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 850
+  type: "Li-Ion (BL-5C)"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 simType: "Mini-SIM"
@@ -39,3 +44,5 @@ A flashlight, alarm, stopwatch and two games added practical small touches to co
 Alongside the multimedia Nokia 6230, the 1100 shows another direction in the same company's development in 2003–2004. Mobile history is not made up of flagships alone: phones that made mobile service itself familiar mattered too.
 
 Sources: [Nokia — 1100 announcement, 27 August 2003](https://www.globenewswire.com/news-release/2003/08/27/1847058/0/en/nokia-1100-phone-offers-reliable-and-affordable-mobile-communications-for-new-growth-markets.html), [Nokia — Mobile Entry Solutions strategy](https://www.globenewswire.com/news-release/2003/08/27/1847057/0/en/Nokia-launches-Mobile-Entry-Solutions-to-pave-the-way-for-the-next-one-billion-mobile-users.html).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_1100-512.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/1100/).

@@ -15,8 +15,10 @@ storageMb: 8192
 storageExpandable: microSD, up to 64 GB
 camera:
   rear: 5 MP, 720p video
+  front: "None"
 battery:
   mah: 1430
+  type: "Li-Ion"
   removable: true
 network: GSM/GPRS/EDGE 850/900/1800/1900 + HSPA 900/2100
 connectivity:
@@ -57,3 +59,5 @@ Announced on 25 February 2013, the Lumia 520 was then Nokia's most affordable Wi
 Launch software must be distinguished from later updates. The original announcement listed Bluetooth 3.0; later software capabilities should not be assigned to the first handsets. The 520 sought to broaden Windows Phone's audience through price and services without requiring an unsupported sales superlative.
 
 Sources: [Nokia — Lumia 520 launch and initial specifications](https://blogs.windows.com/devices/2013/02/25/have-more-fun-with-the-nokia-lumia-520/), [Microsoft — MWC 2013 announcements](https://blogs.windows.com/windowsexperience/2013/02/25/nokia-announces-new-phones-apps-partnerships/).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_lumia_520-5322.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/lumia520/).

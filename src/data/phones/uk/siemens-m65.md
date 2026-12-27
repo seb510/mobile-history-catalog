@@ -10,8 +10,12 @@ display:
   resolution: "132 × 176 px"
 camera:
   rear: "VGA (640 × 480), відеозйомка"
+  front: "Немає"
+storageExpandable: "Немає"
+storageMb: 11
 battery:
   mah: 750
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["IrDA"]
@@ -44,3 +48,5 @@ M65 переносив мультимедійні можливості Siemens 2
 Порівняння з ME45 показує розвиток цієї гілки Siemens: до практичного корпуса додаються кольорове зображення, фото й нові способи обміну контентом. На відміну від ділового S65, візуальний і практичний акцент M65 був на самому корпусі та способі користування поза офісом.
 
 Джерело: [оригінальна інструкція Siemens M65 — конструкція, складання й функції](https://www.manualslib.com/manual/152428/Siemens-M65.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_m65-701.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/m65/).

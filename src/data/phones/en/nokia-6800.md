@@ -3,7 +3,11 @@ brand: "Nokia"
 model: "6800"
 year: 2003
 formFactor: "fold-out-keyboard"
-display: {"type":"LCD"}
+display: {"type":"LCD", resolution: "128 × 128 px" }
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery: {"mah":1000,"type":"BLC-2, Li-ion","removable":true}
 weightGrams: 122
 network: "GSM 900/1800, GPRS"
@@ -26,3 +30,5 @@ These specifications describe the European NHL-6 with GSM 900/1800. The American
 [Continue the story](/en/phones/siemens-sk65/) · [Compare](/en/compare/?a=nokia-6800&b=siemens-sk65)
 
 Sources: [Nokia — 6800 User’s Guide, NHL-6](https://i.smartphone.ua/docs/instr/instr_nokia-6800_eng.pdf), [Nokia — 6800, 2003](https://www.globenewswire.com/news-release/2003/08/04/1847021/0/en/AT-T-Wireless-Nokia-Announce-Immediate-Availability-of-the-Nokia-6800-Messaging-Phone.html), [Nokia — 6800 technical information](https://manualzz.com/doc/4191324/nokia-6800-mobile-phone-user-guide).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6800/), [GSMArena](https://www.gsmarena.com/nokia_6800-369.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6800/).

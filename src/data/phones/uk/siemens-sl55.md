@@ -8,6 +8,9 @@ display:
   type: "кольоровий CSTN, 4096 кольорів"
   resolution: "101 × 80 px"
 storageMb: 1.6
+camera:
+  rear: "Немає"
+  front: "Немає"
 battery:
   mah: 500
   type: "Li-Po"
@@ -39,3 +42,5 @@ Siemens випускав не так багато слайдерів, і сам�
 
 Джерело: [інструкція Siemens SL55, розділи Product data та Accessories, с. 127–128](https://altehandys.de/downloads/man-si-sl55.pdf).
 Titan — назва кольору, а не підтвердження титанового корпусу. Кабельне підключення потребувало окремого аксесуара DCA-500 або DCA-510; вбудовану камеру заміняв зовнішній модуль QuickPic IQP-510.
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_sl55-380.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/sl55/).

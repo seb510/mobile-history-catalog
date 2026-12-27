@@ -4,7 +4,8 @@ model: "7280"
 year: 2004
 formFactor: "slider"
 display: {"type":"LCD, 65K","resolution":"104 × 208"}
-camera: {"rear":"VGA (640 × 480)"}
+camera: {"rear":"VGA (640 × 480)", front: "Немає" }
+storageExpandable: "Немає"
 battery: {"mah":700,"type":"BL-8N, Li-ion","removable":false}
 network: "GSM 900/1800/1900, GPRS, EDGE"
 simType: "Mini-SIM"
@@ -25,3 +26,5 @@ Nokia 7280 з колекції Fashion Collection 2004 року пропонув
 [Продовжити історію](/phones/nokia-7610/) · [Порівняти](/compare/?a=nokia-7280&b=nokia-7610)
 
 Джерела: [Nokia — Fashion Collection, 2004](https://www.globenewswire.com/news-release/2004/09/09/1846610/0/en/RED-BLACK-WHITE-DISTINCTLY-BOLD.html), [Nokia — 7280 User’s Guide](https://www.manualslib.com/manual/112210/Nokia-7280.html), [Nokia — 7280 technical overview](https://www.manualslib.com/manual/847848/Nokia-7280.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_7280-884.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7280/).

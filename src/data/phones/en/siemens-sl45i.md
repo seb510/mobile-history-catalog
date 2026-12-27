@@ -2,6 +2,15 @@
 brand: Siemens
 model: SL45i
 year: 2001
+camera:
+  rear: "None"
+  front: "None"
+display:
+  resolution: "101 × 80 px"
+connectivity:
+  - "IrDA"
+battery:
+  type: "Li-Ion"
 dateAdded: '2026-11-09'
 formFactor: candybar
 milestone: "A music-first phone with an MP3 player and removable MMC"
@@ -24,3 +33,5 @@ The SL45i extended the SL45 family’s idea: music could travel with the phone o
 The “i” marked a software-platform update with Java support.
 
 Model references: [Siemens SL45i — GSMArena overview and specifications](https://www.gsmarena.com/siemens_sl45i-289.php), [Siemens SL45 — Wikipedia, family overview](https://en.wikipedia.org/wiki/Siemens_SL45).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_sl45i-265.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/sl45i/).

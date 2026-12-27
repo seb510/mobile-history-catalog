@@ -21,6 +21,7 @@ dimensionsMm: "109.8 × 45 × 11 мм"
 weightGrams: 116
 camera:
   rear: "5 Мп, автофокус, LED-спалах"
+  front: "Немає"
 storageExpandable: "microSD до 8 ГБ"
 image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nokia_6700_classic_%28Chrome%29_-_Front.jpg/500px-Nokia_6700_classic_%28Chrome%29_-_Front.jpg"
 imageCredit: "Beamish4, CC BY-SA 4.0, Wikimedia Commons"
@@ -44,3 +45,5 @@ gallery:
 Series 40 залишалася звичною для дзвінків і повідомлень. Підтримка 3G та A-GPS із Nokia Maps додала можливість завантажувати карти й орієнтуватися в дорозі на звичайному кнопковому телефоні.
 
 Джерела · [Nokia · 6700 classic data sheet](https://media.corporate-ir.net/media_files/irol/10/107224/data_sheets/6700datasheet.pdf) · [Nokia · launch announcement](https://www.globenewswire.com/news-release/2009/01/29/1859090/0/en/new-arrivals-in-the-world-s-most-successful-mobile-phone-range.html) · [Nokia · RM-470 service manual](https://manuals.plus/m/8268ff16f3e80bc36efb133394a990cc8145eb0d286391fe9c49cd1a353e4992).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6700_classic-2659.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6700classic/).

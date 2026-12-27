@@ -3,6 +3,13 @@ brand: Nokia
 model: "8800"
 year: 2005
 formFactor: slider
+camera:
+  rear: "SVGA (0.5 MP)"
+  front: "None"
+storageExpandable: "None"
+display:
+  resolution: "208 × 208 px"
+storageMb: 50
 battery:
   mah: 600
   type: BL-5X, Li-ion
@@ -29,3 +36,5 @@ Ryuichi Sakamoto composed its ringtones and alerts. This entry covers the origin
 [Compare the 8800 and RAZR V3](/en/compare/?a=nokia-8800&b=motorola-razr-v3).
 
 Sources: [Nokia — original 8800 announcement](https://www.globenewswire.com/de/news-release/2005/04/07/1847687/0/en/Art-Meets-State-of-the-Art-Exquisite-Materials-Distinctive-Details-Unite-to-Create-a-Mobile-Icon-the-Nokia-8800.html); [Nokia 8800 user guide](https://www.manualslib.com/manual/112234/Nokia-8800.html); [Nokia 8800/8801 service manual, BL-5X](https://www.scribd.com/document/879962662/Nokia-8800-Service-Manual); [Mobile Phone Museum — original 8800](https://www.mobilephonemuseum.com/phone-detail/nokia-8800).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/8800/), [GSMArena](https://www.gsmarena.com/nokia_8800-1144.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/8800/).

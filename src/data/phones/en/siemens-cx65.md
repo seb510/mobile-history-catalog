@@ -11,6 +11,8 @@ display:
 storageMb: 10
 camera:
   rear: VGA (640 × 480), video; optional external flash
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 750
   type: Li-ion
@@ -60,3 +62,5 @@ CX75 marks the next step: the same 132 × 176 display format, now with a megapix
 [Continue this route: CX75](/en/phones/siemens-cx75/) · [Compare](/en/compare/?a=siemens-cx65&b=siemens-cx75)
 
 Sources: [Siemens — CX65 User’s Guide](https://altehandys.de/downloads/man-si-cx65.pdf), [Siemens — contemporary service comparison](https://firmware.center/firmware/Siemens/SL65%20%28Iris%29/Service%20Docs/SL65%20SVC%20Manual_V1.1.pdf).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_cx65-657.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/cx65/).

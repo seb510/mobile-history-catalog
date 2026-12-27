@@ -11,10 +11,12 @@ display:
   type: TFT
 camera:
   rear: 2 MP
+  front: "None"
 storageMb: 9
 storageExpandable: microSD, up to 2 GB
 battery:
   mah: 860
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900; separate regional versions also existed
 connectivity:
@@ -42,3 +44,5 @@ The Nokia 6300 paired a familiar keypad candybar with a slim body and metal deta
 Its QVGA display, 2 MP camera and microSD slot made the 6300 a versatile everyday handset. Announced late in 2006, it is listed here as a 2007 phone.
 
 [Nokia Developer technical page](https://web.archive.org/web/20080223003807/http://www.forum.nokia.com/devices/6300) · [Model history](https://en.wikipedia.org/wiki/Nokia_6300).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6300-1800.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6300/).

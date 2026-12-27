@@ -2,6 +2,15 @@
 brand: Nokia
 model: "8810"
 year: 1998
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
+connectivity:
+  - "IrDA"
+battery:
+  mah: 600
+  type: "NiMH"
 dateAdded: "2026-11-16"
 formFactor: slider
 display:
@@ -31,3 +40,5 @@ Nokia 8810 поєднав хромоване покриття з механіч�
 Це був перший преміальний телефон Nokia та перша її модель із внутрішньою антеною. Рішення звільнило зовнішній контур від виступу, хоча металева оболонка ускладнювала приймання сигналу. Nokia почала постачання моделі в серпні 1998 року.
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Mobile Phone Museum: Nokia 8810](https://www.mobilephonemuseum.com/phone-detail/8810) · [Відеоогляд RetroTECH](https://www.youtube.com/watch?v=Gl5PBkItAng) · [Зображення та ліцензія — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nokia-8810.jpg)
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_8810-20.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/8810/).

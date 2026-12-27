@@ -14,6 +14,7 @@ camera:
   front: "VGA for video calls"
 storageMb: 20
 storageExpandable: "microSD, up to 4 GB"
+ramMb: 32
 battery:
   mah: 900
   type: "Li-Ion, BP-5M"
@@ -44,3 +45,5 @@ Nokia unveiled the 5610 XpressMusic in London on 29 August 2007, alongside the N
 The side panels came in red, blue, white or pink. The estimated price was 300 euros before taxes and subsidies. Later, some units turned out to have a display defect, and T-Mobile in the US briefly halted sales.
 
 Sources: [Nokia announcement, 29.08.2007 (Phys.org)](https://phys.org/news/2007-08-nokia-unveils-devices-optimized-music.html), [Engadget on the 5310 and 5610](https://www.engadget.com/2007/08/29/nokia-announces-xpressmusic-5310-and-5610/), [GSMArena specifications](https://www.gsmarena.com/nokia_5610_xpressmusic-2086.php).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5610_XpressMusic/).

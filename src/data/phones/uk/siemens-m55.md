@@ -10,6 +10,7 @@ display:
   resolution: 101 × 80 px
 camera:
   rear: "Немає вбудованої; аксесуар QuickPic IQP-500, VGA 640 × 480, зі спалахом"
+  front: "Немає"
 battery:
   mah: 700
   type: Li-ion
@@ -47,3 +48,5 @@ Siemens M55 2003 року робив телефон особистим чере�
 - **Фото як аксесуар.** Вбудованої камери немає. Окрема QuickPic IQP-500 зі спалахом під’єднується до телефона й робить VGA-знімки.
 
 Джерела: [Siemens — повідомлення до CeBIT 2003, передрук GSMOnline](https://gsmonline.pl/artykuly/szczegoly-techniczne-telefonu-siemens-m55), [інструкція Siemens M55: Dynamic Light](https://siemens.manymanuals.pl/mobile-phones/be-inspired-m55/users-guide-33286/39), [інструкція Siemens: камера й технічні дані, с. 98 та 124](https://www.instructionsmanuals.com/sites/default/files/2019-05/Siemens-M55-es.pdf).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_m55-407.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/m55/).

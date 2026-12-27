@@ -12,8 +12,10 @@ storageMb: 11
 storageExpandable: "RS-MMC, картка на 32 МБ у комплекті"
 camera:
   rear: "1.3 Мп (1280 × 960), 5-кратний цифровий зум, відеозйомка"
+  front: "Немає"
 battery:
   mah: 750
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["Bluetooth 1.2", "IrDA"]
@@ -47,3 +49,5 @@ S65 став спробою Siemens поєднати бізнес-телефон
 Джерело: [Siemens S65 Data Sheet, 2004 — камера, аксесуари й органайзер](https://fitxers.oriolrius.cat/1326/s65.pdf).
 
 [Порівняти Siemens S65 і Nokia 6230](/compare/?a=siemens-s65&b=nokia-6230).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/siemens_s65-700.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/s65/).

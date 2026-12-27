@@ -2,9 +2,14 @@
 brand: Siemens
 model: Xelibri 8
 year: 2003
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 dateAdded: '2026-11-09'
 milestone: "A pendant phone with voice control and built-in VHF radio"
 display:
+  resolution: "101 × 80 px"
   type: "Colour, 4096 colours"
 weightGrams: 67
 connectivity:
@@ -39,3 +44,5 @@ The Xelibri 8 closed the brand’s second collection as a pendant phone. It was 
 There was more beneath the accessory-like exterior: the phone supported voice control and included a VHF radio for music. The Xelibri 8 came in Diamond pink and Silver glam, blending communication with a piece of jewellery.
 
 Source: [Mobile Phone Museum — Xelibri 8](https://www.mobilephonemuseum.com/phone-detail/xelibri-8).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_xelibri_8-554.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/xelibri8/).

@@ -3,6 +3,12 @@ brand: Nokia
 model: "5510"
 year: 2001
 formFactor: candybar
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
+battery:
+  type: "Li-Ion"
 dateAdded: "2026-11-08"
 milestone: Горизонтальна клавіатура й музика навколо маленького екрана
 display:
@@ -25,3 +31,5 @@ os: "Власна платформа Nokia"
 64 МБ призначені для музики; перенесення треків пов’язане з Nokia Audio Manager. Це музичний телефон до епохи Walkman, а не повноцінний кишеньковий комп’ютер.
 
 [Джерело виробника](https://www.globenewswire.com/news-release/2001/10/11/1845156/0/en/Nokia-introduces-a-new-entertainment-category-for-mobile-phones.html) · [Mobile Phone Museum](https://mobilephonemuseum.com/phone-detail/nokia-5510).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_5510-284.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5510/).

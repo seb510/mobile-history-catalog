@@ -7,6 +7,10 @@ milestone: "A rugged business phone with GPRS and an infrared port"
 display:
   type: "Monochrome graphical LCD"
   resolution: "101 × 80 px"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 840
   type: Li-ion
@@ -38,3 +42,5 @@ In the catalog, the ME45 represents a period when a mobile phone was also becomi
 
 Source: [Original Siemens S45 / ME45 brochure, 2001](https://manuals.plus/m/8a88f615163f2930749c085e2cc95692459ccb04afc7a3f5af11c544b0dc43f6).
 The ME45 is listed with an 840 mAh Li-ion battery, 99 g weight and 109 × 46 × 21 mm dimensions; the neighbouring S45's figures are not substituted.
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_me45-263.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/me45/).

@@ -10,6 +10,7 @@ display:
 storageMb: 1.5
 battery:
   mah: 700
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900, GPRS Class 8
 weightGrams: 85
@@ -23,6 +24,7 @@ imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
 imageSourceUrl: https://www.mobilephonemuseum.com/phone-detail/a65
 camera:
   rear: No built-in camera; optional QuickPic Camera IQP-500
+  front: "None"
 connectivity:
   - Cable data via DCA-500 / DCA-510 accessories
 os: proprietary (Siemens)
@@ -55,3 +57,5 @@ The next step in this reading route is CX65, with an integrated camera, a larger
 [Continue this route: CX65](/en/phones/siemens-cx65/) · [Compare](/en/compare/?a=siemens-a65&b=siemens-cx65)
 
 Sources: [Siemens — A65 User’s Guide](https://www.manualslib.com/manual/152396/Siemens-A65.html), [Siemens — A65 technical information](https://www.manualslib.com/manual/2120476/Siemens-A65-Puma.html?page=9).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_a65-849.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/a65/).

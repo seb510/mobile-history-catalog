@@ -9,6 +9,8 @@ display:
   resolution: 800 × 352 / 240 × 320
   type: Внутрішній і зовнішній кольорові екрани
 storageMb: 128
+ramMb: 128
+chipset: "ARM11, 332 МГц"
 battery:
   mah: 1500
   type: BP-4L
@@ -44,6 +46,7 @@ gallery:
     caption: Nokia 9210i, 9500 і E90 Communicator в одному кадрі.
 camera:
   rear: 3,2 МП, автофокус, спалах
+  front: "QVGA для відеодзвінків"
 storageExpandable: microSD, до 2 ГБ за початковою специфікацією
 ---
 
@@ -54,3 +57,5 @@ storageExpandable: microSD, до 2 ГБ за початковою специфі
 Quickoffice відкривав документи Word, таблиці Excel і презентації PowerPoint. Пошта й браузер користувалися Wi‑Fi або 3G з HSDPA, а вбудований GPS працював із картами. За корпус із двома екранами й механізмом розкриття доводилося платити вагою: E90 важив 210 г і мав 20 мм завтовшки в закритому стані.
 
 [Посібник Nokia (PDF)](https://img.orange.sk/orange_sk/data/pomoc_a_podpora/Nokia_E90-1_Communicator_UG_en%2Ce.pdf) · [Технічний паспорт Nokia](https://manualzz.com/doc/2635566/nokia-e90-communicator-datasheet) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-e90-communicator).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/E90_Communicator/), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/e90/).

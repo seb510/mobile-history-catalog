@@ -7,8 +7,13 @@ milestone: "Доступний телефон для нових користув
 display:
   type: "монохромний графічний LCD"
   resolution: "96 × 65 px"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
   mah: 850
+  type: "Li-Ion (BL-5C)"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 simType: "Mini-SIM"
@@ -39,3 +44,5 @@ gallery:
 Поруч із мультимедійним Nokia 6230 модель показує інший напрямок розвитку тієї самої компанії у 2003–2004 роках. Мобільна історія складається не лише з флагманів: значущими були й апарати, які робили сам мобільний зв’язок звичним.
 
 Джерела: [Nokia — анонс 1100, 27 серпня 2003](https://www.globenewswire.com/news-release/2003/08/27/1847058/0/en/nokia-1100-phone-offers-reliable-and-affordable-mobile-communications-for-new-growth-markets.html), [Nokia — стратегія Mobile Entry Solutions](https://www.globenewswire.com/news-release/2003/08/27/1847057/0/en/Nokia-launches-Mobile-Entry-Solutions-to-pave-the-way-for-the-next-one-billion-mobile-users.html).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_1100-512.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/1100/).

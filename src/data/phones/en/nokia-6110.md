@@ -6,6 +6,10 @@ dateAdded: "2026-11-15"
 formFactor: candybar
 display:
   type: "Monochrome LCD"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
   removable: true
 network: "GSM 900"
@@ -22,3 +26,5 @@ Nokia announced the 6110 in December 1997 and began volume shipments in early 19
 The 6110 was Nokia’s first phone with Snake. The built-in infrared port let two people play on separate handsets by pointing their ports at each other.
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Nokia 6110 User’s Guide](https://altehandys.de/downloads/man-no-6110.pdf) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-6110)
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6110-8.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6110/).

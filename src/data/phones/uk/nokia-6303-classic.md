@@ -11,11 +11,14 @@ display:
   type: TFT
 camera:
   rear: 3,2 Мп, автофокус, подвійний світлодіодний спалах
+  front: "Немає"
   video: VGA, до 15 кадрів/с
 storageMb: 17
 storageExpandable: microSD, до 4 ГБ
+ramMb: 32
 battery:
   mah: 1050
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900
 connectivity:
@@ -49,3 +52,5 @@ Nokia 6303 classic продовжила ідею [Nokia 6300](/phones/nokia-6300
 Камера на 3,2 Мп отримала автофокус і подвійний світлодіодний спалах. На карту microSD можна було записати MP3, а до роз’єму 3,5 мм підключити звичайні дротові навушники для музики й FM-радіо. У тій самій серії [Nokia 6700 classic](/phones/nokia-6700-classic/) пропонувала 3G, тоді як 6303 виходила в інтернет через EDGE.
 
 [Анонс Nokia](https://www.globenewswire.com/news-release/2009/01/29/1859090/0/en/new-arrivals-in-the-world-s-most-successful-mobile-phone-range.html) · [Технічний паспорт Nokia (PDF)](https://docs.rs-online.com/9010/0900766b80daa527.pdf).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6303_classic/), [GSMArena](https://www.gsmarena.com/nokia_6303_classic-2658.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6303classic/).

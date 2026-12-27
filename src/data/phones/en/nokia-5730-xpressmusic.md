@@ -13,6 +13,8 @@ camera:
   rear: "3.2 MP, LED flash"
   front: "For video calls"
 storageExpandable: "microSD, up to 16 GB (8 GB in the box)"
+ramMb: 128
+chipset: "ARM11, 369 MHz"
 battery:
   mah: 1000
   type: "Li-Ion, BL-4U"
@@ -47,3 +49,5 @@ Nokia announced the 5730 XpressMusic on 11 March 2009, and it reached shops that
 Reviewers praised the keyboard and build, but noted that the large D-pad crowds the soft keys. In the UK it launched at £289 SIM-free.
 
 Sources: [Wikipedia: Nokia 5730 XpressMusic](https://en.wikipedia.org/wiki/Nokia_5730_XpressMusic), [GSMArena review](https://www.gsmarena.com/nokia_5730_xpressmusic-review-385.php), [TechRadar review](https://www.techradar.com/reviews/phones/mobile-phones/nokia-5730-xpressmusic-647056/review).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5730_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5730_xpressmusic-2743.php).

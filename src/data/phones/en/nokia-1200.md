@@ -9,7 +9,12 @@ unitsSoldMillions: 150
 display:
   type: monochrome LCD with green backlight
   resolution: "96 × 68 px"
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
+  mah: 700
   type: "BL-5CA Li-ion"
   removable: true
 network: "GSM 900/1800 · GSM 850/1900 (1200b)"
@@ -30,3 +35,5 @@ Nokia designed the 1200 for households that might share a single handset. It off
 Nokia announced it in 2007 at an estimated €35 before taxes and subsidies. Nokia Conversations later put sales at approximately 150 million units.
 
 Sources: [Nokia launch announcement](https://www.sec.gov/Archives/edgar/data/924613/000110465907044480/a07-13395_16k.htm) · [Nokia service manual](https://www.ifixit.com/Document/PkNFHfD32fH2PkVt/Nokia-1200_1208-lvl-1_2-SM.pdf) · [Sales retrospective](https://blogs.windows.com/devices/2013/04/03/40-years-of-mobile-phones/).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_1200-1976.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/1200/).

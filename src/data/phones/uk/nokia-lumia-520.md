@@ -15,8 +15,10 @@ storageMb: 8192
 storageExpandable: "microSD, до 64 ГБ"
 camera:
   rear: "5 МП, відео 720p"
+  front: "Немає"
 battery:
   mah: 1430
+  type: "Li-Ion"
   removable: true
 network: "GSM/GPRS/EDGE 850/900/1800/1900 + HSPA 900/2100"
 connectivity: ["Wi-Fi 802.11b/g/n", "Bluetooth 3.0 (на старті)", "GPS / A-GPS", "Micro-USB 2.0", "аудіороз’єм 3,5 мм"]
@@ -48,3 +50,5 @@ Lumia 520 анонсували 25 лютого 2013 року як найдост
 Таблиця відділяє систему на старті від подальших оновлень. Зокрема, у початковому анонсі вказано Bluetooth 3.0; можливості пізнішого програмного забезпечення не слід переносити на перші продані апарати. Історична роль 520 — спроба розширити аудиторію Windows Phone ціною й знайомими сервісами, без потреби називати її найуспішнішою за непідтвердженим показником.
 
 Джерела: [Nokia — запуск Lumia 520 і початкові характеристики](https://blogs.windows.com/devices/2013/02/25/have-more-fun-with-the-nokia-lumia-520/), [Microsoft — анонси MWC 2013](https://blogs.windows.com/windowsexperience/2013/02/25/nokia-announces-new-phones-apps-partnerships/).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_lumia_520-5322.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/lumia520/).

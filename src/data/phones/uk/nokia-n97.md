@@ -11,9 +11,12 @@ display:
   type: Резистивний сенсорний TFT
 camera:
   rear: 5 Мп, Carl Zeiss Tessar, подвійний світлодіодний спалах
+  front: "VGA для відеодзвінків"
   video: VGA, до 30 кадрів/с
 storageMb: 32768
 storageExpandable: microSD, до 16 ГБ
+ramMb: 128
+chipset: "ARM11, 434 МГц"
 battery:
   mah: 1500
   type: BP-4L
@@ -51,3 +54,5 @@ gallery:
 У 2009 році Nokia зробила ставку на домашній екран із віджетами. Погода, календар і ярлики могли бути під рукою ще до відкриття меню S60. Вбудованих 32 ГБ вистачало для великої музичної бібліотеки, а карта microSD додавала місце для фото й відео.
 
 [Nokia N97 — технічний паспорт Nokia (PDF)](https://files.dinside.no/0/2843200.pdf).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N97/), [GSMArena](https://www.gsmarena.com/nokia_n97-2615.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n97/).

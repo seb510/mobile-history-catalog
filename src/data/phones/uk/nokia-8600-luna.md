@@ -2,6 +2,16 @@
 brand: Nokia
 model: 8600 Luna
 year: 2007
+camera:
+  rear: "2 МП (1600 × 1200)"
+  front: "Немає"
+storageExpandable: "Немає"
+display:
+  resolution: "240 × 320 px"
+storageMb: 100
+battery:
+  mah: 900
+  type: "Li-Ion"
 dateAdded: '2026-11-09'
 formFactor: slider
 milestone: "Димчасте скло й пульсувальне світло над клавіатурою"
@@ -31,3 +41,5 @@ os: "Series 40 3rd Edition, Feature Pack 1"
 Підсвічування м’яко пульсувало крізь скло, а назва Luna відсилала до місячного світла. Nokia також називала модель своєю першою з портом micro-USB: він об’єднував заряджання, аудіо та передавання даних. На старті телефон коштував близько €700.
 
 Джерела: [Mobile Phone Museum — Nokia 8600 Luna](https://www.mobilephonemuseum.com/phone-detail/8600-luna).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/8600_Luna/), [GSMArena](https://www.gsmarena.com/nokia_8600_luna-1995.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/8600luna/).

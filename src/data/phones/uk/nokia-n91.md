@@ -14,6 +14,7 @@ storageMb: 4096
 camera:
   rear: "2 МП (1600 × 1200)"
   front: "0,3 МП для відеодзвінків"
+storageExpandable: "Немає"
 battery:
   mah: 900
   type: "BL-5C"
@@ -49,3 +50,5 @@ gallery:
 Телефон підтримував і GSM, і мережі третього покоління (UMTS), а також Wi-Fi — рідкісне поєднання для 2006 року. Батарея BL-5C знімна, а голосова камера 0,3 МП на передній панелі призначалася для відеодзвінків у мережах 3G.
 
 [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-n91)
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_n91-1154.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n91/).

@@ -8,6 +8,8 @@ display:
   type: AMOLED
   resolution: 360 × 640 (nHD)
 storageMb: 350
+ramMb: 256
+chipset: "ARM11, 680 МГц"
 battery:
   mah: 1200
   type: Li-ion, BL-5K
@@ -47,3 +49,5 @@ X7-00 був ставкою Nokia на розваги: 4-дюймовий AMOLED
 Це X7-00 2011 року, а не пізніша Android-модель Nokia X7. Внутрішні 350 МБ не включають комплектну картку 8 ГБ; Full Focus не означає автофокус. Ємність батареї наведено за специфікацією Nokia — 1200 мА·год.
 
 Джерела: [Nokia — X7-00 specifications](https://cdn.cnetcontent.com/ea/b4/eab425e4-669e-4e65-958a-52d757cd218a.pdf), [Nokia — launch](https://blogs.windows.com/devices/2011/04/12/launch-nokia-x7/), [Nokia — Symbian Anna](https://blogs.windows.com/devices/2011/04/12/announcing-symbian-anna-aka-pr2/).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/X7-00/), [GSMArena](https://www.gsmarena.com/nokia_x7_00-3664.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/x7/).

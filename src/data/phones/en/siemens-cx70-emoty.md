@@ -8,8 +8,8 @@ milestone: First phone with sensor-controlled emotional 3D characters
 display: {"resolution":"132 × 176 px","type":"TFT, 65K colors"}
 storageMb: 9.5
 storageExpandable: "None"
-camera: {"rear":"VGA (640 × 480), video"}
-battery: {"mah":750}
+camera: {"rear":"VGA (640 × 480), video", front: "None" }
+battery: {"mah":750, type: "Li-Ion" }
 network: GSM 900/1800/1900, GPRS class 10
 connectivity:
   - Infrared port
@@ -36,3 +36,5 @@ It was unveiled in Q3 2004, going on sale in Europe and the Asia-Pacific region 
 The available photos show the front of the case; the stroke/shake sensors themselves sit on the side panels and aren't visible in these frames — from the front, a CX70 Emoty is nearly indistinguishable from a regular CX70.
 
 Sources: [Engadget — Siemens gets emo with their CX70 Emoty cellphone](https://www.engadget.com/2004-09-13-siemens-gets-emo-with-their-cx70-emoty-cellphone.html), [PhoneArena — CX70 Emoty, first handset with sensor-controlled emotional communication](https://www.phonearena.com/news/CX70-Emoty---first-handset-with-sensor-controlled-emotional-communication_id399), [Phone Scoop — Siemens CX66 / CX65 / CX70](https://www.phonescoop.com/phones/phone.php?p=473).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_cx70_emoty-885.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/cx70emoty/).

@@ -15,6 +15,7 @@ milestone: "A clamshell that springs open at the press of a button"
 network: "GSM 900/1800/1900 (US version 850/1800/1900), EDGE"
 camera:
   rear: "1.3 MP"
+  front: "None"
 storageNote: "11 MB"
 storageExpandable: "microSD up to 2 GB"
 connectivity:
@@ -23,6 +24,7 @@ connectivity:
   - "USB (Pop-Port)"
   - "FM radio"
 battery:
+  type: "Li-Ion"
   removable: true
 dateAdded: "2026-12-13"
 image: "/images/phones/nokia-6131/gold-open.webp"
@@ -45,3 +47,5 @@ Nokia introduced the 6131 on 13 February 2006 at 3GSM World Congress in Barcelon
 Shipments began in the second quarter of 2006, with a North American version announced separately. The later 6131 NFC was one of the first phones with that technology.
 
 Sources: [Nokia — 6131 and 6070 announcement (GlobeNewswire, 13 February 2006)](https://rss.globenewswire.com/news-release/2006/02/13/1848101/0/en/nokia-adds-two-feature-rich-handsets-to-growing-mid-range-portfolio.html), [GSMArena — Nokia 6131 review](https://www.gsmarena.com/nokia_6131-review-94.php).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6131-1434.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6131/).

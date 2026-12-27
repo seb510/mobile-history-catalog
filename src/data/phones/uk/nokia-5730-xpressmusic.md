@@ -13,6 +13,8 @@ camera:
   rear: "3,2 Мп, LED-спалах"
   front: "Для відеодзвінків"
 storageExpandable: "microSD, до 16 ГБ (8 ГБ у комплекті)"
+ramMb: 128
+chipset: "ARM11, 369 МГц"
 battery:
   mah: 1000
   type: "Li-Ion, BL-4U"
@@ -47,3 +49,5 @@ Nokia анонсувала 5730 XpressMusic 11 березня 2009 року, а 
 Оглядачі хвалили клавіатуру й збірку, але закидали, що великий D-pad затуляє софт-клавіші. У Британії стартова ціна без контракту становила £289.
 
 Джерела: [Вікіпедія — Nokia 5730 XpressMusic](https://en.wikipedia.org/wiki/Nokia_5730_XpressMusic), [GSMArena — огляд](https://www.gsmarena.com/nokia_5730_xpressmusic-review-385.php), [TechRadar — огляд](https://www.techradar.com/reviews/phones/mobile-phones/nokia-5730-xpressmusic-647056/review).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5730_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5730_xpressmusic-2743.php).

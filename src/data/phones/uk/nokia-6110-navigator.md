@@ -21,6 +21,8 @@ connectivity:
   - "GPS (A-GPS)"
   - "Bluetooth 2.0"
   - "USB (mini-USB)"
+storageMb: 40
+chipset: "ARM11, 369 МГц"
 battery:
   removable: true
 dateAdded: "2026-12-13"
@@ -44,3 +46,5 @@ gallery:
 У продажу телефон з’явився влітку 2007 року. Його наступницею стала 6210 Navigator.
 
 Джерела: [Nokia — анонс на 3GSM 2007 (ecoustics)](https://www.ecoustics.com/products/nokia-6110-navigator-mobile-phone/), [Engadget, 12.02.2007](https://www.engadget.com/2007/02/12/nokias-6110-quad-band-hsdpa-gps-navigator/), [All About Symbian — огляд 6110 Navigator](https://allaboutsymbian.com/reviews/item/Nokia_6110_Navigator_Review.php).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6110_Navigator/), [GSMArena](https://www.gsmarena.com/nokia_6110_navigator-1861.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6110navigator/).

@@ -9,6 +9,8 @@ display:
   type: "TFT"
 camera:
   rear: "5 MP · Carl Zeiss · autofocus"
+  front: "QVGA для відеодзвінків"
+chipset: "ARM11, 600 МГц"
 battery:
   mah: 1050
   removable: true
@@ -39,3 +41,5 @@ milestone: "Вигнутий кнопковий корпус, GPS і камер�
 Nokia 6720 classic мала злегка вигнутий корпус і звичну цифрову клавіатуру. Під ними працювала S60: можна було встановлювати сумісні програми, користуватися GPS і знімати на 5-мегапіксельну камеру з автофокусом. Зовнішньо стриманий телефон поєднував функції смартфона з керуванням кнопками.
 
 [Nokia · 6720 classic data sheet](https://media.corporate-ir.net/media_files/irol/10/107224/data_sheets/data_sheet_nokia_6720_classic.pdf) · [Nokia · 6720 classic introduction](https://blogs.windows.com/devices/2009/02/16/nokia-6720-classic-quietly-breaks-the-mould/)
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6720_classic/), [GSMArena](https://www.gsmarena.com/nokia_6720_classic-2686.php).

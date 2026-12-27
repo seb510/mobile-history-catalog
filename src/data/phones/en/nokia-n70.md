@@ -14,8 +14,10 @@ storageExpandable: "RS-MMC / MMC-Mobile"
 camera:
   rear: "2 MP with flash"
   front: "VGA (for video calls)"
+storageMb: 22
 battery:
   mah: 970
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 + UMTS/3G 2100 MHz"
 connectivity: ["Bluetooth", "USB (Pop-Port)", "FM radio"]
@@ -47,3 +49,5 @@ Nokia also considered what happened after capture. XpressTransfer copied new pho
 The N70 brought these capabilities to the Nseries in a more compact, conventional form. This does not establish a particular sales ranking, but it shows how photography, video calling and installable applications gradually became familiar features of keypad smartphones.
 
 Sources: [Nokia — N70 announcement](https://www.globenewswire.com/news-release/2005/04/27/1847754/0/en/slide-and-shoot-with-the-nokia-n70-the-smallest-3g-series-60-smartphone-with-2-megapixel-camera.html), [Nokia — the first Nseries range](https://www.globenewswire.com/news-release/2005/04/27/1847784/0/en/Nokia-launches-Nokia-Nseries-branded-multimedia-device-range.html).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N70/), [GSMArena](https://www.gsmarena.com/nokia_n70-1153.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n70/).

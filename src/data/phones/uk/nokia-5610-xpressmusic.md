@@ -14,6 +14,7 @@ camera:
   front: "VGA для відеодзвінків"
 storageMb: 20
 storageExpandable: "microSD, до 4 ГБ"
+ramMb: 32
 battery:
   mah: 900
   type: "Li-Ion, BP-5M"
@@ -44,3 +45,5 @@ Nokia показала 5610 XpressMusic 29 серпня 2007 року в Лон�
 Бокові вставки фарбували в червоний, синій, білий чи рожевий. Телефон оцінювали в 300 євро без податків і субсидій. Пізніше в частини апаратів виявили дефект екрана: T-Mobile у США тимчасово зупиняла продажі.
 
 Джерела: [Nokia — анонс 29.08.2007 (Phys.org)](https://phys.org/news/2007-08-nokia-unveils-devices-optimized-music.html), [Engadget — анонс 5310 і 5610](https://www.engadget.com/2007/08/29/nokia-announces-xpressmusic-5310-and-5610/), [GSMArena — характеристики](https://www.gsmarena.com/nokia_5610_xpressmusic-2086.php).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5610_XpressMusic/).

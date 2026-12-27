@@ -14,8 +14,10 @@ storageExpandable: "RS-MMC / MMC-Mobile"
 camera:
   rear: "2 МП з фотоспалахом"
   front: "VGA (для відеодзвінків)"
+storageMb: 22
 battery:
   mah: 970
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 + UMTS/3G 2100 МГц"
 connectivity: ["Bluetooth", "USB (Pop-Port)", "FM-радіо"]
@@ -47,3 +49,5 @@ Nokia продумувала й подальшу роботу з відзнят�
 У Nseries N70 пропонував ці можливості в компактнішій класичній формі. Це не доводить конкретного рейтингу продажів, але показує, як фотографія, відеозв’язок і встановлювані програми поступово ставали звичними функціями кнопкового смартфона.
 
 Джерела: [Nokia — анонс N70](https://www.globenewswire.com/news-release/2005/04/27/1847754/0/en/slide-and-shoot-with-the-nokia-n70-the-smallest-3g-series-60-smartphone-with-2-megapixel-camera.html), [Nokia — перша лінійка Nseries](https://www.globenewswire.com/news-release/2005/04/27/1847784/0/en/Nokia-launches-Nokia-Nseries-branded-multimedia-device-range.html).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N70/), [GSMArena](https://www.gsmarena.com/nokia_n70-1153.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/n70/).

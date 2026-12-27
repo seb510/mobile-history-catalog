@@ -9,7 +9,12 @@ unitsSoldMillions: 150
 display:
   type: монохромний LCD із зеленим підсвічуванням
   resolution: "96 × 68 px"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
+  mah: 700
   type: "BL-5CA Li-ion"
   removable: true
 network: "GSM 900/1800 · GSM 850/1900 (1200b)"
@@ -30,3 +35,5 @@ Nokia 1200 розробляли з урахуванням того, що одн�
 Модель анонсували 2007 року з орієнтовною ціною €35 до податків і субсидій. За ретроспективою Nokia Conversations, продажі сягнули приблизно 150 млн апаратів.
 
 Джерела: [Анонс Nokia](https://www.sec.gov/Archives/edgar/data/924613/000110465907044480/a07-13395_16k.htm) · [Сервісний посібник Nokia](https://www.ifixit.com/Document/PkNFHfD32fH2PkVt/Nokia-1200_1208-lvl-1_2-SM.pdf) · [Тираж](https://blogs.windows.com/devices/2013/04/03/40-years-of-mobile-phones/).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_1200-1976.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/1200/).

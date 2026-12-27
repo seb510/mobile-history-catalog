@@ -5,6 +5,7 @@ year: 2000
 formFactor: candybar
 milestone: "Бізнес-телефон із WAP та швидшим передаванням даних HSCSD"
 display:
+  resolution: "96 × 60 px"
   type: "монохромний графічний LCD"
 network: "GSM 900/1800 (dual-band)"
 connectivity:
@@ -12,6 +13,12 @@ connectivity:
   - "HSCSD до 43,2 кбіт/с"
   - "IrDA"
 os: "власна платформа Nokia"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
+battery:
+  type: "Li-Ion"
 image: https://upload.wikimedia.org/wikipedia/commons/6/64/Nokia_6210.jpg
 imageCredit: "Фото: Timak, суспільне надбання, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_6210.jpg
@@ -26,3 +33,5 @@ Nokia вказувала для HSCSD швидкість до 43,2 кбіт/с. 
 Джерела: [Nokia — технічні характеристики 6210, архів виробника](https://web.archive.org/web/20010331041118/http://www.nokia.com/phones/6210/specifications.html), [Mobile Phone Museum — Nokia 6210](https://www.mobilephonemuseum.com/phone-detail/nokia-6210), [Nokia 6210 на Wikimedia Commons — суспільне надбання](https://commons.wikimedia.org/wiki/File:Nokia_6210.jpg).
 
 [Порівняти Nokia 6210 і Nokia 7110](/compare/?a=nokia-6210&b=nokia-7110).
+
+Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_6210-12.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6210/).

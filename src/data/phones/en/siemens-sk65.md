@@ -9,8 +9,13 @@ display:
   type: Colour TFT, 65K colours
   resolution: 132 × 176 px
 storageMb: 30
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
   mah: 750
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
@@ -55,3 +60,5 @@ The niche was narrow, but the rotating keyboard remains a memorable Siemens Mobi
 Total memory was 64 MB, with around 30 MB available for user data. The technical portrait lists the latter figure.
 
 Sources: [Siemens SK65 announcement from August 2004](https://www.itrn.ru/news/detail.php?id=40469), [Mobile Phone Museum description and documentation archive](https://www.mobilephonemuseum.com/phone-detail/siemens-sk65).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_sk65-861.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/sk65/).

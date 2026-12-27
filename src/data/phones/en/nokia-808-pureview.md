@@ -14,6 +14,8 @@ storageMb: 16384
 camera:
   rear: "41 MP sensor, Carl Zeiss optics, autofocus, xenon flash"
   front: VGA
+ramMb: 512
+simType: "Micro-SIM"
 battery:
   mah: 1400
   type: BV-4D
@@ -46,3 +48,5 @@ The Nokia 808 PureView arrived in 2012 with a 41-megapixel sensor, Carl Zeiss op
 A physical shutter button and a prominent camera housing defined how the phone looked and handled. It ran Nokia Belle Feature Pack 1 and was Nokia’s final Symbian device, according to the company’s annual report.
 
 Sources · [Nokia · 808 PureView introduction](https://blogs.windows.com/devices/2012/02/27/nokia-808-pureview-revolutionary-camera-technology-great-smartphone/) · [Nokia · 808 PureView data sheet](https://printreranduri.eu/wp-content/uploads/Nokia-808-PureView-Data-Sheet.pdf) · [Nokia · 2012 annual report](https://www.nokia.com/system/files/files/nokia-in-2012-pdf_0.pdf).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_808_pureview-4577.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/808pureview/).

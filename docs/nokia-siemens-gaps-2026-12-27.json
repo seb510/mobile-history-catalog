@@ -1,0 +1,3355 @@
+{
+ "checkedAt": "2026-12-27",
+ "sources": {
+  "F": "Nokia Developer / Forum Nokia, official device specifications (Internet Archive)",
+  "A": "GSMArena (Internet Archive copy)",
+  "C": "GSMchoice",
+  "M": "Mobile-review data sheet"
+ },
+ "models": [
+  {
+   "id": "nokia-1100",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_1100-512.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/1100/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-1100-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion (BL-5C)",
+     "en": "Li-Ion (BL-5C)",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-1110",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_1110-1187.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/1110/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "96 × 68 px",
+     "en": "96 × 68 px",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-1200",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_1200-1976.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/1200/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 700,
+     "en": 700,
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5110",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5110-7.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5110/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5510",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5510-284.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5510/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6110",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6110-8.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6110/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6210",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6210-12.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6210/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-6210-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "96 × 60 px",
+     "en": "96 × 60 px",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6800",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6800-369.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6800/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6800/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-6800-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "128 × 128 px",
+     "en": "128 × 128 px",
+     "sources": [
+      "F",
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-7110",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_7110-15.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/7110/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "96 × 65 px",
+     "en": "96 × 65 px",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "IrDA"
+     ],
+     "en": [
+      "IrDA"
+     ],
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-8810",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_8810-20.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/8810/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 600,
+     "en": 600,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "NiMH",
+     "en": "NiMH",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "IrDA"
+     ],
+     "en": [
+      "IrDA"
+     ],
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n-gage",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n_gage-390.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/ngage/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-c55",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_c55-336.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/c55/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-m50",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_m50-324.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/m50/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-me45",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_me45-263.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/me45/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-s10",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_s10-86.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/s10/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 1800,
+     "en": 1800,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-sk65",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_sk65-861.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/sk65/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-sl45i",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_sl45i-265.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/sl45i/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/siemens/siemens-sl45i-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "101 × 80 px",
+     "en": "101 × 80 px",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "IrDA"
+     ],
+     "en": [
+      "IrDA"
+     ],
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-sl55",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_sl55-380.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/sl55/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-xelibri-2",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_xelibri_2-507.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/xelibri2lunar/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "101 × 65 px",
+     "en": "101 × 65 px",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 650,
+     "en": 650,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-xelibri-8",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_xelibri_8-554.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/xelibri8/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.rear",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "101 × 80 px",
+     "en": "101 × 80 px",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-3250",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_3250-1296.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3250/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-3650",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_3650-345.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3650/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5140",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5140-587.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5140/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-5140-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 760,
+     "en": 760,
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion (BL-5B)",
+     "en": "Li-Ion (BL-5B)",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5220-xpressmusic",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5220_xpressmusic-2349.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5220/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5220_XpressMusic/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 32,
+     "en": 32,
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5300-xpressmusic",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5300-1718.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5300/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5300_XpressMusic/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageMb",
+     "uk": 7,
+     "en": 7,
+     "sources": [
+      "F",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5310-xpressmusic",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5310_xpressmusic-2087.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5310/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-500",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_500-4085.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/500/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6131",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6131-1434.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6131/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6230",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6230-566.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6230/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-6230-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "MMC",
+     "en": "MMC",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6230i",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6230i-1087.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6230i/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6233",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6233-1387.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6233/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6260",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6260-815.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6260/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-6260-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 760,
+     "en": 760,
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion (BL-4C)",
+     "en": "Li-Ion (BL-4C)",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6300",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6300-1800.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6300/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6303-classic",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6303_classic-2658.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6303classic/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6303_classic/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 32,
+     "en": 32,
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6600",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6600-454.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6600/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6700-classic",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6700_classic-2659.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6700classic/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-7280",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_7280-884.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/7280/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-7600",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_7600-538.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/7600/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-7600-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "128 × 160 px",
+     "en": "128 × 160 px",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "camera.rear",
+     "uk": "VGA (0,3 МП)",
+     "en": "VGA (0.3 MP)",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 850,
+     "en": 850,
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-7610",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_7610-703.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/7610/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-7610-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion (BL-5C)",
+     "en": "Li-Ion (BL-5C)",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-7710",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_7710-921.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/7710/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/nokia/nokia-7710-en.shtml"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/7710/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.rear",
+     "uk": "1 МП (1152 × 864)",
+     "en": "1 MP (1152 × 864)",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 1300,
+     "en": 1300,
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BP-5L)",
+     "en": "Li-Po (BP-5L)",
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Bluetooth",
+      "USB (Pop-Port)"
+     ],
+     "en": [
+      "Bluetooth",
+      "USB (Pop-Port)"
+     ],
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-7900-prism",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_7900_prism-2051.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/7900prism/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/7900_Prism/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "240 × 320 px",
+     "en": "240 × 320 px",
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.rear",
+     "uk": "2 МП (1600 × 1200)",
+     "en": "2 MP (1600 × 1200)",
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 850,
+     "en": 850,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageMb",
+     "uk": 920,
+     "en": 920,
+     "sources": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Bluetooth 2.0 + EDR",
+      "micro-USB"
+     ],
+     "en": [
+      "Bluetooth 2.0 + EDR",
+      "micro-USB"
+     ],
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-8600-luna",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_8600_luna-1995.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/8600luna/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/8600_Luna/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "240 × 320 px",
+     "en": "240 × 320 px",
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.rear",
+     "uk": "2 МП (1600 × 1200)",
+     "en": "2 MP (1600 × 1200)",
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageMb",
+     "uk": 100,
+     "en": 100,
+     "sources": [
+      "F",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-8800",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_8800-1144.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/8800/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/8800/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "208 × 208 px",
+     "en": "208 × 208 px",
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "camera.rear",
+     "uk": "SVGA (0,5 МП)",
+     "en": "SVGA (0.5 MP)",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageMb",
+     "uk": 50,
+     "en": 50,
+     "sources": [
+      "F",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-asha-311",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_asha_311-4802.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/asha311/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128,
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-lumia-520",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_lumia_520-5322.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/lumia520/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-lumia-630",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_lumia_630-6232.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/lumia630/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Wi-Fi 802.11b/g/n",
+      "Bluetooth 4.0",
+      "micro-USB 2.0"
+     ],
+     "en": [
+      "Wi-Fi 802.11b/g/n",
+      "Bluetooth 4.0",
+      "micro-USB 2.0"
+     ],
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-lumia-800",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_lumia_800-4240.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/lumia800/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Wi-Fi 802.11b/g/n",
+      "Bluetooth 2.1 + EDR",
+      "micro-USB 2.0"
+     ],
+     "en": [
+      "Wi-Fi 802.11b/g/n",
+      "Bluetooth 2.1 + EDR",
+      "micro-USB 2.0"
+     ],
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-a65",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_a65-849.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/a65/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-c65",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_c65-702.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/c65/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-c72",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_c72-1259.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/c72/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-cx65",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_cx65-657.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/cx65/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-cx70-emoty",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_cx70_emoty-885.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/cx70emoty/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-cx75",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_cx75-1099.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/cx75/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-m55",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_m55-407.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/m55/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-m65",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_m65-701.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/m65/"
+    ],
+    "M": [
+     "Mobile-review",
+     "https://mobile-review.com/phonemodels/siemens/siemens-m65-en.shtml"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageMb",
+     "uk": 11,
+     "en": 11,
+     "sources": [
+      "A",
+      "C",
+      "M"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-me75",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_me75-1324.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/me75/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-s55",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_s55-343.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/s55/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "siemens-s65",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/siemens_s65-700.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/siemens/s65/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-lumia-920",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_lumia_920-4967.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/lumia920/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Wi-Fi 802.11a/b/g/n",
+      "Bluetooth",
+      "micro-USB 2.0"
+     ],
+     "en": [
+      "Wi-Fi 802.11a/b/g/n",
+      "Bluetooth",
+      "micro-USB 2.0"
+     ],
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n91",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n91-1154.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/n91/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-e90",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/E90_Communicator/"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/e90/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "QVGA для відеодзвінків",
+     "en": "QVGA for video calls",
+     "sources": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128,
+     "sources": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 332 МГц",
+     "en": "ARM11, 332 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6720-classic",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6720_classic/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6720_classic-2686.php"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "QVGA для відеодзвінків",
+     "en": "QVGA for video calls",
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 600 МГц",
+     "en": "ARM11, 600 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n93",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N93/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n93-1551.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/n93/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "CIF для відеодзвінків",
+     "en": "CIF for video calls",
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.mah",
+     "uk": 1100,
+     "en": 1100,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 64,
+     "en": 64,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 332 МГц",
+     "en": "ARM11, 332 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n97",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N97/"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/n97/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n97-2615.php"
+    ]
+   },
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "VGA для відеодзвінків",
+     "en": "VGA for video calls",
+     "sources": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 434 МГц",
+     "en": "ARM11, 434 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-3310-2017",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_3310_(2017)-8597.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/33102017/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n70",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n70-1153.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/n70/"
+    ],
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N70/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "storageMb",
+     "uk": 22,
+     "en": 22,
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n95",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n95-1716.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/n95/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5320-xpressmusic",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5320_XpressMusic/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5320_xpressmusic-2348.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/5320/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "storageMb",
+     "uk": 140,
+     "en": 140,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128,
+     "sources": [
+      "F",
+      "C"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 369 МГц",
+     "en": "ARM11, 369 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5630-xpressmusic",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5630_XpressMusic/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5630_xpressmusic-2670.php"
+    ]
+   },
+   "fields": [
+    {
+     "field": "storageMb",
+     "uk": 60,
+     "en": 60,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 600 МГц",
+     "en": "ARM11, 600 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n85",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N85/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n85-2496.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/n85/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "storageMb",
+     "uk": 74,
+     "en": 74,
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 369 МГц",
+     "en": "ARM11, 369 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-6110-navigator",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6110_Navigator/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_6110_navigator-1861.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/6110navigator/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "storageMb",
+     "uk": 40,
+     "en": 40,
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 369 МГц",
+     "en": "ARM11, 369 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5330-mobile-tv-edition",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5330_Mobile_TV_Edition/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128,
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5610-xpressmusic",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5610_XpressMusic/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 32,
+     "en": 32,
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5700",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5700_XpressMusic/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5700-1936.php"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 64,
+     "en": 64,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 369 МГц",
+     "en": "ARM11, 369 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-5730-xpressmusic",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5730_XpressMusic/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_5730_xpressmusic-2743.php"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 369 МГц",
+     "en": "ARM11, 369 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-n73",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N73/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_n73-1550.php"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 64,
+     "en": 64,
+     "sources": [
+      "F",
+      "A"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM9, 220 МГц",
+     "en": "ARM9, 220 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-x7",
+   "links": {
+    "F": [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/X7-00/"
+    ],
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_x7_00-3664.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/x7/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 256,
+     "en": 256,
+     "sources": [
+      "F",
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM11, 680 МГц",
+     "en": "ARM11, 680 MHz",
+     "sources": [
+      "F"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nokia-808-pureview",
+   "links": {
+    "A": [
+     "GSMArena",
+     "https://www.gsmarena.com/nokia_808_pureview-4577.php"
+    ],
+    "C": [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/808pureview/"
+    ]
+   },
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 512,
+     "en": 512,
+     "sources": [
+      "A",
+      "C"
+     ]
+    },
+    {
+     "field": "simType",
+     "uk": "Micro-SIM",
+     "en": "Micro-SIM",
+     "sources": [
+      "A",
+      "C"
+     ]
+    }
+   ]
+  }
+ ]
+}

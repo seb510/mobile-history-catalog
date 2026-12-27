@@ -11,9 +11,12 @@ display:
   type: TFT
 camera:
   rear: 1.3 MP
+  front: "None"
 storageExpandable: microSD, up to 2 GB
+storageMb: 7
 battery:
   mah: 820
+  type: "Li-Ion"
   removable: true
 network: GSM 850/900/1800/1900, depending on version
 connectivity:
@@ -54,3 +57,5 @@ Nokia announced the 5300 XpressMusic on 26 September 2006 alongside the 5200, an
 Its white panels with coloured accents make the 5300 easy to recognise. Don’t confuse it with the Nokia 5200: the silhouette is similar, but the 5200 is simpler and was not part of XpressMusic. In the US, T-Mobile sold the phone from 1 March 2007.
 
 Sources: [Mobile Gazette on the 5300 and 5200 announcement](https://www.mobilegazette.com/nokia-5300-5200-06x09x27.htm), [archived Nokia Asia page](https://web.archive.org/web/20061211120649/http://www.nokia-asia.com/nokia/0,,96559,00.html), [Wikipedia: Nokia 5300](https://en.wikipedia.org/wiki/Nokia_5300).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5300_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5300-1718.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5300/).

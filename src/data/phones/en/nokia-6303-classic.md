@@ -11,11 +11,14 @@ display:
   type: TFT
 camera:
   rear: 3.2 MP, autofocus, dual LED flash
+  front: "None"
   video: VGA, up to 15 fps
 storageMb: 17
 storageExpandable: microSD, up to 4 GB
+ramMb: 32
 battery:
   mah: 1050
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900
 connectivity:
@@ -49,3 +52,5 @@ The Nokia 6303 classic carried forward the design of the [Nokia 6300](/en/phones
 Its 3.2 MP camera gained autofocus and a dual LED flash. You could load a microSD card with MP3s and plug ordinary wired headphones into the 3.5 mm jack for music and FM radio. The [Nokia 6700 classic](/en/phones/nokia-6700-classic/) from the same lineup offered 3G, while the 6303 went online over EDGE.
 
 [Nokia announcement](https://www.globenewswire.com/news-release/2009/01/29/1859090/0/en/new-arrivals-in-the-world-s-most-successful-mobile-phone-range.html) · [Nokia data sheet (PDF)](https://docs.rs-online.com/9010/0900766b80daa527.pdf).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6303_classic/), [GSMArena](https://www.gsmarena.com/nokia_6303_classic-2658.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6303classic/).

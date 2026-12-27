@@ -7,6 +7,8 @@ display:
   sizeInches: 2.2
   type: TFT LCD
   resolution: 240 × 320 (QVGA)
+ramMb: 64
+chipset: "ARM11, 369 MHz"
 battery:
   mah: 900
   type: BP-5M
@@ -73,3 +75,5 @@ The phone also captures the era before streaming dominated mobile music: Nokia e
 Standard 3.5 mm headphones connected through the supplied AD-44 adapter, rather than a built-in 3.5 mm socket.
 
 Sources: [Nokia — 5700 XpressMusic specifications](https://cdn.billiger.com/dynimg/lOOoFyCbW4YentimIkGGPbt4H9rycHjeBa9LTdXG2DAzbL-Bmmi6Vbox98pSOv-VgoP0uEplMcf9tvAUpBnNHs/Nokia-5700-Bravo-Edition-weiss-rot-Technische-Details-3264d1.pdf), [Nokia — launch](https://www.sec.gov/Archives/edgar/data/924613/000110465907024010/a07-7067_16k.htm).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5700_XpressMusic/), [GSMArena](https://www.gsmarena.com/nokia_5700-1936.php).

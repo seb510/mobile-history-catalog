@@ -9,8 +9,11 @@ display:
   resolution: 128 × 128 px
 camera:
   rear: 0.3 MP (VGA, 640 × 480)
+  front: "None"
+storageExpandable: "MMC"
 battery:
   mah: 850
+  type: "Li-Ion"
   removable: true
 network: GSM 900/1800/1900 (tri-band), GPRS/EDGE
 connectivity:
@@ -49,3 +52,5 @@ The 6230's value lay in combining capabilities, rather than establishing a first
 Source: [Nokia 6230 announcement — classic design and functionality for mobile professionals](https://www.globenewswire.com/news-release/2003/10/28/1846253/0/en/Nokia-6230-classic-design-and-advanced-functionality-for-mobile-professionals.html).
 
 [Compare Nokia 6230 and Siemens S65](/en/compare/?a=nokia-6230&b=siemens-s65).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6230-566.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6230/).

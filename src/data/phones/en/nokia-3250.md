@@ -14,6 +14,7 @@ storageMb: 10
 storageExpandable: microSD, up to 2 GB per spec
 camera:
   rear: 2 MP, digital zoom
+  front: "None"
 battery:
   mah: 1100
   type: BP-6M
@@ -63,3 +64,5 @@ The mechanism made the use case physically tangible: for calls or texts the phon
 The 3250 launched the XpressMusic line, which later included the Nokia 5700, also featured in this catalogue. The swivel-twist mechanism was a separate way — apart from clamshells and sliders — to adapt a keypad phone to different tasks, setting the 3250 apart from the plain candybars of its generation.
 
 Sources: [Nokia 3250 formally announced with XpressMusic brand, allaboutsymbian.com](https://www.allaboutsymbian.com/news/item/Nokia_3250_formally_announced_with_XpressMusic_brand.php), [Nokia 3250 — specifications, GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [Nokia 3250, Wikipedia](https://en.wikipedia.org/wiki/Nokia_3250).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3250/).

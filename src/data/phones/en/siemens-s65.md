@@ -12,8 +12,10 @@ storageMb: 11
 storageExpandable: "RS-MMC, with a 32 MB card included"
 camera:
   rear: "1.3 MP (1280 × 960), 5× digital zoom, video recording"
+  front: "None"
 battery:
   mah: 750
+  type: "Li-Ion"
   removable: true
 network: "GSM 900/1800/1900 (tri-band)"
 connectivity: ["Bluetooth 1.2", "IrDA"]
@@ -47,3 +49,5 @@ Compared with the Nokia 6230, the S65 reflects a broader direction of the period
 Source: [Siemens S65 Data Sheet, 2004 — camera, accessories and organizer](https://fitxers.oriolrius.cat/1326/s65.pdf).
 
 [Compare the Siemens S65 and Nokia 6230](/en/compare/?a=siemens-s65&b=nokia-6230).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_s65-700.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/s65/).

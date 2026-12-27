@@ -8,6 +8,9 @@ display:
   type: Colour CSTN, 4,096 colours
   resolution: 101 × 80 px
 storageMb: 1.6
+camera:
+  rear: "None"
+  front: "None"
 battery:
   mah: 500
   type: Li-Po
@@ -43,3 +46,5 @@ Despite limited memory and a small battery, the SL55 is remembered for its desig
 Cable connectivity required a separate DCA-500 or DCA-510 accessory. Photography used an external QuickPic IQP-510 module rather than a built-in camera.
 
 Source: [Siemens SL55 manual, Product data and Accessories, pp. 127–128](https://altehandys.de/downloads/man-si-sl55.pdf).
+
+Specifications checked against: [GSMArena](https://www.gsmarena.com/siemens_sl55-380.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/siemens/sl55/).

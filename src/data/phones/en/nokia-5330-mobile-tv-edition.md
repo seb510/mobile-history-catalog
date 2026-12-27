@@ -13,6 +13,7 @@ camera:
   rear: "3.2 MP, fixed focus, LED flash"
 storageMb: 55
 storageExpandable: "microSD, up to 16 GB (1 GB in the box)"
+ramMb: 128
 battery:
   mah: 1000
   type: "Li-Ion, BL-4U"
@@ -52,3 +53,5 @@ Mobile-review notes that the plain 5330 XpressMusic vanished from Nokia’s webs
 The main photo and two renders were provided by the archive owner; the renders are labelled so they are not mistaken for photos of a real phone.
 
 Sources: [Mobile-review on the 5330 XpressMusic / Mobile TV Edition](https://mobile-review.com/review/nokia-5330tv-en.shtml), [PhoneArena announcement](https://www.phonearena.com/news/Nokia-announces-the-5330-Mobile-TV-Edition_id7898), [Wikipedia: Nokia 5330 Mobile TV Edition](https://en.wikipedia.org/wiki/Nokia_5330_Mobile_TV_Edition).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5330_Mobile_TV_Edition/).

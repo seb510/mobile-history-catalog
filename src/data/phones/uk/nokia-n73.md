@@ -14,6 +14,8 @@ storageExpandable: miniSD
 camera:
   rear: "3.2 MP · Carl Zeiss Tessar · AF · LED"
   front: VGA
+ramMb: 64
+chipset: "ARM9, 220 МГц"
 battery:
   mah: 1100
   type: BP-6M
@@ -46,3 +48,5 @@ Nokia N73 представили у квітні 2006 року. Ззаду зс�
 Порівняно з N70 модель отримала більший 2,4-дюймовий дисплей і перейшла на S60 3rd Edition. Фото можна було переглядати на телефоні, надсилати або переносити на комп’ютер. Восени Nokia також анонсувала N73 Music Edition.
 
 Джерела · [Nokia N73 announcement](https://nokia.gcs-web.com/static-files/c9ecf1d1-02ef-49bf-a140-4cd41187c5f4) · [Nokia N73 RM-133 User Guide](https://fcc.report/FCC-ID/QFXRM133/679554.pdf) · [Nokia Q3 2006](https://www.nokia.com/system/files/files/q3-2006-earnings-release-pdf.pdf).
+
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/N73/), [GSMArena](https://www.gsmarena.com/nokia_n73-1550.php).
