@@ -9,7 +9,7 @@ display:
   type: TFT, 256K colours
   resolution: 176 × 208 px
 chipset: ARM9, 235 MHz
-ramMb: 64
+ramMb: 32
 storageMb: 10
 storageExpandable: microSD, up to 2 GB per spec
 camera:
@@ -65,4 +65,4 @@ The 3250 launched the XpressMusic line, which later included the Nokia 5700, als
 
 Sources: [Nokia 3250 formally announced with XpressMusic brand, allaboutsymbian.com](https://www.allaboutsymbian.com/news/item/Nokia_3250_formally_announced_with_XpressMusic_brand.php), [Nokia 3250 — specifications, GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [Nokia 3250, Wikipedia](https://en.wikipedia.org/wiki/Nokia_3250).
 
-Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3250/).
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/3250/), [GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3250/).

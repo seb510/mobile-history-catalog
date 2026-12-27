@@ -11,7 +11,7 @@ display:
   type: "TFT, 16M colours"
 camera:
   rear: "3.2 MP, fixed focus, LED flash"
-storageMb: 55
+storageMb: 70
 storageExpandable: "microSD, up to 16 GB (1 GB in the box)"
 ramMb: 128
 battery:

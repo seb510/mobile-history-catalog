@@ -2,6 +2,8 @@
 brand: Nokia
 model: "5110"
 year: 1998
+weightGrams: 170
+dimensionsMm: "132 × 47.5 × 31"
 dateAdded: "2026-11-15"
 formFactor: candybar
 display:
@@ -11,6 +13,8 @@ camera:
   front: "None"
 storageExpandable: "None"
 battery:
+  mah: 900
+  type: "NiMH (BMS-2S)"
   removable: true
 network: "GSM 900"
 os: "Nokia DCT3"
@@ -26,4 +30,4 @@ The central Nokia Navi key changed function according to the on-screen prompt. T
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Nokia 5110 User Guide](https://www.instructionsmanuals.com/sites/default/files/2019-05/Nokia-5110-en.pdf)
 
-Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_5110-7.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5110/).
+Specifications checked against: [Nokia — Technical Specifications](https://web.archive.org/web/2000/http://www.nokia.com/phones/5110/specs.html), [GSMArena](https://www.gsmarena.com/nokia_5110-7.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5110/).

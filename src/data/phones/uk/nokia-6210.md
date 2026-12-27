@@ -17,8 +17,12 @@ camera:
   rear: "Немає"
   front: "Немає"
 storageExpandable: "Немає"
+weightGrams: 114
+dimensionsMm: "129.5 × 47.3 × 18.8"
+storageNote: "Телефонна книга на 500 записів"
 battery:
-  type: "Li-Ion"
+  mah: 1050
+  type: "Li-Ion (BLS-2N)"
 image: https://upload.wikimedia.org/wikipedia/commons/6/64/Nokia_6210.jpg
 imageCredit: "Фото: Timak, суспільне надбання, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_6210.jpg

@@ -7,8 +7,10 @@ camera:
   rear: "None"
   front: "None"
 storageExpandable: "None"
+dimensionsMm: "134 × 58 × 28"
 battery:
-  type: "Li-Ion"
+  mah: 950
+  type: "Li-Ion (BLC-2)"
 dateAdded: "2026-11-08"
 milestone: A landscape keyboard and music wrapped around a tiny screen
 display:
@@ -32,4 +34,4 @@ Its 64 MB music store relied on Nokia Audio Manager for transferring tracks. Thi
 
 [Manufacturer document](https://www.globenewswire.com/news-release/2001/10/11/1845156/0/en/Nokia-introduces-a-new-entertainment-category-for-mobile-phones.html) · [Mobile Phone Museum](https://mobilephonemuseum.com/phone-detail/nokia-5510).
 
-Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_5510-284.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5510/).
+Specifications checked against: [Nokia — Technical Specifications](https://web.archive.org/web/2000/http://www.nokia.com/phones/5510/specifications.html), [GSMArena](https://www.gsmarena.com/nokia_5510-284.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5510/).

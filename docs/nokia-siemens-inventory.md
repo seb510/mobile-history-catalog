@@ -10,22 +10,22 @@
 | Nokia 1100 | chipset, ramMb, storage, connectivity | ru, en | є | не задана |
 | Nokia 1110 | chipset, ramMb, storage, connectivity, os, simType | ru, en | є | не задана |
 | Nokia 1200 | chipset, ramMb, storage, connectivity, os, simType | ru, en | є | не задана |
-| Nokia 3210 | display.resolution, chipset, ramMb, storage, storageExpandable, camera.rear, camera.front, battery.type, connectivity | ru, en | є | не задана |
+| Nokia 3210 | display.resolution, chipset, ramMb, storage, connectivity | ru, en | є | не задана |
 | Nokia 3250 | — | ru, en | є | не задана |
 | Nokia 3310 (2017) | chipset | ru, en | є | не задана |
 | Nokia 3310 | ramMb | ru, en | є | не задана |
 | Nokia 3650 | chipset, ramMb | ru, en | є | не задана |
 | Nokia Nokia 500 | simType | ru, en | є | не задана |
-| Nokia 5110 | display.resolution, chipset, ramMb, storage, battery.mah, battery.type, connectivity, simType | ru, en | є | не задана |
+| Nokia 5110 | display.resolution, chipset, ramMb, storage, connectivity, simType | ru, en | є | не задана |
 | Nokia 5130 XpressMusic | chipset, ramMb | ru, en | є | не задана |
 | Nokia 5140 | chipset, ramMb, storage | en | є | не задана |
 | Nokia 5220 XpressMusic | chipset, simType | en | є | не задана |
-| Nokia 5300 XpressMusic | chipset, ramMb, simType | ru, en | є | не задана |
+| Nokia 5300 XpressMusic | chipset, ramMb, battery.mah, simType | ru, en | є | не задана |
 | Nokia 5310 XpressMusic | chipset, ramMb, simType | ru, en | є | не задана |
 | Nokia 5320 XpressMusic | simType | en | є | не задана |
 | Nokia 5330 Mobile TV Edition | chipset, camera.front, simType | en | є | не задана |
 | Nokia 5500 Sport | chipset, ramMb | en | є | не задана |
-| Nokia 5510 | chipset, ramMb, battery.mah | ru, en | є | не задана |
+| Nokia 5510 | chipset, ramMb | ru, en | є | не задана |
 | Nokia 5610 XpressMusic | chipset, simType | en | є | не задана |
 | Nokia 5630 XpressMusic | simType | en | є | не задана |
 | Nokia 5700 XpressMusic | storage | ru, en | є | не задана |
@@ -33,9 +33,9 @@
 | Nokia 5800 XpressMusic | battery.type | ru, en | є | не задана |
 | Nokia Nokia 600 | ramMb, camera.front, simType | ru, en | є | не задана |
 | Nokia 6110 Navigator | ramMb, battery.mah, battery.type | en | є | не задана |
-| Nokia 6110 | display.resolution, chipset, ramMb, storage, battery.mah, battery.type, simType | ru, en | є | не задана |
+| Nokia 6110 | display.resolution, chipset, ramMb, simType | ru, en | є | не задана |
 | Nokia 6131 | chipset, ramMb, battery.mah | en | є | не задана |
-| Nokia 6210 | chipset, ramMb, storage, battery.mah, simType | ru, en | є | не задана |
+| Nokia 6210 | chipset, ramMb, simType | ru, en | є | не задана |
 | Nokia 6230 | chipset, ramMb, storage | ru, en | є | не задана |
 | Nokia 6230i | chipset, ramMb | ru, en | є | не задана |
 | Nokia 6233 | chipset, ramMb | ru, en | є | не задана |
@@ -49,7 +49,7 @@
 | Nokia 6720 classic | ramMb, storage, battery.type, simType | ru, en | є | не задана |
 | Nokia 6800 | chipset, ramMb, storage | ru, en | є | не задана |
 | Nokia Nokia 700 | ramMb, camera.front, simType | ru, en | є | не задана |
-| Nokia 7110 | chipset, ramMb, storage, battery.mah, battery.type, simType | ru, en | є | не задана |
+| Nokia 7110 | chipset, ramMb, simType | ru, en | є | не задана |
 | Nokia 7280 | chipset, ramMb, storage, os | ru, en | є | не задана |
 | Nokia 7370 | chipset, ramMb | en | є | не задана |
 | Nokia 7600 | chipset, ramMb, storage, os | ru, en | є | не задана |
@@ -61,7 +61,7 @@
 | Nokia 8210 | display.resolution, chipset, ramMb | en | є | не задана |
 | Nokia 8600 Luna | chipset, ramMb, simType | ru, en | є | не задана |
 | Nokia 8800 | chipset, ramMb | ru, en | є | не задана |
-| Nokia 8810 | display.resolution, chipset, ramMb, storage, os, simType | ru, en | є | не задана |
+| Nokia 8810 | display.resolution, chipset, ramMb, os, simType | ru, en | є | не задана |
 | Nokia 9 PureView | display.resolution, storageExpandable, camera.front, battery.type, connectivity, simType | ru, en | є | не задана |
 | Nokia 9210 Communicator | chipset, ramMb | en | є | не задана |
 | Nokia Asha 311 | simType | ru, en | є | не задана |

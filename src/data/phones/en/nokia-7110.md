@@ -16,6 +16,11 @@ camera:
 storageExpandable: "None"
 connectivity:
   - "IrDA"
+dimensionsMm: "125 × 53 × 24"
+storageNote: "Phone book for 1000 entries"
+battery:
+  mah: 900
+  type: "Li-Ion (BLS-2S)"
 image: https://upload.wikimedia.org/wikipedia/commons/8/85/Nokia_7110_open.png
 imageCredit: "Photo: Falense; edited by Opspin, CC BY-SA 3.0, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png
@@ -31,4 +36,4 @@ Sources: [Nokia — 7110 announcement at the GSM World Congress, February 1999](
 
 [Compare Nokia 7110 and Nokia 6210](/en/compare/?a=nokia-7110&b=nokia-6210).
 
-Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_7110-15.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7110/).
+Specifications checked against: [Nokia — Technical Specifications](https://web.archive.org/web/19990508121006/http://www.nokia.com/phones/7110/phone/specifications.html), [GSMArena](https://www.gsmarena.com/nokia_7110-15.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7110/).

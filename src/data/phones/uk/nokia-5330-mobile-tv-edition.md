@@ -11,7 +11,7 @@ display:
   type: "TFT, 16 млн кольорів"
 camera:
   rear: "3,2 Мп, фіксований фокус, LED-спалах"
-storageMb: 55
+storageMb: 70
 storageExpandable: "microSD, до 16 ГБ (1 ГБ у комплекті)"
 ramMb: 128
 battery:

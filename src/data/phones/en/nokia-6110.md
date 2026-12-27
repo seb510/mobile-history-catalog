@@ -2,6 +2,9 @@
 brand: Nokia
 model: "6110"
 year: 1997
+weightGrams: 137
+dimensionsMm: "130 × 47 × 28"
+storageNote: "Phone book for 50 entries"
 dateAdded: "2026-11-15"
 formFactor: candybar
 display:
@@ -11,6 +14,8 @@ camera:
   front: "None"
 storageExpandable: "None"
 battery:
+  mah: 900
+  type: "Li-Ion (BLS-2)"
   removable: true
 network: "GSM 900"
 connectivity: ["IrDA"]
@@ -27,4 +32,4 @@ The 6110 was Nokia’s first phone with Snake. The built-in infrared port let tw
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Nokia 6110 User’s Guide](https://altehandys.de/downloads/man-no-6110.pdf) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/nokia-6110)
 
-Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_6110-8.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6110/).
+Specifications checked against: [Nokia — Technical Specifications](https://web.archive.org/web/2000/http://www.nokia.com/phones/6110/specs.html), [GSMArena](https://www.gsmarena.com/nokia_6110-8.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/6110/).

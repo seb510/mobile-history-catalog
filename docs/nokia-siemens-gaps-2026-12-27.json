@@ -3351,5 +3351,401 @@
     }
    ]
   }
+ ],
+ "officialPass": [
+  {
+   "id": "nokia-5330-mobile-tv-edition",
+   "field": "storageMb",
+   "was": 55,
+   "now": 70,
+   "sources": [
+    [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/5330_Mobile_TV_Edition/"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6280",
+   "field": "storageMb",
+   "was": 6,
+   "now": 10,
+   "sources": [
+    [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6280/"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-3250",
+   "field": "ramMb",
+   "was": 64,
+   "now": 32,
+   "sources": [
+    [
+     "Nokia Developer",
+     "https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/3250/"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-3210",
+   "field": "battery.mah",
+   "was": 650,
+   "now": 1250,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/"
+    ],
+    [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3210/"
+    ],
+    [
+     "Cadex",
+     "https://www.cadex.com/products/adapter/07-110-6970"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-3210",
+   "field": "battery.type",
+   "was": null,
+   "now": "NiMH (BML-3)",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/"
+    ],
+    [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3210/"
+    ],
+    [
+     "Cadex",
+     "https://www.cadex.com/products/adapter/07-110-6970"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-3210",
+   "field": "camera.rear",
+   "was": null,
+   "now": "Немає",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/"
+    ],
+    [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3210/"
+    ],
+    [
+     "Cadex",
+     "https://www.cadex.com/products/adapter/07-110-6970"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-3210",
+   "field": "camera.front",
+   "was": null,
+   "now": "Немає",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/"
+    ],
+    [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3210/"
+    ],
+    [
+     "Cadex",
+     "https://www.cadex.com/products/adapter/07-110-6970"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-3210",
+   "field": "storageExpandable",
+   "was": null,
+   "now": "Немає",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/"
+    ],
+    [
+     "GSMchoice",
+     "https://www.gsmchoice.com/en/catalogue/nokia/3210/"
+    ],
+    [
+     "Cadex",
+     "https://www.cadex.com/products/adapter/07-110-6970"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5110",
+   "field": "battery.mah",
+   "was": null,
+   "now": 900,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5110",
+   "field": "battery.type",
+   "was": null,
+   "now": "NiMH (BMS-2S)",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5110",
+   "field": "weightGrams",
+   "was": null,
+   "now": 170,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5110",
+   "field": "dimensionsMm",
+   "was": null,
+   "now": "132 × 47.5 × 31",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6110",
+   "field": "battery.mah",
+   "was": null,
+   "now": 900,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/6110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6110",
+   "field": "battery.type",
+   "was": null,
+   "now": "Li-Ion (BLS-2)",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/6110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6110",
+   "field": "weightGrams",
+   "was": null,
+   "now": 137,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/6110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6110",
+   "field": "dimensionsMm",
+   "was": null,
+   "now": "130 × 47 × 28",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/6110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6110",
+   "field": "storageNote",
+   "was": null,
+   "now": "Телефонна книга на 50 записів",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/6110/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-6210",
+   "field": "battery.mah",
+   "was": null,
+   "now": 1050,
+   "sources": "already cited on the page"
+  },
+  {
+   "id": "nokia-6210",
+   "field": "battery.type",
+   "was": "Li-Ion",
+   "now": "Li-Ion (BLS-2N)",
+   "sources": "already cited on the page"
+  },
+  {
+   "id": "nokia-6210",
+   "field": "weightGrams",
+   "was": null,
+   "now": 114,
+   "sources": "already cited on the page"
+  },
+  {
+   "id": "nokia-6210",
+   "field": "dimensionsMm",
+   "was": null,
+   "now": "129.5 × 47.3 × 18.8",
+   "sources": "already cited on the page"
+  },
+  {
+   "id": "nokia-6210",
+   "field": "storageNote",
+   "was": null,
+   "now": "Телефонна книга на 500 записів",
+   "sources": "already cited on the page"
+  },
+  {
+   "id": "nokia-7110",
+   "field": "battery.mah",
+   "was": null,
+   "now": 900,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/19990508121006/http://www.nokia.com/phones/7110/phone/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-7110",
+   "field": "battery.type",
+   "was": null,
+   "now": "Li-Ion (BLS-2S)",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/19990508121006/http://www.nokia.com/phones/7110/phone/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-7110",
+   "field": "dimensionsMm",
+   "was": null,
+   "now": "125 × 53 × 24",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/19990508121006/http://www.nokia.com/phones/7110/phone/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-7110",
+   "field": "storageNote",
+   "was": null,
+   "now": "Телефонна книга на 1000 записів",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/19990508121006/http://www.nokia.com/phones/7110/phone/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-8810",
+   "field": "battery.type",
+   "was": "NiMH",
+   "now": "NiMH (BMP-1A)",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/8810/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-8810",
+   "field": "storageNote",
+   "was": null,
+   "now": "Телефонна книга на 250 записів",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/8810/specs.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5510",
+   "field": "battery.mah",
+   "was": null,
+   "now": 950,
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5510/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5510",
+   "field": "battery.type",
+   "was": "Li-Ion",
+   "now": "Li-Ion (BLC-2)",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5510/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5510",
+   "field": "dimensionsMm",
+   "was": null,
+   "now": "134 × 58 × 28",
+   "sources": [
+    [
+     "Nokia — Technical Specifications",
+     "https://web.archive.org/web/2000/http://www.nokia.com/phones/5510/specifications.html"
+    ]
+   ]
+  },
+  {
+   "id": "nokia-5300-xpressmusic",
+   "field": "battery.mah",
+   "was": 820,
+   "now": null,
+   "sources": "already cited on the page"
+  }
  ]
 }

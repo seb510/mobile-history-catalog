@@ -17,8 +17,12 @@ camera:
   rear: "None"
   front: "None"
 storageExpandable: "None"
+weightGrams: 114
+dimensionsMm: "129.5 × 47.3 × 18.8"
+storageNote: "Phone book for 500 entries"
 battery:
-  type: "Li-Ion"
+  mah: 1050
+  type: "Li-Ion (BLS-2N)"
 image: https://upload.wikimedia.org/wikipedia/commons/6/64/Nokia_6210.jpg
 imageCredit: "Photo: Timak, public domain, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_6210.jpg

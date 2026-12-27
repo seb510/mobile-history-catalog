@@ -6,8 +6,13 @@ formFactor: candybar
 milestone: A landmark of mass-market mobile communication
 display:
   type: Monochrome graphical LCD
+camera:
+  rear: "None"
+  front: "None"
+storageExpandable: "None"
 battery:
-  mah: 650
+  mah: 1250
+  type: "NiMH (BML-3)"
   removable: true
 network: GSM 900/1800 (dual-band)
 simType: Mini-SIM
@@ -44,3 +49,5 @@ The 3210 matters here for this combination of compact communication, messages an
 Source: [original Nokia 3210 manual, 1999 — Xpress-on, Composer, messages, text input and games](https://www.instructionsmanuals.com/sites/default/files/2019-05/Nokia-3210-en.pdf).
 
 [Compare Nokia 3210 and 3310](/en/compare/?a=nokia-3210&b=nokia-3310).
+
+Specifications checked against: [Nokia — Technical Specifications](https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3210/), [Cadex](https://www.cadex.com/products/adapter/07-110-6970).

@@ -8,9 +8,10 @@ camera:
 storageExpandable: "None"
 connectivity:
   - "IrDA"
+storageNote: "Phone book for 250 entries"
 battery:
   mah: 600
-  type: "NiMH"
+  type: "NiMH (BMP-1A)"
 dateAdded: "2026-11-16"
 formFactor: slider
 display:
@@ -41,4 +42,4 @@ It was Nokia’s first premium phone and its first model with an internal antenn
 
 [Nokia Annual Report 1998](https://web.lib.aalto.fi/fi/old/yrityspalvelin/pdf/1998/enokia.pdf) · [Mobile Phone Museum: Nokia 8810](https://www.mobilephonemuseum.com/phone-detail/8810) · [RetroTECH review](https://www.youtube.com/watch?v=Gl5PBkItAng) · [Image and licence — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nokia-8810.jpg)
 
-Specifications checked against: [GSMArena](https://www.gsmarena.com/nokia_8810-20.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/8810/).
+Specifications checked against: [Nokia — Technical Specifications](https://web.archive.org/web/2000/http://www.nokia.com/phones/8810/specs.html), [GSMArena](https://www.gsmarena.com/nokia_8810-20.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/8810/).

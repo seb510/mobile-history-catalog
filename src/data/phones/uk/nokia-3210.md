@@ -6,8 +6,13 @@ formFactor: candybar
 milestone: "Старт масового буму мобільного зв'язку"
 display:
   type: "монохромний графічний LCD"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
 battery:
-  mah: 650
+  mah: 1250
+  type: "NiMH (BML-3)"
   removable: true
 network: "GSM 900/1800 (dual-band)"
 simType: "Mini-SIM"
@@ -44,3 +49,5 @@ Nokia 3210 1999 року представляє момент, коли мобі�
 Джерело: [Nokia 3210 — оригінальна інструкція 1999 року: Xpress-on, Composer, повідомлення, введення тексту та ігри](https://www.instructionsmanuals.com/sites/default/files/2019-05/Nokia-3210-en.pdf).
 
 [Порівняти Nokia 3210 і 3310](/compare/?a=nokia-3210&b=nokia-3310).
+
+Характеристики звірено: [Nokia — Technical Specifications](https://web.archive.org/web/20001109193700/http://www.nokia.com/phones/3210/specifications/), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3210/), [Cadex](https://www.cadex.com/products/adapter/07-110-6970).

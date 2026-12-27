@@ -7,8 +7,10 @@ camera:
   rear: "Немає"
   front: "Немає"
 storageExpandable: "Немає"
+dimensionsMm: "134 × 58 × 28"
 battery:
-  type: "Li-Ion"
+  mah: 950
+  type: "Li-Ion (BLC-2)"
 dateAdded: "2026-11-08"
 milestone: Горизонтальна клавіатура й музика навколо маленького екрана
 display:
@@ -32,4 +34,4 @@ os: "Власна платформа Nokia"
 
 [Джерело виробника](https://www.globenewswire.com/news-release/2001/10/11/1845156/0/en/Nokia-introduces-a-new-entertainment-category-for-mobile-phones.html) · [Mobile Phone Museum](https://mobilephonemuseum.com/phone-detail/nokia-5510).
 
-Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_5510-284.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5510/).
+Характеристики звірено: [Nokia — Technical Specifications](https://web.archive.org/web/2000/http://www.nokia.com/phones/5510/specifications.html), [GSMArena](https://www.gsmarena.com/nokia_5510-284.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/5510/).

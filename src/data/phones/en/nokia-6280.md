@@ -8,7 +8,7 @@ display:
   sizeInches: 2.2
   resolution: 240 × 320 px
   type: TFT
-storageMb: 6
+storageMb: 10
 storageExpandable: miniSD
 camera:
   rear: 2 MP
@@ -54,3 +54,5 @@ The Nokia 6280 brought a new mid-2000s habit into a familiar keypad phone: looki
 Announced in June 2005, it was scheduled by Nokia for fourth-quarter shipments. Alongside Nseries smartphones, it offers another route into 3G: two cameras and a sliding body with a familiar feature-phone platform.
 
 Sources: [Nokia · announcement, 13.06.2005](https://www.globenewswire.com/news-release/2005/06/13/1847972/0/en/Simple-Pleasures-Nokia-introduces-seven-new-mobile-phones.html); [Nokia · technical profile](https://media.itscope.com/c/13/6f/136f0b40-91a0-4d10-ad46-d7ea8c29eb68.pdf); [Nokia · user guide](https://manualzz.com/doc/63042625/nokia-6280-mobile-phone-user-guide).
+
+Specifications checked against: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/6280/).

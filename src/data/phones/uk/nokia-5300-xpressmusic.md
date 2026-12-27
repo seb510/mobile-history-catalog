@@ -15,7 +15,6 @@ camera:
 storageExpandable: microSD, до 2 ГБ
 storageMb: 7
 battery:
-  mah: 820
   type: "Li-Ion"
   removable: true
 network: GSM 850/900/1800/1900, залежно від версії

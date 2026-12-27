@@ -16,6 +16,11 @@ camera:
 storageExpandable: "Немає"
 connectivity:
   - "IrDA"
+dimensionsMm: "125 × 53 × 24"
+storageNote: "Телефонна книга на 1000 записів"
+battery:
+  mah: 900
+  type: "Li-Ion (BLS-2S)"
 image: https://upload.wikimedia.org/wikipedia/commons/8/85/Nokia_7110_open.png
 imageCredit: "Фото: Falense; обробка: Opspin, CC BY-SA 3.0, Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png
@@ -31,4 +36,4 @@ imageSourceUrl: https://commons.wikimedia.org/wiki/File:Nokia_7110_open.png
 
 [Порівняти Nokia 7110 і Nokia 6210](/compare/?a=nokia-7110&b=nokia-6210).
 
-Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_7110-15.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7110/).
+Характеристики звірено: [Nokia — Technical Specifications](https://web.archive.org/web/19990508121006/http://www.nokia.com/phones/7110/phone/specifications.html), [GSMArena](https://www.gsmarena.com/nokia_7110-15.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/7110/).

@@ -9,7 +9,7 @@ display:
   type: TFT, 256K кольорів
   resolution: 176 × 208 px
 chipset: ARM9, 235 МГц
-ramMb: 64
+ramMb: 32
 storageMb: 10
 storageExpandable: microSD, до 2 ГБ за специфікацією
 camera:
@@ -65,4 +65,4 @@ Nokia представила 3250 26 вересня 2005 року як перш�
 
 Джерела: [Nokia 3250 formally announced with XpressMusic brand, allaboutsymbian.com](https://www.allaboutsymbian.com/news/item/Nokia_3250_formally_announced_with_XpressMusic_brand.php), [Nokia 3250 — характеристики, GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [Nokia 3250, Wikipedia](https://en.wikipedia.org/wiki/Nokia_3250).
 
-Характеристики звірено: [GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3250/).
+Характеристики звірено: [Nokia Developer](https://web.archive.org/web/2010/http://www.forum.nokia.com/Devices/Device_specifications/3250/), [GSMArena](https://www.gsmarena.com/nokia_3250-1296.php), [GSMchoice](https://www.gsmchoice.com/en/catalogue/nokia/3250/).
