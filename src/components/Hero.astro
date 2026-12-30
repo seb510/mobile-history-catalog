@@ -15,6 +15,7 @@ import { getPhonesForLocale, slugOf } from '../lib/phones';
 import { t, HOME_EDITORIAL, HOME_SIEMENS_JOURNEY, HOME_COVER_REFRESH, PROJECT_PRESENTATION } from '../lib/ui-strings';
 import { localePath, type Locale } from '../lib/locales';
 import { RETRO_STORIES } from '../lib/editorial-stories';
+import { AFTER_BUTTONS_COPY, AFTER_BUTTONS_PATH } from '../lib/after-buttons';
 import { OS_COPY, OS_PATH } from '../lib/operating-systems';
 
 interface Props {
@@ -177,4 +178,4 @@ const stats = [
   </div>
 </section>
 
-<aside class="mt-8 max-w-2xl border-l-2 border-neutral-700 pl-4"><h2 class="text-lg font-bold">{copy.modernTitle}</h2><p class="mt-2 text-sm leading-relaxed text-neutral-400">{copy.modernText}</p><a class="mt-3 inline-block text-sm font-semibold text-orange-500 underline underline-offset-4" href={localePath(locale, '/catalog/') + '#year-2019'}>{copy.modernLink} <Arrow /></a></aside>
+<aside class="mt-8 max-w-2xl border-l-2 border-neutral-700 pl-4"><h2 class="text-lg font-bold">{copy.modernTitle}</h2><p class="mt-2 text-sm leading-relaxed text-neutral-400">{copy.modernText}</p><a class="mt-3 inline-block text-sm font-semibold text-orange-500 underline underline-offset-4" href={localePath(locale, AFTER_BUTTONS_PATH)}>{AFTER_BUTTONS_COPY[locale].title} <Arrow /></a></aside>

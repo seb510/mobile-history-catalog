@@ -40,7 +40,7 @@ Astro SSG, усі сторінки статичні. React — лише `Compare
 - **Контент.** `src/data/phones/<uk|en>/<slug>.md` і `src/data/brands/<uk|en>/<slug>.md`. Файл `uk` обов’язковий; `en` без файлу показує український текст. Читай через `src/lib/phones.ts` і `src/lib/brands.ts`, не з колекції напряму.
 - **Характеристики.** Схема — `src/content.config.ts`, порядок і підписи — `FIELDS` у `src/lib/specs.ts`. Нове поле додавай в обох місцях.
 - **Бренд.** `brand` телефона має точно збігатися з `name` бренду, а slug файлу — з `slugifyBrandName()`. Новий бренд потребує власної сторінки.
-- **Тексти.** Інтерфейс — `ui-strings.ts`, бренди — `brand-editorial.ts`, пари й маршрути — `phone-editorial.ts`, тематичні добірки — `editorial-stories.ts`, «Інновація року» — `evolution-years.ts`, ОС — `operating-system*.ts`.
+- **Тексти.** Інтерфейс — `ui-strings.ts`, бренди — `brand-editorial.ts`, пари й маршрути — `phone-editorial.ts`, тематичні добірки — `editorial-stories.ts`, розділ «Після кнопок» (кожна модель від 2011 року — рівно в одній главі) — `after-buttons.ts`, «Інновація року» — `evolution-years.ts`, ОС — `operating-system*.ts`.
 - **Відео.** `src/lib/phone-videos.ts`. Бейджі, фільтр і лічильники беруть дані звідси.
 - **Worker.** `worker/feedback.mjs` обробляє `/api/feedback`, `/api/collection/*` і старі адреси `/ru/*`; решта — статичні файли. Cloudflare-адаптер Astro не додавай.
 - **SEO.** Origin задає `SITE_URL`; індексацію вмикає `SEO_INDEXABLE=true`, за замовчуванням `noindex`. Деталі — [docs/seo.md](docs/seo.md).

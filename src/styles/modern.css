@@ -325,7 +325,7 @@ html[data-design="modern"] .editorial-card.catalog-card[data-phone-card] .phone-
 }
 html[data-design="modern"] .phone-card-frame--compact .phone-card-price { inset-inline-end: 5px; inset-block-end: 5px; }
 html[data-design="modern"] .catalog-card .card-title { font-size: 1.5rem; }
-html[data-design="modern"] [data-year-group] > ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: .75rem; }
+html[data-design="modern"] :is([data-year-group] > ul, .after-buttons-phones) { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: .75rem; }
 /* Шкала років: синя смуга з роком і LCD-лічильником замість лінії з крапками. */
 html[data-design="modern"] .catalog-timeline { padding-inline-start: 0; border-inline-start: 0; }
 html[data-design="modern"] .catalog-timeline [data-year-group] { padding: 0; background: none; border: 0; }

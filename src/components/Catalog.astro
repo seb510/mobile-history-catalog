@@ -9,6 +9,7 @@ import FilterSelect from './FilterSelect.astro';
 import { getPhonesForLocale } from '../lib/phones';
 import { t, DESIGN_EDITORIAL, HOME_EDITORIAL, RETRO_DISCOVERY, CATALOG_POSITION } from '../lib/ui-strings';
 import { RETRO_STORIES } from '../lib/editorial-stories';
+import { AFTER_BUTTONS_COPY, AFTER_BUTTONS_FROM, AFTER_BUTTONS_PATH } from '../lib/after-buttons';
 import { FORM_FACTORS } from '../lib/form-factors';
 import { localePath, type Locale } from '../lib/locales';
 
@@ -129,6 +130,7 @@ const eraForYear = (year: number) => eraStarts.findIndex((start, index) =>
           <p class="editorial-kicker text-orange-500">{eraStarts[eraForYear(year)]} — {eraStarts[eraForYear(year) + 1] ? eraStarts[eraForYear(year) + 1] - 1 : new Date().getFullYear()}</p>
           <h2 class="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">{editorial.eras[eraForYear(year)]}</h2>
           <p class="mt-2 text-sm text-neutral-400">{editorial.eraNotes[eraForYear(year)]}</p>
+          {eraStarts[eraForYear(year)] === AFTER_BUTTONS_FROM && <a class="mt-1 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-orange-500 underline underline-offset-4" href={localePath(locale, AFTER_BUTTONS_PATH)}>{AFTER_BUTTONS_COPY[locale].title}<Arrow /></a>}
         </div>
       )}
       <div data-year-heading class="mb-3 flex items-baseline gap-3 border-b border-neutral-800 pb-2">

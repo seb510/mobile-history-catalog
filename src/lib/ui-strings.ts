@@ -615,8 +615,7 @@ export const HOME_EDITORIAL = {
       }
     ],
     "modernTitle": "Історія триває",
-    "modernText": "Сенсорні й складані моделі теж є в архіві — як продовження історії форми та взаємодії.",
-    "modernLink": "Після кнопкової епохи"
+    "modernText": "Сенсорні й складані моделі теж є в архіві — як продовження історії форми та взаємодії."
   },
   "ru": {
     "title": "Когда у телефонов было своё лицо",
@@ -665,8 +664,7 @@ export const HOME_EDITORIAL = {
       }
     ],
     "modernTitle": "История продолжается",
-    "modernText": "Сенсорные и складные модели тоже есть в архиве — как продолжение истории формы и взаимодействия.",
-    "modernLink": "После кнопочной эпохи"
+    "modernText": "Сенсорные и складные модели тоже есть в архиве — как продолжение истории формы и взаимодействия."
   },
   "en": {
     "title": "When phones had a character of their own",
@@ -715,8 +713,7 @@ export const HOME_EDITORIAL = {
       }
     ],
     "modernTitle": "The story continues",
-    "modernText": "Touchscreen and folding models remain in the archive as the next chapter in form and interaction.",
-    "modernLink": "Beyond the button-phone era"
+    "modernText": "Touchscreen and folding models remain in the archive as the next chapter in form and interaction."
   }
 } as const;
 export const RELATED_PHONES = {
