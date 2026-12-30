@@ -501,6 +501,13 @@ html[data-design="modern"] :is(.home-story-section, #siemens-journey) .card-copy
 /* ═══ Телефон: паспорт і схожі моделі ═══ */
 html[data-design="modern"] .phone-passport dt { font-size: .8125rem; }
 html[data-design="modern"] .phone-passport dd { font-size: 1.0625rem; }
+/* Вузький екран: «підпис | значення» рядком, щоб довгі слова не рвалися у двох тісних колонках */
+@media (max-width: 479px) {
+  html[data-design="modern"] .phone-passport { grid-template-columns: minmax(0, 1fr); }
+  html[data-design="modern"] .phone-passport > div { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); gap: .75rem; align-items: baseline; border-inline-start: 0; }
+  html[data-design="modern"] .phone-passport > div + div { border-top: 1px solid var(--frame); }
+  html[data-design="modern"] .phone-passport dd { margin: 0; font-size: .9375rem; }
+}
 html[data-design="modern"] .phone-spec-table th { font-size: .8125rem; }
 html[data-design="modern"] .related-phones > h2 { font-size: 1.75rem; }
 html[data-design="modern"] .related-phones > ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }

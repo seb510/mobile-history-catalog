@@ -28,7 +28,7 @@ os: Android 2.1 (Eclair), updated to 2.2
 dimensionsMm: 107 × 59 × 13.4 mm
 weightGrams: 118
 simType: Mini-SIM
-image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Motorola_Defy.jpg/960px-Motorola_Defy.jpg
+image: "/images/phones/motorola-defy/commons-main.webp"
 imageCredit: "Photo: Dr Doofenshmirtz, CC BY-SA 3.0, via Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Motorola_Defy.jpg
 ---

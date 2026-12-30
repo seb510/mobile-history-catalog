@@ -9,7 +9,7 @@ display:
 battery:
   removable: true
 network: "GSM 900 / 1800"
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Motorola_cd930-5621.jpg/960px-Motorola_cd930-5621.jpg"
+image: "/images/phones/motorola-cd930/commons-main.webp"
 imageCredit: "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Motorola_cd930-5621.jpg"
 milestone: "Дводіапазонний GSM і диктофон VoiceNotes"

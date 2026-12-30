@@ -64,6 +64,22 @@
       "from": "https://upload.wikimedia.org/wikipedia/commons/7/74/LG_Chocolate_Phone_Closed.jpg",
       "size": "1087x1440",
       "replacedRefs": 2
+    },
+    {
+      "slug": "motorola-cd930",
+      "file": "public/images/phones/motorola-cd930/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Motorola_cd930-5621.jpg/1280px-Motorola_cd930-5621.jpg",
+      "size": "810x1440",
+      "replacedRefs": 2,
+      "date": "2026-12-30"
+    },
+    {
+      "slug": "motorola-defy",
+      "file": "public/images/phones/motorola-defy/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Motorola_Defy.jpg/1280px-Motorola_Defy.jpg",
+      "size": "1080x1440",
+      "replacedRefs": 2,
+      "date": "2026-12-30"
     }
   ]
 }
