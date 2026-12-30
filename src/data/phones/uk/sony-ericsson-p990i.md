@@ -3,11 +3,12 @@ brand: "Sony Ericsson"
 model: "P990i"
 year: 2005
 formFactor: "fold-out-keyboard"
-weightGrams: 150
+weightGrams: 155
 simType: "Mini-SIM"
 display:
   resolution: "240 × 320"
   type: "TFT, сенсорний, 262 тис. кольорів"
+  sizeInches: 2.76
 os: "Symbian OS 9.1 / UIQ 3"
 chipset: "Philips Nexperia PNX4008 (ARM9, 208 МГц)"
 milestone: "Смартфон UIQ 3 із сенсорним екраном, відкидною клавіатурою та QWERTY"
@@ -24,6 +25,8 @@ connectivity:
   - "FM-радіо з RDS"
 battery:
   removable: true
+  mah: 950
+  type: "Li-Po (BST-33)"
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-p990i/wikipedia.webp"
 imageCaption: "P990i з відкинутою панеллю: QWERTY-клавіатура й горизонтальний екран із головною сторінкою німецької Вікіпедії."
@@ -35,6 +38,9 @@ gallery:
     caption: "P990i вертикально з відкритою панеллю."
     imageCredit: "Фото: невідомий автор, суспільне надбання, Wikimedia Commons"
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:P990i-open.JPG"
+ramMb: 64
+storageMb: 60
+colors: ["Premium Silver"]
 ---
 
 Sony Ericsson анонсувала P990 у жовтні 2005 року як свій новий флагман. Це перший смартфон на Symbian OS 9.1 з інтерфейсом UIQ 3; до покупців він дійшов лише влітку 2006 року.
@@ -45,3 +51,5 @@ Sony Ericsson анонсувала P990 у жовтні 2005 року як св�
 Наступником став легший P1i 2007 року.
 
 Джерела: [Phys.org — Sony Ericsson представляє P990](https://phys.org/news/2005-10-sony-ericsson-unveils-umts-p990.html), [Engadget, 10.10.2005](https://www.engadget.com/2005/10/10/the-sony-ericsson-p990-umts-and-wifi-smartphone-is-official/), [GSMArena — огляд P990](https://www.gsmarena.com/sony_ericsson_p990-review-101.php).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/P990i.pdf).

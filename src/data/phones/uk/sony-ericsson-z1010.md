@@ -21,6 +21,8 @@ connectivity:
   - "USB"
 battery:
   removable: true
+  mah: 1200
+  type: "Li-Po"
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-z1010/museum-open.webp"
 imageCaption: "Z1010 розкрита: над клавіатурою — внутрішня камера для відеодзвінків."
@@ -37,6 +39,7 @@ gallery:
     caption: "Тильний бік Z1010 з основною камерою."
     imageCredit: "Фото: Mobile Phone Museum · mobilephonemuseum.com"
     imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010"
+colors: ["Power Red", "Precious Silver"]
 ---
 
 Sony Ericsson показала Z1010 17 лютого 2003 року на 3GSM World Congress у Каннах. Це перший телефон компанії для мереж UMTS, задуманий навколо відеодзвінків.
@@ -47,3 +50,5 @@ Sony Ericsson показала Z1010 17 лютого 2003 року на 3GSM Wor
 До магазинів Z1010 дійшла наприкінці 2003-го і в 2004 році — разом із запуском перших комерційних 3G-мереж у Європі.
 
 Джерела: [Esato — Sony Ericsson представляє перший 3G-телефон Z1010](https://www.esato.com/news/sony-ericsson-unveils-its-first-3g-phone-z1010-35), [The Register, 05.09.2003](https://www.theregister.com/2003/09/05/sony_ericsson_3g_phone_set/), [Mobile Phone Museum · Z1010](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/Z1010.pdf).

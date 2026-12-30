@@ -15,6 +15,7 @@ storageExpandable: "Memory Stick Micro (M2)"
 battery:
   mah: 930
   removable: true
+  type: "Li-Po"
 network: "GSM 850/900/1800/1900 (чотири діапазони)"
 connectivity: ["Bluetooth 2.0", "A2DP"]
 os: "власна (Sony Ericsson)"
@@ -33,6 +34,7 @@ gallery:
     alt: Sony Ericsson W580i у відкритому стані
     imageCredit: "Фото: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W580i_(Metro_Pink)_-_Front_(Open).jpg
+colors: ["Style White", "Urban Grey", "Boulevard Black", "Metro Pink"]
 ---
 
 W580i переніс музичний сценарій Walkman у слайдер: цифрова клавіатура ховалася під екраном, а доступ до плеєра лишався частиною зовнішнього керування. Walkman 2.0 підтримував добірки композицій, а Bluetooth A2DP дозволяв слухати стереозвук у сумісних бездротових навушниках.
@@ -42,3 +44,5 @@ W580i переніс музичний сценарій Walkman у слайдер
 TrackID допомагав визначати назву, виконавця й альбом за фрагментом музики з радіо або через мікрофон; це історична мережева послуга, а не обіцянка її доступності сьогодні. [Порівняйте W580i з W810i](/compare/?a=sony-ericsson-w810i&b=sony-ericsson-w580i): музичний акцент зберігся, але форма корпусу та способи взаємодії змінилися.
 
 Джерело: [Sony Ericsson W580 White Paper, редакція червня 2008 року з історією документа від березня 2007-го](https://www-support-downloads.sonymobile.com/w580/whitepaper_EN_w580_r8a.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/W580i,%20W580c.pdf).

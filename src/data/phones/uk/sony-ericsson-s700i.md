@@ -34,6 +34,11 @@ gallery:
 milestone: Поворот на 180° відкриває клавіатуру, а зворотний бік працює як камера
 imageCaption: На фото регіональна S700c з розгорнутою клавіатурою. Запис характеристик стосується S700i; мовне оформлення й регіональні версії не ототожнюємо.
 os: "Власна платформа Sony Ericsson"
+storageNote: "Понад 32 МБ вбудованої пам’яті"
+battery:
+  mah: 780
+  type: "Li-Ion"
+colors: ["Arctic Silver"]
 ---
 
 S700i не розкладається навпіл і не зсуває екран угору: верхня частина повертається на 180°, відкриваючи цифрову клавіатуру. У закритому вигляді великий екран і навігаційні клавіші залишаються доступними. Переверни телефон — і бачиш іншу композицію, схожу на компактний фотоапарат.
@@ -43,3 +48,5 @@ S700i не розкладається навпіл і не зсуває екра
 [Порівняти S700i та W550i](/compare/?a=sony-ericsson-s700i&b=sony-ericsson-w550i).
 
 Джерела: [Sony Ericsson — S700 announcement, contemporary reproduction](https://www.esato.com/archive/t.php/t-52995); [Sony Ericsson S700i user guide, October 2004](https://manuzoid.com/manuals/8mkEO-Sony%20Ericsson%20S700i%20User%20manual); [Sony — Q3 2004, S700 shipments](https://www.sony.com/en/SonyInfo/IR/library/semc/q304.html).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/S700.pdf).

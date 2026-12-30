@@ -16,6 +16,7 @@ milestone: "Сенсорний Walkman із 8 ГБ пам’яті та Wi-Fi"
 network: "GSM 900/1800/1900, UMTS 2100"
 camera:
   rear: "3,2 Мп, автофокус"
+  front: "VGA, для відеодзвінків"
 storageExpandable: "Немає"
 connectivity:
   - "Wi-Fi"
@@ -24,6 +25,7 @@ connectivity:
 battery:
   type: "Li-Po (BST-33)"
   removable: true
+  mah: 900
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-w960i/museum-front.webp"
 imageCaption: "W960i спереду: сенсорний екран над цифровою клавіатурою."
@@ -40,6 +42,9 @@ gallery:
     caption: "W960i збоку."
     imageCredit: "Фото: Mobile Phone Museum · mobilephonemuseum.com"
     imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i"
+ramMb: 128
+colors: ["Vinyl Black"]
+chipset: "ARM9"
 ---
 
 Sony Ericsson анонсувала W960i у червні 2007 року — за кілька тижнів до виходу першого iPhone. Це наступник W950 і найдорожчий музичний телефон компанії того часу.
@@ -50,3 +55,5 @@ Sony Ericsson анонсувала W960i у червні 2007 року — за 
 Поставки почалися в листопаді 2007 року. Слоту для картки пам’яті не було.
 
 Джерела: [All About Symbian — W960i з Wi-Fi](https://allaboutsymbian.com/news/item/5440_Sony_Ericsson_W960i-WiFi_Walkm.php), [Engadget, 14.06.2007](https://www.engadget.com/2007/06/14/a-closer-look-at-sony-ericssons-w910-and-w960/), [Mobile Phone Museum · W960i](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/W960.pdf).

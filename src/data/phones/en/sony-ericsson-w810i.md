@@ -15,6 +15,7 @@ storageExpandable: Memory Stick PRO Duo
 battery:
   mah: 900
   removable: true
+  type: "Li-Po"
 network: GSM 850/900/1800/1900 (quad-band)
 connectivity:
   - Bluetooth 2.0
@@ -38,6 +39,7 @@ gallery:
     caption: Body thickness, connectors and Walkman branding — details hidden from the front.
     imageCredit: © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W810i-2177.jpg
+colors: ["Satin Black"]
 ---
 
 The W810i continued the W800i formula: a button-operated phone, music player and camera in one body. Connectivity changes included quad-band GSM and EDGE. EDGE improved data transfer on compatible networks; it did not make this a 3G phone.
@@ -48,3 +50,5 @@ The W810i continued the W800i formula: a button-operated phone, music player and
 [Compare W810i and W800i](/en/compare/?a=sony-ericsson-w800i&b=sony-ericsson-w810i) to follow the changes between Walkman generations.
 
 Source: [Sony Ericsson W810 White Paper, January 2006, archived copy](https://altehandys.de/downloads/wp-se-w810.pdf).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/W810.pdf).

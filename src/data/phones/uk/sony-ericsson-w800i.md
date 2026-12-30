@@ -15,6 +15,7 @@ storageExpandable: Memory Stick Pro Duo, до 2 ГБ (512 МБ у комплек
 battery:
   mah: 900
   removable: true
+  type: "Li-Po або Li-Ion"
 network: GSM 900/1800/1900 (три діапазони)
 connectivity:
   - Bluetooth 2.0
@@ -61,3 +62,5 @@ W800i відкрив мобільну історію Walkman у 2005 році. E
 Джерела: [Ericsson Contact 3/2005 — Walkman brings music to the mobile, с. 7](https://www.ericsson.com/4ac5f6/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/2000s/ericsson_contact_2005_03.pdf), [Sony — W800 як перший Walkman-телефон](https://www.sony.com/en/SonyInfo/IR/library/ar/SonyAR05-E.pdf).
 
 [Порівняти W800i і ROKR E1](/compare/?a=sony-ericsson-w800i&b=motorola-rokr-e1).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/W800i.pdf).

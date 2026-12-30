@@ -12,9 +12,11 @@ storageMb: 35
 storageExpandable: Memory Stick Micro (M2)
 camera:
   rear: 2 MP
-  front: VGA
+  front: "QCIF, for video calls"
 battery:
   removable: true
+  mah: 920
+  type: "Li-Ion (BST-39)"
 network: GSM 850/900/1800/1900 · UMTS 2100/HSDPA
 connectivity:
   - Bluetooth 2.0
@@ -54,3 +56,5 @@ The W910i made movement part of listening. A thin sliding front conceals the num
 This 2007 slider remained prominent the following season: the W910 won Best Mobile Handset or Device at the 2008 Global Mobile Awards. Its appeal lies in the relationship between music, movement and a slim sliding body.
 
 Sources: [Sony Ericsson · W980 white paper, W910 comparison](https://www-support-downloads.sonymobile.com/w980/whitepaper_EN_w980.pdf); [Sony Ericsson · W595 white paper, W910 comparison](https://www-support-downloads.sonymobile.com/w595/whitepaper_EN_w595_1.pdf); [Ericsson · Contact 2/2008, award](https://www.ericsson.com/4ac5da/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/2000s/co-2008-02.pdf).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/W910i.pdf).

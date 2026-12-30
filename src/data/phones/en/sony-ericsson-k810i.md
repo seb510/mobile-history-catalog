@@ -15,6 +15,8 @@ camera:
   front: VGA
 battery:
   removable: true
+  mah: 950
+  type: "Li-Po"
 network: GSM 900/1800/1900 · UMTS 2100
 connectivity:
   - Bluetooth 2.0
@@ -55,3 +57,5 @@ The K810i continued the K800i’s camera-first idea with a different tactile ide
 Introduced in 2007, it developed the established Cyber-shot family. Compare it with the same-year W910i to see one manufacturer give photography and music different bodies and controls.
 
 Sources: [Sony Ericsson · launch press release](https://www.ephotozine.com/article/sony-s-cyber-shot-phone-duo-launched-3807); [Sony Ericsson · user guide](https://i.smartphone.ua/docs/instr/instr_sony-ericsson-k810i_eng.pdf); [Sony Ericsson · K770 white paper, K810 comparison](https://www.altehandys.de/downloads/wp-se-k770.pdf).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/K810i.pdf).

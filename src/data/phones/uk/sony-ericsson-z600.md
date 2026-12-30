@@ -44,6 +44,7 @@ gallery:
     caption: Лівий бік із клавішами гучності.
     imageCredit: "Фото: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Z600_(Night)_-_Left.jpg
+storageNote: "До 2 МБ"
 ---
 
 Sony Ericsson представила Z600 3 вересня 2003 року. Компанія взяла можливості популярного T610 і переклала їх у розкладачку із захованою антеною.
@@ -54,3 +55,5 @@ Sony Ericsson представила Z600 3 вересня 2003 року. Ком
 Камера CIF знімає лише з відкритою кришкою, а маленьке дзеркальце поруч допомагає з автопортретом. Фото й контакти передавалися через Bluetooth та інфрачервоний порт. Завтовшки телефон 28 мм — це помітно навіть для свого часу. Обидва підходи легко зіставити в [порівнянні з T610](/compare/?a=sony-ericsson-z600&b=sony-ericsson-t610).
 
 Джерела: [Mobile-review, 05.09.2003](https://mobile-review.com/review/sonyericsson-z600-en.shtml), [MacTech, 03.09.2003](https://www.mactech.com/2003/09/03/isync-compatible-sony-ericsson-z600-debuts), [Phone Scoop, 2003](https://www.phonescoop.com/articles/article.php?a=648), [GSMArena · Z600](https://www.gsmarena.com/sony_ericsson_z600-524.php).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/Z600.pdf).

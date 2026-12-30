@@ -44,6 +44,7 @@ gallery:
     caption: The left side with the volume keys.
     imageCredit: "Photo: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_Z600_(Night)_-_Left.jpg
+storageNote: "Up to 2 MB"
 ---
 
 Sony Ericsson introduced the Z600 on 3 September 2003. The company took the abilities of the popular T610 and moved them into a clamshell with a hidden antenna.
@@ -54,3 +55,5 @@ Sony Ericsson introduced the Z600 on 3 September 2003. The company took the abil
 The CIF camera works only with the lid open, and a small mirror beside it helps with self-portraits. Photos and contacts moved over Bluetooth or infrared. The phone is 28 mm thick, which was noticeable even then. Compare the two approaches [side by side with the T610](/en/compare/?a=sony-ericsson-z600&b=sony-ericsson-t610).
 
 Sources: [Mobile-review, 5 September 2003](https://mobile-review.com/review/sonyericsson-z600-en.shtml), [MacTech, 3 September 2003](https://www.mactech.com/2003/09/03/isync-compatible-sony-ericsson-z600-debuts), [Phone Scoop, 2003](https://www.phonescoop.com/articles/article.php?a=648), [GSMArena · Z600](https://www.gsmarena.com/sony_ericsson_z600-524.php).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/Z600.pdf).

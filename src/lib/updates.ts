@@ -6,8 +6,8 @@ export const UPDATES_COPY = {
 // Curated public changelog. Add completed changes only; no speculative release dates.
 export const UPDATES = [{
   date: "2026-12-30", phones: [], changes: {
-    uk: ["Новий розділ «Після кнопок»: сім коротких глав про те, що прийшло на зміну клавіатурам, слайдерам і розкладачкам. У кожній главі є порівняння зі старішим телефоном, а самі моделі, як і раніше, лишаються в каталозі."],
-    en: ["A new section, “After the buttons”: seven short chapters on what replaced keypads, sliders and clamshells. Each chapter compares a phone with an older one, and every model stays in the catalog as before."]
+    uk: ["Новий розділ «Після кнопок»: сім коротких глав про те, що прийшло на зміну клавіатурам, слайдерам і розкладачкам. У кожній главі є порівняння зі старішим телефоном, а самі моделі, як і раніше, лишаються в каталозі.", "Характеристики 32 телефонів Sony Ericsson звірено з офіційними документами виробника. Заповнено батареї, кольори, пам’ять і камери для відеодзвінків, а кілька помилок виправлено: наприклад, K800i має батарею на 950 мА·год, а K550i важить 95 г."],
+    en: ["A new section, “After the buttons”: seven short chapters on what replaced keypads, sliders and clamshells. Each chapter compares a phone with an older one, and every model stays in the catalog as before.", "Specifications of 32 Sony Ericsson phones were checked against the manufacturer’s own documents. Batteries, colours, memory and video call cameras were filled in, and a few errors were corrected: the K800i, for example, has a 950 mAh battery, and the K550i weighs 95 g."]
   }
 }, {
   date: "2026-12-27", phones: ["google-pixel-11"], changes: {

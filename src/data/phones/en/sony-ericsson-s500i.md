@@ -23,6 +23,7 @@ connectivity:
 battery:
   type: "Li-Po"
   removable: true
+  mah: 900
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-s500i/green-closed.webp"
 imageCaption: "An S500i in Mysterious Green, with a floral theme and the T-Mobile logo on screen."
@@ -34,6 +35,7 @@ gallery:
     caption: "The same S500i with the keypad slid out."
     imageCredit: "Photo: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_S500i_(Mysterious_Green)_-_Front_(Open).jpg"
+colors: ["Spring Yellow", "Mysterious Green"]
 ---
 
 Sony Ericsson unveiled the S500 on 8 May 2007 alongside the T650. The 14 mm slider was built on the same hardware platform as the W580.
@@ -44,3 +46,5 @@ Sony Ericsson unveiled the S500 on 8 May 2007 alongside the T650. The 14 mm slid
 The S500i went on sale in summer 2007, reaching the US in the autumn.
 
 Sources: [Phys.org — Sony Ericsson unveils slim sliders](https://phys.org/news/2007-05-sony-ericsson-unveils-slim-slider.html), [Engadget, 8 May 2007](https://www.engadget.com/2007/05/08/sony-ericsson-announces-the-s500/), [Mobile Phone Museum · S500i](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-s500i).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/S500.pdf).

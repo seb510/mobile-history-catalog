@@ -14,6 +14,7 @@ storageMb: 2
 battery:
   mah: 770
   removable: true
+  type: "Li-Po"
 network: "GSM 900/1800/1900 (три діапазони)"
 connectivity: ["Bluetooth 1.0b", "Інфрапорт"]
 os: "власна (Sony Ericsson)"
@@ -43,3 +44,5 @@ T610 2003 року поєднав кольоровий екран, вбудов�
 Bluetooth та інфрачервоний порт служили обміну контактами, мелодіями й подіями календаря. Документація також описує синхронізацію з комп’ютером: телефон поступово ставав особистим цифровим органайзером. [Порівняння з K700i](/compare/?a=sony-ericsson-t610&b=sony-ericsson-k700i) показує наступний крок Sony Ericsson у бік мультимедіа.
 
 Джерела: [історія дизайну від Ericsson](https://www.ericsson.com/en/about-us/history/products/the-telephones/sony-ericsson-t610-from-2003), [Sony Ericsson T610/T612 White Paper, архівна копія](https://altehandys.de/downloads/wp-se-t610.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/T610,%20T612.pdf).

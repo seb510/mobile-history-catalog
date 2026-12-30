@@ -14,6 +14,7 @@ storageMb: 2
 battery:
   mah: 770
   removable: true
+  type: "Li-Po"
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
   - Bluetooth 1.0b
@@ -49,3 +50,5 @@ The 2003 T610 combined a colour display, built-in camera and aluminium body deta
 [Compare it with the K700i](/en/compare/?a=sony-ericsson-t610&b=sony-ericsson-k700i) to follow Sony Ericsson's next step towards multimedia.
 
 Sources: [Ericsson's design history](https://www.ericsson.com/en/about-us/history/products/the-telephones/sony-ericsson-t610-from-2003), [Sony Ericsson T610/T612 White Paper, archived copy](https://altehandys.de/downloads/wp-se-t610.pdf).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/T610,%20T612.pdf).

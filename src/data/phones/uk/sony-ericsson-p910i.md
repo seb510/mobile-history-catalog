@@ -20,6 +20,10 @@ image: /images/phones/sony-ericsson-p910i/commons-main.webp
 imageCredit: "Фото: MrDrBob · CC BY-SA 3.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_P910i.JPG
 storageExpandable: Memory Stick PRO Duo, до 1 ГБ за інструкцією
+ramMb: 32
+chipset: "ARM9"
+camera:
+  rear: "VGA (640 × 480)"
 ---
 
 P910i додає до стилуса ще один жест: розкрити фліп і набирати на мініатюрній QWERTY. Зовні панель лишається цифровою клавіатурою.
@@ -27,3 +31,5 @@ P910i додає до стилуса ще один жест: розкрити ф
 64 МБ користувацької пам’яті та Memory Stick PRO Duo підтримують робочий сценарій. Вага 155 г наведена за інструкцією виробника разом із батареєю та фліпом.
 
 [Джерело виробника](https://www.manualsdir.com/manuals/149794/sony-ericsson-p910i.html?page=197) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/p910i).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/P910%20Series.pdf).

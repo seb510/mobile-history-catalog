@@ -20,6 +20,10 @@ image: /images/phones/sony-ericsson-p910i/commons-main.webp
 imageCredit: "Photo: MrDrBob · CC BY-SA 3.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_P910i.JPG
 storageExpandable: Memory Stick PRO Duo, up to 1 GB in the user guide
+ramMb: 32
+chipset: "ARM9"
+camera:
+  rear: "VGA (640 × 480)"
 ---
 
 The P910i adds another gesture to stylus input: unfold the flip and type on a miniature QWERTY keyboard. Its outer face remains a numeric keypad.
@@ -27,3 +31,5 @@ The P910i adds another gesture to stylus input: unfold the flip and type on a mi
 64 MB user storage and Memory Stick PRO Duo support its work-oriented role. The manufacturer’s guide specifies 155 g including battery and flip.
 
 [Manufacturer document](https://www.manualsdir.com/manuals/149794/sony-ericsson-p910i.html?page=197) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/p910i).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/P910%20Series.pdf).

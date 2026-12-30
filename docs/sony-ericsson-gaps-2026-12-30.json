@@ -1,0 +1,924 @@
+{
+ "checkedAt": "2026-12-30",
+ "source": "Official Sony Ericsson white papers, Internet Archive item sony-white-papers",
+ "models": [
+  {
+   "id": "sony-ericsson-c902",
+   "source": "https://archive.org/download/sony-white-papers/C902.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-38)",
+     "en": "Li-Po (BST-38)"
+    },
+    {
+     "field": "camera.front",
+     "uk": "QCIF, для відеодзвінків",
+     "en": "QCIF, for video calls"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Swift Black",
+      "Luscious Red"
+     ],
+     "en": [
+      "Swift Black",
+      "Luscious Red"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-c905",
+   "source": "https://archive.org/download/sony-white-papers/C905.pdf",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 930,
+     "en": 930
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-38)",
+     "en": "Li-Po (BST-38)"
+    },
+    {
+     "field": "dimensionsMm",
+     "uk": "104 × 49 × 18",
+     "en": "104 × 49 × 18"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Night Black",
+      "Ice Silver",
+      "Copper Gold"
+     ],
+     "en": [
+      "Night Black",
+      "Ice Silver",
+      "Copper Gold"
+     ]
+    },
+    {
+     "field": "network",
+     "uk": "GSM/EDGE 850/900/1800/1900 · UMTS/HSDPA 850/1900/2100",
+     "en": "GSM/EDGE 850/900/1800/1900 · UMTS/HSDPA 850/1900/2100"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k550i",
+   "source": "https://archive.org/download/sony-white-papers/K550.pdf",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None"
+    },
+    {
+     "field": "simType",
+     "uk": "Mini-SIM",
+     "en": "Mini-SIM"
+    },
+    {
+     "field": "storageMb",
+     "uk": 64,
+     "en": 64,
+     "previous": 77
+    },
+    {
+     "field": "weightGrams",
+     "uk": 95,
+     "en": 95,
+     "previous": 85
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k610i",
+   "source": "https://archive.org/download/sony-white-papers/K610.pdf",
+   "fields": [
+    {
+     "field": "storageMb",
+     "uk": 16,
+     "en": 16
+    },
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po або Li-Ion",
+     "en": "Li-Po or Li-Ion"
+    },
+    {
+     "field": "weightGrams",
+     "uk": 89,
+     "en": 89
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Urban Silver",
+      "Evening Red",
+      "Misty White"
+     ],
+     "en": [
+      "Urban Silver",
+      "Evening Red",
+      "Misty White"
+     ]
+    },
+    {
+     "field": "simType",
+     "uk": "Mini-SIM",
+     "en": "Mini-SIM"
+    },
+    {
+     "field": "display.sizeInches",
+     "uk": 1.9,
+     "en": 1.9
+    },
+    {
+     "field": "display.type",
+     "uk": "TFT, 262 тис. кольорів",
+     "en": "TFT, 262K colours"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k700i",
+   "source": "https://archive.org/download/sony-white-papers/K700i.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po або Li-Ion",
+     "en": "Li-Po or Li-Ion"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k750i",
+   "source": "https://archive.org/download/sony-white-papers/K750i.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po або Li-Ion",
+     "en": "Li-Po or Li-Ion"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k800i",
+   "source": "https://archive.org/download/sony-white-papers/K800.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 950,
+     "en": 950,
+     "previous": 900
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k810i",
+   "source": "https://archive.org/download/sony-white-papers/K810i.pdf",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 950,
+     "en": 950
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-k850i",
+   "source": "https://archive.org/download/sony-white-papers/K850i.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-38)",
+     "en": "Li-Po (BST-38)"
+    },
+    {
+     "field": "camera.front",
+     "uk": "QCIF, для відеодзвінків",
+     "en": "QCIF, for video calls"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-p800",
+   "source": "https://archive.org/download/sony-white-papers/P800,%20P802.pdf",
+   "fields": [
+    {
+     "field": "dimensionsMm",
+     "uk": "117 × 59 × 27",
+     "en": "117 × 59 × 27"
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Bluetooth",
+      "Інфрачервоний порт",
+      "USB"
+     ],
+     "en": [
+      "Bluetooth",
+      "Infrared port",
+      "USB"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM9",
+     "en": "ARM9"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-p900",
+   "source": "https://archive.org/download/sony-white-papers/P900,%20P908.pdf",
+   "fields": [
+    {
+     "field": "display.type",
+     "uk": "Сенсорний TFT",
+     "en": "TFT touchscreen"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-p910i",
+   "source": "https://archive.org/download/sony-white-papers/P910%20Series.pdf",
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 32,
+     "en": 32
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM9",
+     "en": "ARM9"
+    },
+    {
+     "field": "camera.rear",
+     "uk": "VGA (640 × 480)",
+     "en": "VGA (640 × 480)"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-p990i",
+   "source": "https://archive.org/download/sony-white-papers/P990i.pdf",
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 64,
+     "en": 64
+    },
+    {
+     "field": "storageMb",
+     "uk": 60,
+     "en": 60
+    },
+    {
+     "field": "battery.mah",
+     "uk": 950,
+     "en": 950
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-33)",
+     "en": "Li-Po (BST-33)"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Premium Silver"
+     ],
+     "en": [
+      "Premium Silver"
+     ]
+    },
+    {
+     "field": "display.sizeInches",
+     "uk": 2.76,
+     "en": 2.76
+    },
+    {
+     "field": "weightGrams",
+     "uk": 155,
+     "en": 155,
+     "previous": 150
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-s500i",
+   "source": "https://archive.org/download/sony-white-papers/S500.pdf",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Spring Yellow",
+      "Mysterious Green"
+     ],
+     "en": [
+      "Spring Yellow",
+      "Mysterious Green"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-s700i",
+   "source": "https://archive.org/download/sony-white-papers/S700.pdf",
+   "fields": [
+    {
+     "field": "storageNote",
+     "uk": "Понад 32 МБ вбудованої пам’яті",
+     "en": "More than 32 MB of built-in memory"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 780,
+     "en": 780
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion",
+     "en": "Li-Ion"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Arctic Silver"
+     ],
+     "en": [
+      "Arctic Silver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-t610",
+   "source": "https://archive.org/download/sony-white-papers/T610,%20T612.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-t68i",
+   "source": "https://archive.org/download/sony-white-papers/T68i,%20T68ie.pdf",
+   "fields": [
+    {
+     "field": "storageNote",
+     "uk": "Близько 800 КБ",
+     "en": "About 800 KB"
+    },
+    {
+     "field": "camera.rear",
+     "uk": "Немає вбудованої; знімна CommuniCam MCA-20 — окремий аксесуар",
+     "en": "None built in; the clip-on CommuniCam MCA-20 is a separate accessory"
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-14)",
+     "en": "Li-Po (BST-14)"
+    },
+    {
+     "field": "dimensionsMm",
+     "uk": "100 × 48 × 20 мм",
+     "en": "100 × 48 × 20 mm",
+     "previous": "101 × 48 × 19.5 мм"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w580i",
+   "source": "https://archive.org/download/sony-white-papers/W580i,%20W580c.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Style White",
+      "Urban Grey",
+      "Boulevard Black",
+      "Metro Pink"
+     ],
+     "en": [
+      "Style White",
+      "Urban Grey",
+      "Boulevard Black",
+      "Metro Pink"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w610i",
+   "source": "https://archive.org/download/sony-white-papers/W610.pdf",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None"
+    },
+    {
+     "field": "simType",
+     "uk": "Mini-SIM",
+     "en": "Mini-SIM"
+    },
+    {
+     "field": "weightGrams",
+     "uk": 95,
+     "en": 95,
+     "previous": 93
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w705",
+   "source": "https://archive.org/download/sony-white-papers/W705.pdf",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 1000,
+     "en": 1000
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-33)",
+     "en": "Li-Po (BST-33)"
+    },
+    {
+     "field": "camera.front",
+     "uk": "Є, для відеодзвінків",
+     "en": "Yes, for video calls"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Luxury Silver",
+      "Passionate Red",
+      "Midnight Silver"
+     ],
+     "en": [
+      "Luxury Silver",
+      "Passionate Red",
+      "Midnight Silver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w800i",
+   "source": "https://archive.org/download/sony-white-papers/W800i.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po або Li-Ion",
+     "en": "Li-Po or Li-Ion"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w810i",
+   "source": "https://archive.org/download/sony-white-papers/W810.pdf",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Satin Black"
+     ],
+     "en": [
+      "Satin Black"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w880i",
+   "source": "https://archive.org/download/sony-white-papers/W880.pdf",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "VGA, для відеодзвінків",
+     "en": "VGA, for video calls"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 950,
+     "en": 950
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Bluetooth 2.0",
+      "USB"
+     ],
+     "en": [
+      "Bluetooth 2.0",
+      "USB"
+     ]
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Flame Black",
+      "Steel Silver"
+     ],
+     "en": [
+      "Flame Black",
+      "Steel Silver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w900i",
+   "source": "https://archive.org/download/sony-white-papers/W900.pdf",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "QCIF, для відеодзвінків",
+     "en": "QCIF, for video calls"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po або Li-Ion",
+     "en": "Li-Po or Li-Ion"
+    },
+    {
+     "field": "dimensionsMm",
+     "uk": "109 × 49 × 24",
+     "en": "109 × 49 × 24"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Black",
+      "White"
+     ],
+     "en": [
+      "Black",
+      "White"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w910i",
+   "source": "https://archive.org/download/sony-white-papers/W910i.pdf",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 920,
+     "en": 920
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Ion (BST-39)",
+     "en": "Li-Ion (BST-39)"
+    },
+    {
+     "field": "camera.front",
+     "uk": "QCIF, для відеодзвінків",
+     "en": "QCIF, for video calls",
+     "previous": "VGA"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w960i",
+   "source": "https://archive.org/download/sony-white-papers/W960.pdf",
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 128,
+     "en": 128
+    },
+    {
+     "field": "camera.front",
+     "uk": "VGA, для відеодзвінків",
+     "en": "VGA, for video calls"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Vinyl Black"
+     ],
+     "en": [
+      "Vinyl Black"
+     ]
+    },
+    {
+     "field": "chipset",
+     "uk": "ARM9",
+     "en": "ARM9"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w980i",
+   "source": "https://archive.org/download/sony-white-papers/W980.pdf",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "QCIF, для відеодзвінків",
+     "en": "QCIF, for video calls"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 930,
+     "en": 930
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-38)",
+     "en": "Li-Po (BST-38)"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Piano Black"
+     ],
+     "en": [
+      "Piano Black"
+     ]
+    },
+    {
+     "field": "display.sizeInches",
+     "uk": 2.2,
+     "en": 2.2
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-z1010",
+   "source": "https://archive.org/download/sony-white-papers/Z1010.pdf",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 1200,
+     "en": 1200
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Power Red",
+      "Precious Silver"
+     ],
+     "en": [
+      "Power Red",
+      "Precious Silver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-z600",
+   "source": "https://archive.org/download/sony-white-papers/Z600.pdf",
+   "fields": [
+    {
+     "field": "storageNote",
+     "uk": "До 2 МБ",
+     "en": "Up to 2 MB"
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-xperia-arc-s",
+   "source": "https://archive.org/download/sony-white-papers/Xperia%20arc%20S%20LT18i,%20LT18a.pdf",
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 512,
+     "en": 512
+    },
+    {
+     "field": "battery.mah",
+     "uk": 1500,
+     "en": 1500
+    },
+    {
+     "field": "network",
+     "uk": "GSM/EDGE 850/900/1800/1900 · UMTS/HSPA 900/2100",
+     "en": "GSM/EDGE 850/900/1800/1900 · UMTS/HSPA 900/2100"
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Wi-Fi",
+      "Bluetooth 2.1 + EDR",
+      "micro-USB",
+      "A-GPS"
+     ],
+     "en": [
+      "Wi-Fi",
+      "Bluetooth 2.1 + EDR",
+      "micro-USB",
+      "A-GPS"
+     ]
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Midnight Blue",
+      "Misty Silver",
+      "Gloss Black",
+      "Sakura Pink",
+      "Pure White"
+     ],
+     "en": [
+      "Midnight Blue",
+      "Misty Silver",
+      "Gloss Black",
+      "Sakura Pink",
+      "Pure White"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-xperia-play",
+   "source": "https://archive.org/download/sony-white-papers/Xperia%20PLAY%20R800a,%20R800at,%20R88i,%20R800x.pdf",
+   "fields": [
+    {
+     "field": "network",
+     "uk": "GSM/EDGE 850/900/1800/1900 · UMTS/HSPA 900/2100",
+     "en": "GSM/EDGE 850/900/1800/1900 · UMTS/HSPA 900/2100"
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Black",
+      "White"
+     ],
+     "en": [
+      "Black",
+      "White"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-xperia-x1",
+   "source": "https://archive.org/download/sony-white-papers/Xperia%20X1.pdf",
+   "fields": [
+    {
+     "field": "ramMb",
+     "uk": 256,
+     "en": 256
+    },
+    {
+     "field": "camera.rear",
+     "uk": "3,2 МП, автофокус, підсвічування",
+     "en": "3.2 MP, autofocus, photo light"
+    },
+    {
+     "field": "camera.front",
+     "uk": "QCIF, для відеодзвінків",
+     "en": "QCIF, for video calls"
+    },
+    {
+     "field": "battery.mah",
+     "uk": 1500,
+     "en": 1500
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po",
+     "en": "Li-Po"
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "Wi-Fi",
+      "Bluetooth 2.0",
+      "USB",
+      "A-GPS"
+     ],
+     "en": [
+      "Wi-Fi",
+      "Bluetooth 2.0",
+      "USB",
+      "A-GPS"
+     ]
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Solid Black",
+      "Steel Silver"
+     ],
+     "en": [
+      "Solid Black",
+      "Steel Silver"
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "id": "sony-ericsson-c902",
+   "field": "battery.mah",
+   "reason": "White paper lists BST-38 as 950 mAh for the C902 and 930 mAh for the K850i on the same page"
+  },
+  {
+   "id": "sony-ericsson-c905",
+   "field": "camera.front",
+   "reason": "White paper says there is no video call camera, but gives a video call time; no second source checked"
+  },
+  {
+   "id": "sony-ericsson-k810i",
+   "field": "weightGrams",
+   "reason": "K810 white paper: 103.5 g; catalogue value 115 g kept"
+  },
+  {
+   "id": "sony-ericsson-p990i",
+   "field": "dimensionsMm",
+   "reason": "Thickness 25 mm in one table, 26 mm in another"
+  },
+  {
+   "id": "sony-ericsson-s500i",
+   "field": "weightGrams",
+   "reason": "White paper: 93 g; GSMchoice and catalogue: 94 g"
+  },
+  {
+   "id": "sony-ericsson-t610",
+   "field": "battery.mah",
+   "reason": "White paper gives both 700 mAh (BST-14) and 750 mAh (BST-25); catalogue has 770"
+  },
+  {
+   "id": "sony-ericsson-w800i",
+   "field": "weightGrams",
+   "reason": "W800 white paper: 97.5 g; W810 white paper: 99 g for the W800"
+  },
+  {
+   "id": "sony-ericsson-xperia-x1",
+   "field": "weightGrams",
+   "reason": "May 2008 pre-release white paper: 158 g; catalogue value 145 g kept"
+  },
+  {
+   "id": "sony-ericsson-w910i",
+   "field": "storageMb",
+   "reason": "Own white paper: 40 MB; later W980 white paper: 35 MB, kept"
+  }
+ ]
+}

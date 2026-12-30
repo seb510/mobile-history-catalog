@@ -10,11 +10,13 @@ display:
   type: "TFT, 262K кольорів"
 camera:
   rear: "5 МП з автофокусом, ксеноновим і LED-спалахом"
+  front: "QCIF, для відеодзвінків"
 storageMb: 40
 storageExpandable: "Memory Stick Micro (M2)"
 battery:
   mah: 930
   removable: true
+  type: "Li-Po (BST-38)"
 network: "GSM 850/900/1800/1900, GPRS/EDGE + HSDPA"
 connectivity: ["Bluetooth 2.0", "USB"]
 os: "власна (Sony Ericsson)"
@@ -43,3 +45,5 @@ K850i розвинув Cyber-shot до 5-мегапіксельної камер
 Медіабраузер об’єднав фотографії, відео, музику й подкасти; автоматичний поворот допомагав переглядати кадри. HSDPA доповнював камеру можливістю завантажувати матеріали в мережу. [Порівняння з K800i](/compare/?a=sony-ericsson-k800i&b=sony-ericsson-k850i) показує розвиток Cyber-shot через роздільність, керування та роботу з медіа — без твердження, що якість визначають лише мегапікселі.
 
 Джерело: [анонс Sony Ericsson K850 від 14 червня 2007 року](https://www.webwire.com/ViewPressRel.asp?aId=39511).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/K850i.pdf).

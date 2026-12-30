@@ -36,6 +36,8 @@ gallery:
     alt: "Sony Ericsson Xperia PLAY в колекції Mobile Phone Museum"
     imageCredit: "Фото: Mobile Phone Museum · mobilephonemuseum.com"
     imageSourceUrl: https://www.mobilephonemuseum.com/phone-detail/xperia-play
+network: "GSM/EDGE 850/900/1800/1900 · UMTS/HSPA 900/2100"
+colors: ["Black", "White"]
 ---
 
 У закритому вигляді Xperia PLAY працював як звичайний сенсорний смартфон. Якщо посунути екран убік, під ним відкривалися хрестовина, чотири кнопки з символами PlayStation і дві круглі сенсорні зони. Під час гри пальці залишали екран відкритим, а напрямок руху можна було відчути на дотик.
@@ -45,3 +47,5 @@ gallery:
 У горизонтальному положенні вказівні пальці лягали на дві плечові кнопки, а великі залишалися на хрестовині та ігрових клавішах. Так можна було одночасно рухатися й виконувати ще одну дію. Після гри достатньо було засунути контролер, щоб повернутися до портретного екрана телефона.
 
 Джерела: [Mobile Phone Museum · Xperia PLAY](https://www.mobilephonemuseum.com/phone-detail/xperia-play), [PhoneArena](https://www.phonearena.com/reviews/Sony-Ericsson-Xperia-PLAY-Review_id2700), [Sony Ericsson · White Paper](https://media.dustin.eu/media/d200001001367559/xperia-play-productdatasheetbrochure.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/Xperia%20PLAY%20R800a,%20R800at,%20R88i,%20R800x.pdf).

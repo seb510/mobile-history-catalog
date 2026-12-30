@@ -3,11 +3,12 @@ brand: "Sony Ericsson"
 model: "P990i"
 year: 2005
 formFactor: "fold-out-keyboard"
-weightGrams: 150
+weightGrams: 155
 simType: "Mini-SIM"
 display:
   resolution: "240 × 320"
   type: "TFT touchscreen, 262K colours"
+  sizeInches: 2.76
 os: "Symbian OS 9.1 / UIQ 3"
 chipset: "Philips Nexperia PNX4008 (ARM9, 208 MHz)"
 milestone: "A UIQ 3 smartphone with a touchscreen, flip keypad and QWERTY"
@@ -24,6 +25,8 @@ connectivity:
   - "FM radio with RDS"
 battery:
   removable: true
+  mah: 950
+  type: "Li-Po (BST-33)"
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-p990i/wikipedia.webp"
 imageCaption: "The P990i with its flip lowered, showing the QWERTY keyboard and the German Wikipedia main page in landscape."
@@ -35,6 +38,9 @@ gallery:
     caption: "The P990i upright with the flip open."
     imageCredit: "Photo: unknown author, public domain, Wikimedia Commons"
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:P990i-open.JPG"
+ramMb: 64
+storageMb: 60
+colors: ["Premium Silver"]
 ---
 
 Sony Ericsson announced the P990 in October 2005 as its new flagship. It was the first smartphone on Symbian OS 9.1 with the UIQ 3 interface, though it only reached buyers in summer 2006.
@@ -45,3 +51,5 @@ Sony Ericsson announced the P990 in October 2005 as its new flagship. It was the
 The lighter P1i of 2007 succeeded it.
 
 Sources: [Phys.org — Sony Ericsson unveils the P990](https://phys.org/news/2005-10-sony-ericsson-unveils-umts-p990.html), [Engadget, 10 October 2005](https://www.engadget.com/2005/10/10/the-sony-ericsson-p990-umts-and-wifi-smartphone-is-official/), [GSMArena — P990 review](https://www.gsmarena.com/sony_ericsson_p990-review-101.php).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/P990i.pdf).

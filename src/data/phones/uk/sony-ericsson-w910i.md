@@ -12,9 +12,11 @@ storageMb: 35
 storageExpandable: Memory Stick Micro (M2)
 camera:
   rear: 2 MP
-  front: VGA
+  front: "QCIF, для відеодзвінків"
 battery:
   removable: true
+  mah: 920
+  type: "Li-Ion (BST-39)"
 network: GSM 850/900/1800/1900 · UMTS 2100/HSDPA
 connectivity:
   - Bluetooth 2.0
@@ -54,3 +56,5 @@ W910i зробив рух частиною музичного сценарію. 
 Це слайдер 2007 року, який залишався помітним і наступного сезону: на Global Mobile Awards 2008 W910 отримав нагороду Best Mobile Handset or Device. У ньому цінні не рекордні характеристики камери, а зв’язок музики, жесту й тонкого корпуса.
 
 Джерела: [Sony Ericsson · W980 white paper, W910 comparison](https://www-support-downloads.sonymobile.com/w980/whitepaper_EN_w980.pdf); [Sony Ericsson · W595 white paper, W910 comparison](https://www-support-downloads.sonymobile.com/w595/whitepaper_EN_w595_1.pdf); [Ericsson · Contact 2/2008, award](https://www.ericsson.com/4ac5da/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/2000s/co-2008-02.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/W910i.pdf).

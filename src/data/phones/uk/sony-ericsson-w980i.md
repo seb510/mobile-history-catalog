@@ -9,12 +9,14 @@ simType: "Mini-SIM"
 display:
   resolution: "240 × 320"
   type: "TFT, 262 тис. кольорів"
+  sizeInches: 2.2
 os: "Власна платформа Sony Ericsson"
 storageMb: 8192
 milestone: "Розкладачка Walkman з кнопками плеєра й екраном на кришці"
 network: "GSM 850/900/1800/1900, UMTS/HSDPA 2100"
 camera:
   rear: "3,2 Мп"
+  front: "QCIF, для відеодзвінків"
 storageExpandable: "Немає"
 connectivity:
   - "Bluetooth 2.0"
@@ -22,6 +24,8 @@ connectivity:
   - "FM-радіо"
 battery:
   removable: true
+  mah: 930
+  type: "Li-Po (BST-38)"
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-w980i/red-closed.webp"
 imageCaption: "W980 у кольорі Violin Red закрита: зовнішній екран плеєра й кнопки під ним."
@@ -33,6 +37,7 @@ gallery:
     caption: "Та сама W980 розкрита."
     imageCredit: "Фото: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W980_(Violin_Red)_-_Front_(Open).jpg"
+colors: ["Piano Black"]
 ---
 
 Sony Ericsson представила W980 10 лютого 2008 року перед Mobile World Congress у Барселоні. Це найдосконаліший Walkman-телефон компанії у формі розкладачки.
@@ -43,3 +48,5 @@ Sony Ericsson представила W980 10 лютого 2008 року пере
 Телефон випускали в кольорах Piano Black, Opera Brown і Violin Red; поставки почалися влітку 2008 року.
 
 Джерела: [Stuff — «найкращий Walkman-телефон Sony Ericsson»](https://www.stuff.tv/news/sony-ericssons-ultimate-walkman-phone/), [PhoneArena — анонс W980 і Z770](https://www.phonearena.com/news/W980-and-Z770-Sony-Ericssons-launched_id2430), [GSMArena — огляд W980](https://www.gsmarena.com/sony_ericsson_w980-review-245.php).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/W980.pdf).

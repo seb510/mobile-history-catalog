@@ -10,10 +10,11 @@ display:
 battery:
   mah: 700
   removable: true
+  type: "Li-Po (BST-14)"
 network: "GSM 900/1800/1900 (три діапазони)"
 connectivity: ["Bluetooth 1.0b", "Інфрапорт"]
 os: "власна (Sony Ericsson)"
-dimensionsMm: "101 × 48 × 19.5 мм"
+dimensionsMm: "100 × 48 × 20 мм"
 weightGrams: 84
 colors: ["Arctic Blue"]
 simType: "Mini-SIM"
@@ -29,6 +30,9 @@ gallery:
     alt: Нижній торець Sony Ericsson T68i кольору Arctic Blue
     imageCredit: "Фото: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_T68i_(Arctic_Blue)_-_Bottom.jpg
+storageNote: "Близько 800 КБ"
+camera:
+  rear: "Немає вбудованої; знімна CommuniCam MCA-20 — окремий аксесуар"
 ---
 
 T68i демонструє проміжний етап між кольоровим телефоном і камерофоном. Вбудованої камери він не мав, але працював із зовнішньою CommuniCam. White Paper квітня 2002 року прямо описує підтримку MCA-20: фотографії можна було переглядати, зберігати та надсилати з телефона.
@@ -38,3 +42,5 @@ T68i демонструє проміжний етап між кольорови�
 Bluetooth, інфрапорт і синхронізація контактів та календаря пов’язували T68i з іншими пристроями. У каталозі він важливий саме цим поєднанням кольору, повідомлень та аксесуарів. [Порівняння з T610](/compare/?a=sony-ericsson-t68i&b=sony-ericsson-t610) показує наступний крок — камеру вже всередині корпусу.
 
 Джерело: [Sony Ericsson T68i White Paper, квітень 2002 року, архівна копія](https://altehandys.de/downloads/wp-se-t68i.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/T68i,%20T68ie.pdf).

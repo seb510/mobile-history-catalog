@@ -10,11 +10,13 @@ display:
   type: "TFT, 262K colours"
 camera:
   rear: "5 MP with autofocus, xenon and LED flashes"
+  front: "QCIF, for video calls"
 storageMb: 40
 storageExpandable: "Memory Stick Micro (M2)"
 battery:
   mah: 930
   removable: true
+  type: "Li-Po (BST-38)"
 network: "GSM 850/900/1800/1900, GPRS/EDGE + HSDPA"
 connectivity: ["Bluetooth 2.0", "USB"]
 os: "Sony Ericsson proprietary platform"
@@ -43,3 +45,5 @@ The camera had an automatic shutter that opened when the camera button was press
 The media browser brought photos, video, music and podcasts together, with automatic rotation for viewing images. HSDPA complemented the camera with a way to upload material online. [Compare it with the K800i](/en/compare/?a=sony-ericsson-k800i&b=sony-ericsson-k850i) to trace Cyber-shot's evolution through resolution, controls and media handling — not just megapixel counts.
 
 Source: [Sony Ericsson K850 announcement, 14 June 2007](https://www.webwire.com/ViewPressRel.asp?aId=39511).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/K850i.pdf).

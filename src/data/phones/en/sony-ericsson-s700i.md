@@ -34,6 +34,11 @@ gallery:
 milestone: A 180-degree swivel reveals the keypad, with a camera-style reverse side
 imageCaption: The photographs show the regional S700c with its keypad open. Specifications describe the S700i; regional software and versions are not treated as identical.
 os: "Proprietary platform Sony Ericsson"
+storageNote: "More than 32 MB of built-in memory"
+battery:
+  mah: 780
+  type: "Li-Ion"
+colors: ["Arctic Silver"]
 ---
 
 The S700i rotates its upper section through 180 degrees to uncover the number keys. Closed, it still leaves the screen and navigation controls accessible. Turn it over and the arrangement resembles a compact camera, with a lens shutter that activates shooting.
@@ -43,3 +48,5 @@ The S700 family arrived in 2004 with a 1.3MP CCD camera, QVGA screen and Memory 
 [Compare the S700i and W550i](/en/compare/?a=sony-ericsson-s700i&b=sony-ericsson-w550i).
 
 Sources: [Sony Ericsson — S700 announcement, contemporary reproduction](https://www.esato.com/archive/t.php/t-52995); [Sony Ericsson S700i user guide, October 2004](https://manuzoid.com/manuals/8mkEO-Sony%20Ericsson%20S700i%20User%20manual); [Sony — Q3 2004, S700 shipments](https://www.sony.com/en/SonyInfo/IR/library/semc/q304.html).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/S700.pdf).

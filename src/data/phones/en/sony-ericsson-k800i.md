@@ -14,8 +14,9 @@ camera:
 storageMb: 64
 storageExpandable: Memory Stick Micro (M2)
 battery:
-  mah: 900
+  mah: 950
   removable: true
+  type: "Li-Po"
 network: GSM 900/1800/1900 + UMTS 2100 (3G)
 connectivity:
   - Bluetooth 2.0
@@ -51,3 +52,5 @@ UMTS added video telephony and faster data transfer on compatible networks, whil
 Source: [Sony Ericsson K800 White Paper, June 2006](https://www.manualslib.com/manual/647475/Sony-Ericsson-K800.html).
 
 [Compare K800i and K750i](/en/compare/?a=sony-ericsson-k800i&b=sony-ericsson-k750i).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/K800.pdf).

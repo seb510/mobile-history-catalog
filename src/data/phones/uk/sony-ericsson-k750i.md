@@ -15,6 +15,7 @@ storageExpandable: Memory Stick Pro Duo, до 2 ГБ (64 МБ у комплек�
 battery:
   mah: 900
   removable: true
+  type: "Li-Po або Li-Ion"
 network: GSM 900/1800/1900 (три діапазони)
 connectivity:
   - Bluetooth 2.0
@@ -64,3 +65,5 @@ K750i 2005 року став одним із центральних камеро
 Джерела: [Sony — річний звіт 2005, K750 та W800](https://www.sony.com/en/SonyInfo/IR/library/ar/SonyAR05-E.pdf), [Sony Ericsson — White Paper K800 із порівнянням K750](https://www.manualslib.com/manual/647475/Sony-Ericsson-K800.html).
 
 [Порівняти K750i і W800i](/compare/?a=sony-ericsson-k750i&b=sony-ericsson-w800i).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/K750i.pdf).

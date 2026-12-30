@@ -19,6 +19,9 @@ camera:
   rear: VGA
 storageExpandable: Memory Stick Duo, up to 128 MB; 16 MB supplied
 network: GSM 900/1800/1900
+dimensionsMm: "117 × 59 × 27"
+connectivity: ["Bluetooth", "Infrared port", "USB"]
+chipset: "ARM9"
 ---
 
 The P800’s flip keys operate over its touchscreen. Folding back or removing the panel changes the interaction from calls to stylus and organiser.
@@ -26,3 +29,5 @@ The P800’s flip keys operate over its touchscreen. Folding back or removing th
 UIQ, Jog Dial and Memory Stick Duo define this early 2002 smartphone. The pictured phone has its flip removed, an intended mode rather than a missing body part.
 
 [Manufacturer document](https://altehandys.de/downloads/wp-se-p800.pdf) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-p800).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/P800,%20P802.pdf).

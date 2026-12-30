@@ -23,6 +23,7 @@ connectivity:
 battery:
   type: "Li-Po"
   removable: true
+  mah: 900
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-s500i/green-closed.webp"
 imageCaption: "S500i у кольорі Mysterious Green; на екрані тема з квітами й логотип T-Mobile."
@@ -34,6 +35,7 @@ gallery:
     caption: "Той самий S500i з висунутою клавіатурою."
     imageCredit: "Фото: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_S500i_(Mysterious_Green)_-_Front_(Open).jpg"
+colors: ["Spring Yellow", "Mysterious Green"]
 ---
 
 Sony Ericsson показала S500 8 травня 2007 року разом із T650. Тонкий слайдер завтовшки 14 мм зробили на тій самій апаратній платформі, що й W580.
@@ -44,3 +46,5 @@ Sony Ericsson показала S500 8 травня 2007 року разом із
 У продажу S500i з’явився влітку 2007 року; у США — восени.
 
 Джерела: [Phys.org — Sony Ericsson представляє тонкі слайдери](https://phys.org/news/2007-05-sony-ericsson-unveils-slim-slider.html), [Engadget, 08.05.2007](https://www.engadget.com/2007/05/08/sony-ericsson-announces-the-s500/), [Mobile Phone Museum · S500i](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-s500i).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/S500.pdf).

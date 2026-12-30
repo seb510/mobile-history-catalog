@@ -21,6 +21,8 @@ connectivity:
   - "USB"
 battery:
   removable: true
+  mah: 1200
+  type: "Li-Po"
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-z1010/museum-open.webp"
 imageCaption: "The Z1010 open, with the inner video-call camera above the keypad."
@@ -37,6 +39,7 @@ gallery:
     caption: "The back of the Z1010 with the main camera."
     imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
     imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010"
+colors: ["Power Red", "Precious Silver"]
 ---
 
 Sony Ericsson unveiled the Z1010 on 17 February 2003 at 3GSM World Congress in Cannes. It was the company’s first UMTS phone, designed around video calling.
@@ -47,3 +50,5 @@ Sony Ericsson unveiled the Z1010 on 17 February 2003 at 3GSM World Congress in C
 The Z1010 reached shops in late 2003 and 2004, as the first commercial 3G networks launched in Europe.
 
 Sources: [Esato — Sony Ericsson unveils its first 3G phone, the Z1010](https://www.esato.com/news/sony-ericsson-unveils-its-first-3g-phone-z1010-35), [The Register, 5 September 2003](https://www.theregister.com/2003/09/05/sony_ericsson_3g_phone_set/), [Mobile Phone Museum · Z1010](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-z1010).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/Z1010.pdf).

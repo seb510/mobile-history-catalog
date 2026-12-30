@@ -18,6 +18,7 @@ os: "Symbian OS 7.0 · UIQ 2.1"
 display:
   sizeInches: 2.9
   resolution: "208 × 320 px"
+  type: "TFT touchscreen"
 dimensionsMm: "57 × 115 × 24 mm"
 weightGrams: 150
 simType: "Mini-SIM"
@@ -42,3 +43,5 @@ The P900 illustrates how different Symbian smartphones could feel. UIQ accommoda
 According to Sony Ericsson's own technical data, the battery delivered up to 13 hours of talk time and up to 400 hours on standby. The phone had only a basic VGA camera with no flash or zoom — adequate in 2003 for simple photos and MMS. A Memory Stick Duo slot (a 32 MB card was included) extended the 16 MB of built-in user storage.
 
 [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-p900), [Sony Ericsson · P900/P908 White Paper, December 2003 (archival copy)](http://altehandys.de/downloads/wp-se-p900.pdf)
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/P900,%20P908.pdf).

@@ -15,6 +15,7 @@ storageExpandable: Memory Stick Pro Duo, up to 2 GB (64 MB included)
 battery:
   mah: 900
   removable: true
+  type: "Li-Po or Li-Ion"
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
   - Bluetooth 2.0
@@ -63,3 +64,5 @@ A music player and ordinary communication features complemented the camera. The 
 Sources: [Sony annual report 2005 — K750 and W800](https://www.sony.com/en/SonyInfo/IR/library/ar/SonyAR05-E.pdf), [Sony Ericsson K800 white paper, including a K750 comparison](https://www.manualslib.com/manual/647475/Sony-Ericsson-K800.html).
 
 [Compare K750i and W800i](/en/compare/?a=sony-ericsson-k750i&b=sony-ericsson-w800i).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/K750i.pdf).

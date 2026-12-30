@@ -10,12 +10,13 @@ display:
 battery:
   mah: 700
   removable: true
+  type: "Li-Po (BST-14)"
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
   - Bluetooth 1.0b
   - Infrared
 os: Proprietary (Sony Ericsson)
-dimensionsMm: 101 × 48 × 19.5 mm
+dimensionsMm: "100 × 48 × 20 mm"
 weightGrams: 84
 colors:
   - Arctic Blue
@@ -32,6 +33,9 @@ gallery:
     alt: Bottom edge of the Arctic Blue Sony Ericsson T68i
     imageCredit: "Photo: Beamish4, CC BY-SA 4.0, Wikimedia Commons"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_T68i_(Arctic_Blue)_-_Bottom.jpg
+storageNote: "About 800 KB"
+camera:
+  rear: "None built in; the clip-on CommuniCam MCA-20 is a separate accessory"
 ---
 
 The T68i captures a transition between the colour phone and the camera phone. It had no built-in camera, but supported an external CommuniCam. Its April 2002 white paper explicitly described the MCA-20 and the ability to view, save and send photographs from the phone.
@@ -42,3 +46,5 @@ The T68i captures a transition between the colour phone and the camera phone. It
 Bluetooth, infrared and contact/calendar synchronisation connected the T68i with other devices. Its significance here lies in combining colour, messaging and accessories. [Compare it with the T610](/en/compare/?a=sony-ericsson-t68i&b=sony-ericsson-t610) to see the next step: a camera inside the body.
 
 Source: [Sony Ericsson T68i White Paper, April 2002, archived copy](https://altehandys.de/downloads/wp-se-t68i.pdf).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/T68i,%20T68ie.pdf).

@@ -18,6 +18,7 @@ os: "Symbian OS 7.0 · UIQ 2.1"
 display:
   sizeInches: 2.9
   resolution: "208 × 320 px"
+  type: "Сенсорний TFT"
 dimensionsMm: "57 × 115 × 24 мм"
 weightGrams: 150
 simType: "Mini-SIM"
@@ -42,3 +43,5 @@ gallery:
 За офіційними технічними даними Sony Ericsson, акумулятор забезпечував до 13 годин розмови й до 400 годин очікування. Апарат підтримував лише камеру VGA без спалаху й зуму — для 2003 року цього було достатньо для простих фотографій і MMS. Слот Memory Stick Duo (у комплекті — картка на 32 МБ) розширював 16 МБ вбудованої користувацької пам'яті.
 
 [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-p900), [Sony Ericsson · White Paper P900/P908, грудень 2003 (архівна копія)](http://altehandys.de/downloads/wp-se-p900.pdf)
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/P900,%20P908.pdf).

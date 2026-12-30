@@ -15,6 +15,7 @@ storageExpandable: Memory Stick Pro Duo, up to 2 GB (512 MB included)
 battery:
   mah: 900
   removable: true
+  type: "Li-Po or Li-Ion"
 network: GSM 900/1800/1900 (tri-band)
 connectivity:
   - Bluetooth 2.0
@@ -60,3 +61,5 @@ Alongside the K750i, it shows two Sony Ericsson priorities: photography as an ev
 Sources: [Ericsson Contact 3/2005 — Walkman brings music to the mobile, p. 7](https://www.ericsson.com/4ac5f6/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/2000s/ericsson_contact_2005_03.pdf), [Sony — W800 as the first Walkman phone](https://www.sony.com/en/SonyInfo/IR/library/ar/SonyAR05-E.pdf).
 
 [Compare W800i and ROKR E1](/en/compare/?a=sony-ericsson-w800i&b=motorola-rokr-e1).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/W800i.pdf).

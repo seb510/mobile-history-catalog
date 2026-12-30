@@ -23,6 +23,12 @@ imageSourceUrl: https://www.mobilephonemuseum.com/phone-detail/c905i
 camera:
   rear: 8,1 МП, автофокус, ксеноновий спалах
 os: "Власна платформа Sony Ericsson"
+battery:
+  mah: 930
+  type: "Li-Po (BST-38)"
+dimensionsMm: "104 × 49 × 18"
+colors: ["Night Black", "Ice Silver", "Copper Gold"]
+network: "GSM/EDGE 850/900/1800/1900 · UMTS/HSDPA 850/1900/2100"
 ---
 
 Закритий C905 нагадує компактну камеру, відкритий повертає цифрову клавіатуру. Шторка об’єктива та хват для горизонтальної зйомки роблять Cyber-shot фізичним сценарієм.
@@ -30,3 +36,5 @@ os: "Власна платформа Sony Ericsson"
 8,1-мегапіксельна камера з ксеноновим спалахом доповнена Wi-Fi та GPS. До 160 МБ — користувацьке сховище; обсяг залежить від прошивки й наявних файлів.
 
 [Джерело виробника](https://manualzz.com/doc/22554969/sony-ericsson-cyber-shot-c905-white-paper) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/c905i).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/C905.pdf).

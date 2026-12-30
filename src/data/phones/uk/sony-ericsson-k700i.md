@@ -14,6 +14,7 @@ storageMb: 41
 battery:
   mah: 700
   removable: true
+  type: "Li-Po або Li-Ion"
 network: "GSM 900/1800/1900 (три діапазони)"
 connectivity: ["Bluetooth 1.1", "Інфрапорт"]
 os: "власна (Sony Ericsson)"
@@ -42,3 +43,5 @@ K700i зібрав фотографування, відеокліпи, MP3 і FM
 Медіаплеєр відтворював музику й відео, радіо зберігало улюблені станції, Bluetooth та інфрапорт передавали файли між пристроями. У таймлайні модель представляє зближення телефону, плеєра та кишенькової камери. [Порівняйте її з K750i](/compare/?a=sony-ericsson-k700i&b=sony-ericsson-k750i), щоб простежити наступний крок камерної серії.
 
 Джерело: [Sony Ericsson K700i White Paper, листопад 2004 року, архівна копія](https://altehandys.de/downloads/wp-se-k700.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/K700i.pdf).

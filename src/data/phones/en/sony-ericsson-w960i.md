@@ -16,6 +16,7 @@ milestone: "A touchscreen Walkman with 8 GB of storage and Wi-Fi"
 network: "GSM 900/1800/1900, UMTS 2100"
 camera:
   rear: "3.2 MP, autofocus"
+  front: "VGA, for video calls"
 storageExpandable: "None"
 connectivity:
   - "Wi-Fi"
@@ -24,6 +25,7 @@ connectivity:
 battery:
   type: "Li-Po (BST-33)"
   removable: true
+  mah: 900
 dateAdded: "2026-12-13"
 image: "/images/phones/sony-ericsson-w960i/museum-front.webp"
 imageCaption: "The W960i from the front, with the touchscreen above the number pad."
@@ -40,6 +42,9 @@ gallery:
     caption: "The W960i from the side."
     imageCredit: "Photo: Mobile Phone Museum · mobilephonemuseum.com"
     imageSourceUrl: "https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i"
+ramMb: 128
+colors: ["Vinyl Black"]
+chipset: "ARM9"
 ---
 
 Sony Ericsson announced the W960i in June 2007, weeks before the first iPhone went on sale. It succeeded the W950 as the company’s most expensive music phone at the time.
@@ -50,3 +55,5 @@ Sony Ericsson announced the W960i in June 2007, weeks before the first iPhone we
 Shipments began in November 2007. There was no memory card slot.
 
 Sources: [All About Symbian — W960i with Wi-Fi](https://allaboutsymbian.com/news/item/5440_Sony_Ericsson_W960i-WiFi_Walkm.php), [Engadget, 14 June 2007](https://www.engadget.com/2007/06/14/a-closer-look-at-sony-ericssons-w910-and-w960/), [Mobile Phone Museum · W960i](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w960i).
+
+Specifications checked against: [Sony Ericsson White Paper (archived copy)](https://archive.org/download/sony-white-papers/W960.pdf).

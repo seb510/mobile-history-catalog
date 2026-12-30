@@ -19,6 +19,9 @@ camera:
   rear: VGA
 storageExpandable: Memory Stick Duo, до 128 МБ; 16 МБ у комплекті
 network: GSM 900/1800/1900
+dimensionsMm: "117 × 59 × 27"
+connectivity: ["Bluetooth", "Інфрачервоний порт", "USB"]
+chipset: "ARM9"
 ---
 
 У P800 цифрові клавіші фліпа працюють поверх сенсорного екрана. Відкинути або зняти панель — означає перейти від дзвінків до стилуса й органайзера.
@@ -26,3 +29,5 @@ network: GSM 900/1800/1900
 UIQ, Jog Dial і Memory Stick Duo задають досвід раннього смартфона 2002 року. На фото фліп знятий: це штатний спосіб користування, а не неповний корпус.
 
 [Джерело виробника](https://altehandys.de/downloads/wp-se-p800.pdf) · [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-p800).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/P800,%20P802.pdf).

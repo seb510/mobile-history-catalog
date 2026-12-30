@@ -14,8 +14,9 @@ camera:
 storageMb: 64
 storageExpandable: "Memory Stick Micro (M2)"
 battery:
-  mah: 900
+  mah: 950
   removable: true
+  type: "Li-Po"
 network: "GSM 900/1800/1900 + UMTS 2100 (3G)"
 connectivity: ["Bluetooth 2.0", "USB"]
 os: "власна (Sony Ericsson)"
@@ -49,3 +50,5 @@ UMTS додавав відеотелефонію та швидше переда�
 Джерело: [Sony Ericsson — K800 White Paper, червень 2006](https://www.manualslib.com/manual/647475/Sony-Ericsson-K800.html).
 
 [Порівняти K800i та K750i](/compare/?a=sony-ericsson-k800i&b=sony-ericsson-k750i).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/K800.pdf).

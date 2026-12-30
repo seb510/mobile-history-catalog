@@ -15,6 +15,7 @@ storageExpandable: "Memory Stick PRO Duo"
 battery:
   mah: 900
   removable: true
+  type: "Li-Po"
 network: "GSM 850/900/1800/1900 (чотири діапазони)"
 connectivity: ["Bluetooth 2.0", "Інфрапорт"]
 os: "власна (Sony Ericsson)"
@@ -36,6 +37,7 @@ gallery:
     caption: "Товщина корпуса, роз’єми й логотип Walkman — деталі, які не видно спереду."
     imageCredit: "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)"
     imageSourceUrl: https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W810i-2177.jpg
+colors: ["Satin Black"]
 ---
 
 W810i продовжив формулу Walkman після W800i: кнопковий телефон, музичний плеєр і камера в одному корпусі. Зміни зв’язку включали чотири діапазони GSM та EDGE. Останній прискорював передавання даних у сумісній мережі, але не перетворював модель на 3G-телефон.
@@ -45,3 +47,5 @@ W810i продовжив формулу Walkman після W800i: кнопков
 Камера на 2 МП мала автофокус і підсвічування. W810i показує поступове вдосконалення спеціалізованої серії: до знайомого музичного сценарію додавали можливості зв’язку, зберігаючи увагу до фотографії. [Порівняйте W810i з W800i](/compare/?a=sony-ericsson-w800i&b=sony-ericsson-w810i), щоб простежити зміни між поколіннями Walkman.
 
 Джерело: [Sony Ericsson W810 White Paper, січень 2006 року, архівна копія](https://altehandys.de/downloads/wp-se-w810.pdf).
+
+Характеристики звірено: [Sony Ericsson White Paper (архівна копія)](https://archive.org/download/sony-white-papers/W810.pdf).
