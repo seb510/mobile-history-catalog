@@ -713,6 +713,10 @@ html[data-design="modern"] :is(#phone-evolution, #brand-evolution) .photo-surfac
   box-shadow: none;
 }
 html[data-design="modern"] :is(#phone-evolution, #brand-evolution) .details:first-child { background: var(--accent-solid); color: #fff; }
+/* Сцена темна в обох темах, тому стрілки беруть колір сцени, а не теми. */
+html[data-design="modern"] .evolution-dialog .evolution .controls .arrow .ui-arrow { color: inherit; }
+html[data-design="modern"] .evolution-dialog .evolution .photo-cycle { background: #1f3d52; }
+html[data-design="modern"] .evolution-dialog .evolution :is(.place, .facts) { font-family: var(--font-data); font-weight: 400; letter-spacing: -.01em; }
 html[data-design="modern"] .evolution-dialog .evolution .year-innovation > p { font-family: var(--font-data); letter-spacing: .06em; text-transform: uppercase; }
 
 /* ═══ Вікна: синя шапка з подвійною мідною лінією, рамка аркуша, однакове тло ═══ */

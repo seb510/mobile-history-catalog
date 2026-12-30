@@ -20,7 +20,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
   let transition: { started: number; next?: number } | undefined;
   let lastWheelAt = -Infinity;
   let wheelHandled = false;
-  let touchStart: { id: number; x: number; y: number } | undefined;
+  let touchStart: { id: number; x: number; y: number; scrolls: boolean } | undefined;
 
   const clamp = (value: number) => Math.max(0, Math.min(1, value));
   const ease = (value: number) => value * value * (3 - 2 * value);
@@ -101,6 +101,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
       frame.inert = index !== current;
       frame.toggleAttribute('data-active', index === current);
     });
+    markOverflow(frames[current].querySelector<HTMLElement>('.story'));
     const currentYear = frames[current].dataset.evolutionYear;
     let yearButton: HTMLButtonElement | undefined;
     for (const button of steps) {
@@ -120,6 +121,10 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
 
   function schedule() {
     if (!request) request = window.requestAnimationFrame(render);
+  }
+
+  function markOverflow(story?: HTMLElement | null) {
+    story?.toggleAttribute('data-overflow', story.scrollHeight > story.clientHeight + 1);
   }
 
   function measure() {
@@ -142,7 +147,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     } else {
       const storyHeight = Math.ceil(Math.max(...stories.map((story) => story.getBoundingClientRect().height)));
       timeline.style.setProperty('--story-height', `${storyHeight}px`);
-      for (const story of stories) story.toggleAttribute('data-overflow', story.scrollHeight > story.clientHeight + 1);
+      stories.forEach(markOverflow);
     }
     schedule();
   }
@@ -181,13 +186,17 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
 
   dialog.addEventListener('touchstart', (event) => {
     const point = event.touches[0];
-    const story = event.target instanceof Element ? event.target.closest<HTMLElement>('.story') : null;
-    if (story && story.scrollHeight > story.clientHeight + 1) {
+    const target = event.target instanceof Element ? event.target : null;
+    // The year rail scrolls sideways itself.
+    if (target?.closest('[data-evolution-rail]')) {
       touchStart = undefined;
       return;
     }
+    const story = target?.closest<HTMLElement>('.story');
+    // Long text keeps the vertical gesture for reading; a sideways swipe still changes the model.
+    const scrolls = Boolean(story && story.scrollHeight > story.clientHeight + 1);
     touchStart = !controls.hidden && event.touches.length === 1
-      ? { id: point.identifier, x: point.clientX, y: point.clientY }
+      ? { id: point.identifier, x: point.clientX, y: point.clientY, scrolls }
       : undefined;
   }, { passive: true });
   dialog.addEventListener('touchcancel', () => { touchStart = undefined; }, { passive: true });
@@ -198,10 +207,12 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     if (controls.hidden) return;
     const end = [...event.changedTouches].find((point) => point.identifier === start.id);
     if (!end) return;
-    const distance = start.y - end.clientY;
-    if (Math.abs(distance) >= 40 && Math.abs(distance) > Math.abs(start.x - end.clientX)) {
-      moveOne(Math.sign(distance));
-    }
+    const down = start.y - end.clientY;
+    const across = start.x - end.clientX;
+    const sideways = Math.abs(across) > Math.abs(down);
+    if (!sideways && start.scrolls) return;
+    const distance = sideways ? across : down;
+    if (Math.abs(distance) >= 40) moveOne(Math.sign(distance));
   }, { passive: true });
 
   steps.forEach(button => button.addEventListener('click', () => goTo(Number(button.dataset.evolutionStep))));

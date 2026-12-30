@@ -16,10 +16,21 @@ const id = brand ? 'brand-evolution' : 'phone-evolution';
 const titleId = `${id}-title`;
 const close = t(locale).gallery.close;
 const zoom = GALLERY_INTERACTION[locale];
+const strings = t(locale);
 const firstFrameByYear = new Map<number, number>();
+const modelsPerYear = new Map<number, number>();
 stops.forEach(({ phone }, index) => {
   if (!firstFrameByYear.has(phone.year)) firstFrameByYear.set(phone.year, index);
+  modelsPerYear.set(phone.year, (modelsPerYear.get(phone.year) ?? 0) + 1);
 });
+// The home scene has one model per year; elsewhere the reader needs a place within the year.
+const everyModel = Boolean(brand) || stops.length > firstFrameByYear.size;
+const number = new Intl.NumberFormat(locale);
+const keyFacts = (phone: EvolutionFrame['phone']) => [
+  phone.formFactor && strings.formFactors[phone.formFactor],
+  phone.weightGrams && `${number.format(phone.weightGrams)} ${locale === 'en' ? 'g' : 'г'}`,
+  phone.display?.sizeInches && `${strings.specs.display} ${number.format(phone.display.sizeInches)}″`,
+].filter(Boolean);
 // Use the gallery's localized alt text and attribution with the selected photograph.
 const galleryShots: Record<string, string> = {
   'nokia-3210': '/images/phones/nokia-3210/commons-main.webp',
@@ -37,7 +48,7 @@ const galleryShots: Record<string, string> = {
       <header class="scene-heading">
         <div>
           <h2 id={titleId}>{brand ? `${copy.brandTitle} · ${brand}` : copy.title}</h2>
-          {stops.length > 1 && <p>{brand ? copy.brandIntro : copy.intro}</p>}
+          {stops.length > 1 && <p>{everyModel ? copy.brandIntro : copy.intro}</p>}
         </div>
         <button class="close-scene" type="button" data-close-evolution aria-label={close} title={close} autofocus>
           <svg stroke-linejoin="round" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><g class="icon-edition-magazine"><path d="m6 6 12 12M18 6 6 18" /></g><g class="icon-edition-modern"><path d="M4 4l16 16M20 4 4 20"/></g></svg>
@@ -51,6 +62,8 @@ const galleryShots: Record<string, string> = {
           const image = shot?.image ?? phone.image;
           const imageAlt = shot?.alt ?? phone.imageCaption ?? name;
           const caption = slug === 'samsung-galaxy-s' ? spreadCopy.camera : shot?.alt ?? phone.imageCaption;
+          const placeInYear = everyModel && `${index - firstFrameByYear.get(phone.year)! + 1} ${locale === 'uk' ? 'з' : 'of'} ${modelsPerYear.get(phone.year)}`;
+          const facts = keyFacts(phone);
           const prior = stops[index - 1]?.phone;
           const priorName = prior && (prior.model.startsWith(prior.brand + ' ') ? prior.model : `${prior.brand} ${prior.model}`);
           const source = shot ? null : museumImageCredit(phone, locale);
@@ -65,7 +78,7 @@ const galleryShots: Record<string, string> = {
               imageCredit: coverCredit?.label ?? phone.imageCredit ?? '', imageSourceUrl: coverCredit?.href ?? phone.imageSourceUrl });
           }
           return (
-            <article class="frame" data-evolution-frame data-evolution-year={phone.year} data-announcement={[phone.year, name, label ?? description].filter(Boolean).join(' · ')}>
+            <article class="frame" data-evolution-frame data-evolution-year={phone.year} data-announcement={[phone.year, name, placeInYear, label ?? description].filter(Boolean).join(' · ')}>
               <figure class="artwork">
                 <div class="photo-surface" data-photo-year={phone.year}>
                 {image && <img data-evolution-src={image} alt={imageAlt} class="hidden" decoding="async" />}
@@ -86,7 +99,9 @@ const galleryShots: Record<string, string> = {
               </figure>
               <div class="story">
                 <p class="year">{phone.year}</p>
+                {placeInYear && <p class="place">{phone.year} · {placeInYear}</p>}
                 <h3>{name}</h3>
+                {facts.length > 0 && <p class="facts">{facts.map(fact => <span>{fact}</span>)}</p>}
                 {label && <p class="milestone">{slug === 'samsung-galaxy-s' ? spreadCopy.headline : label}</p>}
                 {description && <p class="description">{description}</p>}
                 {innovation && <aside class="year-innovation">
@@ -317,8 +332,9 @@ const galleryShots: Record<string, string> = {
   }
 
   [data-scroll] :is(.scene-heading, .frames, .controls > *) {
-    touch-action: pan-x pinch-zoom;
+    touch-action: pinch-zoom;
   }
+  [data-scroll] .controls > .year-rail { touch-action: pan-x pinch-zoom; }
 
   .evolution:not([data-scroll]) .scene-heading {
     position: sticky;
@@ -405,7 +421,7 @@ const galleryShots: Record<string, string> = {
   .year-innovation { max-inline-size: 52ch; padding: .65rem 1rem; border-inline-start: 3px solid var(--scene-accent); }
   .year-innovation p { color: var(--scene-accent); font-size: .75rem; }
   .year-innovation h4 { margin-block: .2rem; font-weight: 700; }
-  .details { justify-self: start; display: inline-flex; align-items: center; gap: .4em; min-height: 2rem; color: var(--scene-text); text-decoration: underline; text-underline-offset: .2em; font-size: .85rem; }
+  .details { justify-self: start; display: inline-flex; align-items: center; gap: .4em; min-height: 2.75rem; color: var(--scene-text); text-decoration: underline; text-underline-offset: .2em; font-size: .85rem; }
   .credit { color: var(--scene-muted); font-size: .7rem; overflow-wrap: anywhere; }
   .credit a { text-decoration: underline; text-underline-offset: .15em; }
 
@@ -526,7 +542,7 @@ const galleryShots: Record<string, string> = {
   @media (max-width: 39.99rem) {
     .evolution[data-scroll] .frames { touch-action: auto; }
     .evolution[data-scroll] .photo-surface,
-    .evolution[data-scroll] .frame .story:not([data-overflow]) { touch-action: pan-x pinch-zoom; }
+    .evolution[data-scroll] .frame .story:not([data-overflow]) { touch-action: pinch-zoom; }
     .evolution[data-scroll] .frame { grid-template-rows: minmax(6rem,.95fr) minmax(0,1.15fr); }
     .evolution[data-scroll] .frame .story { min-block-size: 0; align-self: stretch; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
   }
@@ -543,9 +559,9 @@ const galleryShots: Record<string, string> = {
   .evolution .photo-cycle {
     position: absolute; inset: .7rem .7rem auto auto; display: flex; align-items: center; gap: .45rem;
     min-height: 2.75rem; padding: .4rem .75rem; border-radius: 2rem;
-    background: #102b31; color: white; font-size: .8rem; font-weight: 650;
+    background: var(--scene-bg); color: var(--scene-text); font-size: .8rem; font-weight: 650;
   }
-  .photo-cycle [data-photo-position] { color: #a5ecd9; font-variant-numeric: tabular-nums; }
+  .photo-cycle [data-photo-position] { color: var(--scene-accent); font-variant-numeric: tabular-nums; }
   figcaption :global(.credit) { font-size: .7rem; color: var(--scene-muted); }
   figcaption :global(.credit a) { text-decoration: underline; }
   .evolution .photo-surface:has(img:not(.hidden)) .photo-inspect {
@@ -587,8 +603,33 @@ const galleryShots: Record<string, string> = {
   @media (min-width: 40rem) and (min-height: 42rem) {
     .evolution .story { align-self: start; padding-top: min(10vh, 6rem); gap: .8rem; }
   }
+  .evolution .place { color: var(--scene-accent); font-size: .85rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .evolution .facts { display: flex; flex-wrap: wrap; gap: .15rem 0; color: var(--scene-text); font-size: .875rem; }
+  .evolution .facts span + span::before { content: '·'; margin-inline: .45rem; color: var(--scene-muted); }
+  /* Text that does not fit scrolls under the links, so the way to the phone page stays in view. */
+  .evolution[data-scroll] .story[data-overflow] .scene-links {
+    position: sticky; inset-block-end: 0; padding-block-start: .35rem;
+    flex-wrap: nowrap; gap: .6rem; min-width: 0; background: var(--scene-bg); box-shadow: 0 -.75rem .75rem var(--scene-bg);
+  }
+  .evolution[data-scroll] .story[data-overflow] .details { display: block; min-width: 0; line-height: 2.75rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .evolution[data-scroll] .story[data-overflow] .details:first-child { flex: none; max-width: 62%; padding-block: 0; }
+  .evolution[data-scroll] .story[data-overflow] .details span { display: none; }
   @media (max-width: 39.99rem) {
-    .scene-heading { flex-wrap: wrap; }
+    .scene-heading p { display: none; }
     .scene-heading > div:first-child { flex: 1 1 8rem; }
+    .evolution .photo-cycle { gap: .35rem; padding-inline: .6rem; }
+    .evolution .photo-cycle > span:not([data-photo-position]) { display: none; }
+  }
+  /* A phone on its side: height is scarce, so the heading, photo caption and gaps give way to the story. */
+  @media (min-width: 40rem) and (max-height: 30rem) {
+    .evolution .scene { gap: .4rem; padding: .5rem 1rem; }
+    .scene-heading { padding-block-end: .3rem; }
+    .scene-heading p { display: none; }
+    .evolution .frame .story { gap: .3rem; }
+    .evolution .frame .story h3 { font-size: 1.5rem; }
+    .evolution .artwork { grid-template-rows: minmax(0, 1fr) 1.6rem; }
+    .evolution .photo-cycle > span:not([data-photo-position]) { display: none; }
+    .year-innovation { padding-block: .25rem; }
+    .evolution .frames .frame { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; }
   }
 </style>
