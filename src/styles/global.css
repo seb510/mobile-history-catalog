@@ -165,7 +165,7 @@
 @media (max-width: 639px) {
   .global-search-form .global-search-submit { padding-inline: .75rem; }
   .global-info-bar .clock-date { display: none; }
-  .global-info-bar .weather-city { max-width: 4.75rem; }
+  .global-info-bar .weather-city { max-width: 7rem; }
   .global-info-bar .weather-credit { font-size: .5625rem; }
 }
 

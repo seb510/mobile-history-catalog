@@ -593,7 +593,7 @@ export const HOME_EDITORIAL = {
       },
       {
         "title": "Дві редакції, один архів",
-        "text": "«Журнал» із паперовими картками чи сучасна скляна редакція — перемикач у шапці змінює вигляд, не зміст."
+        "text": "«Журнал» із паперовими картками чи сучасна у вигляді технічного паспорта — перемикач у шапці змінює вигляд, не зміст."
       },
       {
         "title": "Зміни видно",
@@ -691,7 +691,7 @@ export const HOME_EDITORIAL = {
       },
       {
         "title": "Two looks, one archive",
-        "text": "The paper-tile Magazine or the modern glass edition — the header switch changes the look, not the content."
+        "text": "The paper-tile Magazine or the modern edition styled as a technical data sheet — the header switch changes the look, not the content."
       },
       {
         "title": "Changes you can see",

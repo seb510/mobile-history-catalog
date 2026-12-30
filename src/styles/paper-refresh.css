@@ -250,3 +250,7 @@ html[lang] .platform-version-nav .platform-link { min-height: 2.75rem; }
   /* Найдовші назви («9210 Communicator») уміщаються в картку без розриву слова. */
   html[lang] .catalog-card .card-title { font-size: .9375rem; letter-spacing: -.03em; }
 }
+
+/* Стрілка після підкресленого посилання: проміжок замість підкресленого пробілу */
+html[lang] main a.underline:has(> .ui-arrow) { gap: .375rem; }
+html[lang] main a.underline:has(> .ui-arrow):not(.flex, .inline-flex) { display: inline-flex; align-items: center; }
