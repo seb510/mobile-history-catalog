@@ -13,12 +13,14 @@ ramMb: 384
 storageMb: 1024
 storageExpandable: "microSDHC (up to 32 GB, 8 GB included)"
 camera:
-  rear: "8 MP with autofocus and LED flash"
+  rear: "8.1 MP with autofocus and LED flash"
+  front: "None"
 battery:
   mah: 1500
+  type: "Li-Po (BST-41)"
   removable: true
 network: "GSM 850/900/1800/1900 + HSDPA 900/1700/2100 (3G)"
-connectivity: ["Wi-Fi 802.11 b/g", "Bluetooth 2.1", "GPS/A-GPS", "microUSB 2.0"]
+connectivity: ["Wi-Fi 802.11 b/g", "Bluetooth 2.1", "GPS/A-GPS", "microUSB 2.0", "3.5 mm audio jack"]
 os: "Android 1.6 (Donut), updated to 2.3 (Gingerbread)"
 dimensionsMm: "119 × 63 × 13 mm"
 weightGrams: 135
@@ -46,4 +48,4 @@ The transition did not mean the brand abandoned its previous operating system al
 
 In the timeline, the X10 captures that search: familiar Sony Ericsson strengths — camera, music and a distinctive interface — gained a new software foundation. Its launch operating system should be distinguished from later updates; features of the final firmware should not be attributed to the first units sold.
 
-Sources: [Sony Ericsson — 2009 results and X10 announcement](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q409.pdf), [Q1 2010 report: X10 shipments, Timescape and Mediascape](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q110.pdf).
+Sources: [Sony Ericsson — 2009 results and X10 announcement](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q409.pdf), [Q1 2010 report: X10 shipments, Timescape and Mediascape](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q110.pdf), [Xperia X10 White Paper, September 2010](https://archive.org/download/sony-white-papers/Xperia%20X10%20X10i%2C%20X10a.pdf).

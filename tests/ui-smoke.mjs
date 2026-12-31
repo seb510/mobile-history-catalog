@@ -187,6 +187,26 @@ try {
         await page.locator('nav:visible a[href="#version-' + id + '"]').click();
         assert.equal(new URL(page.url()).hash, '#version-' + id);
       }
+      // A tab left open while a new version was published offers to update, once per version.
+      const notice = page.locator('[data-update-notice]');
+      const checked = () => page.waitForResponse('**/version.json');
+      const returnToTab = () => page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+      await page.goto('/about/');
+      let response = checked();
+      await returnToTab();
+      assert.equal((await (await response).json()).version, await notice.getAttribute('data-build'));
+      assert.equal(await notice.isVisible(), false);
+      await page.route('**/version.json', route => route.fulfill({ json: { version: 'newer' } }));
+      await page.reload();
+      await returnToTab();
+      await notice.waitFor();
+      const box = await notice.boundingBox();
+      const floating = await page.locator('.feedback-launch').boundingBox();
+      assert.ok(box.x >= 0 && box.x + box.width <= floating.x);
+      for (const button of await notice.locator('button').all()) assert.ok((await button.boundingBox()).height >= 44);
+      await notice.locator('[data-update-close]').click();
+      await notice.waitFor({ state: 'hidden' });
+      await page.unroute('**/version.json');
       assert.deepEqual(errors, []);
       console.log(`PASS ${design} ${width}px`);
       await context.close();

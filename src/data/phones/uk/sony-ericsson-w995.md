@@ -13,6 +13,7 @@ storageMb: 118
 storageExpandable: "Memory Stick Micro (M2), до 16 ГБ"
 camera:
   rear: "8,1 Мп, автофокус, світлодіодний спалах"
+  front: "Є, для відеодзвінків"
 battery:
   mah: 930
   type: "Li-Polymer (BST-38)"
@@ -22,6 +23,7 @@ connectivity: ["Wi-Fi","Bluetooth (A2DP)","A-GPS","USB 2.0 (Fast Port)","FM-ра
 os: "Власна платформа Sony Ericsson"
 dimensionsMm: "97 × 49 × 15"
 weightGrams: 113
+simType: "Mini-SIM"
 colors: ["Progressive Black", "Cosmic Silver", "Energetic Red"]
 image: "/images/phones/sony-ericsson-w995/black-open.webp"
 imageCaption: "W995 у кольорі Progressive Black із висунутою клавіатурою."
@@ -50,4 +52,4 @@ W995 представили в лютому 2009 року, у продаж ві�
 
 Батарею BST-38 на 930 мА·год однаково вказують [GSMArena](https://www.gsmarena.com/sony_ericsson_w995-2682.php) і [Mobile-review](https://mobile-review.com/review/sonyericsson-w995-en.shtml).
 
-Джерела: [огляд The Register](https://www.theregister.com/2009/06/19/review_phone_sony_ericsson_w995_walkman_camera_phone/), [Wikipedia · W995](https://en.wikipedia.org/wiki/Sony_Ericsson_W995), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w995).
+Джерела: [огляд The Register](https://www.theregister.com/2009/06/19/review_phone_sony_ericsson_w995_walkman_camera_phone/), [Wikipedia · W995](https://en.wikipedia.org/wiki/Sony_Ericsson_W995), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w995), [інструкція W995](https://www-support-downloads.sonymobile.com/w995/userguide_EN_W995_1225-2146.1.pdf).

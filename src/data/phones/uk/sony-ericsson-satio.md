@@ -11,7 +11,11 @@ connectivity:
   - Bluetooth
   - USB (FastPort)
   - A-GPS
+  - FM-радіо
+  - TV-вихід
 battery:
+  mah: 1000
+  type: Li-Po (BST-33)
   removable: true
 colors:
   - Black
@@ -23,10 +27,12 @@ weightGrams: 126
 display:
   sizeInches: 3.5
   resolution: 360 × 640 px
-  type: TFT
+  type: "TFT, 16 млн кольорів"
 camera:
   rear: 12.1 MP · Xenon
-storageExpandable: microSD
+  front: "VGA, для відеодзвінків"
+ramMb: 256
+storageExpandable: microSD, до 32 ГБ
 os: Symbian OS 9.4 / S60 5th Edition
 chipset: Texas Instruments OMAP 3430
 milestone: Сенсорний Symbian із ксеноновим спалахом

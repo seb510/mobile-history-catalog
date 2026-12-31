@@ -10,17 +10,24 @@ connectivity:
   - Bluetooth
   - USB (FastPort)
 battery:
+  mah: 950
+  type: Li-Po (BST-33)
   removable: true
 os: Sony Ericsson proprietary platform
 dateAdded: "2026-11-27"
 formFactor: clamshell
 weightGrams: 110
+colors:
+  - Luster Black
+  - Rose Pink
+  - Airy Blue
 display:
-  sizeInches: 1.9
+  sizeInches: 2.0
   resolution: 176 × 220 px
-  type: TFT
+  type: "TFD, 262K colours"
 camera:
   rear: 2 MP
+  front: "Yes, for video calls"
 storageExpandable: Memory Stick Micro (M2)
 milestone: Caller information appears through the mirrored lid
 image: /images/phones/sony-ericsson-z610i/1.webp
@@ -39,4 +46,4 @@ With the Z610i closed, the outline of its outer screen was almost invisible. A s
 
 Inside were the colour screen, navigation pad and number keys. The camera lens remained on the outside, and pictures could be saved to a removable M2 card.
 
-[Museum der Dinge · Z610i](https://dingpflege.museumderdinge.de/pflegedinge/mobiltelefon-sony-ericsson-z610i/) · [Sony Ericsson · User Guide](https://www.manualslib.com/manual/322768/Sony-Ericsson-Z610i.html)
+[Museum der Dinge · Z610i](https://dingpflege.museumderdinge.de/pflegedinge/mobiltelefon-sony-ericsson-z610i/) · [Sony Ericsson · User Guide](https://www.manualslib.com/manual/322768/Sony-Ericsson-Z610i.html) · [Z610 announcement, August 2006](https://www.ecoustics.com/products/sony-ericsson-z610-cell-phone/)

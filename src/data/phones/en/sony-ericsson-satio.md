@@ -11,7 +11,11 @@ connectivity:
   - Bluetooth
   - USB (FastPort)
   - A-GPS
+  - FM radio
+  - TV out
 battery:
+  mah: 1000
+  type: Li-Po (BST-33)
   removable: true
 colors:
   - Black
@@ -23,10 +27,12 @@ weightGrams: 126
 display:
   sizeInches: 3.5
   resolution: 360 × 640 px
-  type: TFT
+  type: "TFT, 16M colours"
 camera:
   rear: 12.1 MP · Xenon
-storageExpandable: microSD
+  front: "VGA, for video calls"
+ramMb: 256
+storageExpandable: microSD, up to 32 GB
 os: Symbian OS 9.4 / S60 5th Edition
 chipset: Texas Instruments OMAP 3430
 milestone: A touchscreen Symbian phone with a xenon flash

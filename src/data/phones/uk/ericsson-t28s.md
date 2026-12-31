@@ -6,8 +6,18 @@ dateAdded: "2026-11-16"
 formFactor: clamshell
 display:
   type: "Монохромний графічний дисплей"
+  resolution: "101 × 33"
+camera:
+  rear: "Немає"
+  front: "Немає"
+storageExpandable: "Немає"
+battery:
+  mah: 500
+  type: "Li-Po (BUS-11)"
+  removable: true
 dimensionsMm: "97 × 50 × 15"
 weightGrams: 83
+simType: "Mini-SIM"
 network: "GSM 900 / 1800"
 image: "/images/phones/ericsson-t28s/commons-main.webp"
 imageCredit: "Truls Nord / Swedish National Museum of Science and Technology, CC BY 4.0 (через Wikimedia Commons)"
@@ -30,4 +40,4 @@ Ericsson T28s вмістив GSM-телефон у корпус завтовшк
 
 Телефон підтримував голосове керування та зберігав до 99 контактів у власній пам’яті, окремо від записів на SIM-картці. Ericsson анонсувала T28 на початку 1999 року; продажі почалися пізніше того року.
 
-[Ericsson Contact, №14 за 1999 рік](https://www.ericsson.com/4ac5ea/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/1990s/ericsson_contact_1999_14.pdf) · [Інструкція T28s, друге видання, вересень 1999](https://www.lokety.com/ericsson_t28s_manual.pdf) · [Огляд і розпакування](https://www.youtube.com/watch?v=ub5uoOc_Z-4) · [Зображення та ліцензія — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ericsson_T28s_001-01.jpg)
+[Ericsson Contact, №14 за 1999 рік](https://www.ericsson.com/4ac5ea/assets/local/about-ericsson/ericsson-history/contact-kontakten/documents/1990s/ericsson_contact_1999_14.pdf) · [Інструкція T28s, друге видання, вересень 1999](https://www.lokety.com/ericsson_t28s_manual.pdf) · [Огляд і розпакування](https://www.youtube.com/watch?v=ub5uoOc_Z-4) · [Зображення та ліцензія — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ericsson_T28s_001-01.jpg) · [T28 FAQ: акумулятори](https://www.lokety.com/t28faq.html)

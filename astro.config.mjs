@@ -16,6 +16,9 @@ if (env.SEO_INDEXABLE === 'true' && (siteUrl.protocol !== 'https:' || /(^localho
   throw new Error('SEO_INDEXABLE=true requires a real HTTPS production SITE_URL.');
 }
 
+// Lets an open tab notice that a newer version was published (UpdateNotice.astro).
+const buildId = process.env.WORKERS_CI_COMMIT_SHA?.slice(0, 12) || Date.now().toString(36);
+
 // https://astro.build/config
 export default defineConfig({
   server: { port: 8080 },
@@ -33,6 +36,7 @@ export default defineConfig({
   integrations: [react()],
 
   vite: {
+    define: { __BUILD_ID__: JSON.stringify(buildId) },
     plugins: [tailwindcss(), nodeCommonjs()],
   },
 });

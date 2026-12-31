@@ -13,12 +13,14 @@ ramMb: 384
 storageMb: 1024
 storageExpandable: "microSDHC (до 32 ГБ, 8 ГБ у комплекті)"
 camera:
-  rear: "8 МП з автофокусом і LED-спалахом"
+  rear: "8,1 МП з автофокусом і LED-спалахом"
+  front: "Немає"
 battery:
   mah: 1500
+  type: "Li-Po (BST-41)"
   removable: true
 network: "GSM 850/900/1800/1900 + HSDPA 900/1700/2100 (3G)"
-connectivity: ["Wi-Fi 802.11 b/g", "Bluetooth 2.1", "GPS/A-GPS", "microUSB 2.0"]
+connectivity: ["Wi-Fi 802.11 b/g", "Bluetooth 2.1", "GPS/A-GPS", "microUSB 2.0", "Аудіороз’єм 3,5 мм"]
 os: "Android 1.6 (Donut), з оновленням до 2.3 (Gingerbread)"
 dimensionsMm: "119 × 63 × 13 мм"
 weightGrams: 135
@@ -46,4 +48,4 @@ Sony Ericsson намагалася відрізнятися не лише вел
 
 У таймлайні X10 показує цей пошук: знайомі сильні сторони Sony Ericsson — камера, музика й власний інтерфейс — отримали нову програмну основу. Систему на старті та пізніші оновлення в характеристиках слід розрізняти, а не переносити можливості останньої прошивки на перші продані апарати.
 
-Джерела: [Sony Ericsson — підсумки 2009 року та анонс X10](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q409.pdf), [звіт за перший квартал 2010 року: поставки X10, Timescape та Mediascape](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q110.pdf).
+Джерела: [Sony Ericsson — підсумки 2009 року та анонс X10](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q409.pdf), [звіт за перший квартал 2010 року: поставки X10, Timescape та Mediascape](https://www.sony.com/en/SonyInfo/IR/library/semc/pdf/q110.pdf), [White Paper Xperia X10, вересень 2010](https://archive.org/download/sony-white-papers/Xperia%20X10%20X10i%2C%20X10a.pdf).

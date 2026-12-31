@@ -5,6 +5,7 @@ year: 2005
 formFactor: "swivel"
 display: {"sizeInches":1.8,"type":"TFT LCD, 262K","resolution":"176 × 220"}
 storageMb: 256
+storageExpandable: "Немає"
 battery: {"mah":900,"type":"Li-Polymer","removable":true}
 network: "GSM 900/1800/1900, GPRS"
 dimensionsMm: "93 × 46.5 × 22.5"
@@ -14,7 +15,7 @@ colors: ["Vibrant Orange","Orchid White","Universe Blue"]
 imageCredit: "Beamish4 · CC BY 4.0 · Wikimedia Commons"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_W550i_-_Front_(Open_90%C2%B0).jpg"
 milestone: "Поворотний Walkman із музичними та ігровими клавішами"
-camera: {"rear":"1,3 МП, підсвічування, відео"}
+camera: {"rear":"1,3 МП, підсвічування, відео","front":"Немає"}
 connectivity: ["Bluetooth","Інфрапорт","USB через Fast port","FM-радіо з RDS"]
 imageCaption: "W550i у положенні 90°: поворотний шарнір відкриває цифрову клавіатуру. Авторське фото без ШІ-обробки."
 image: "/images/phones/sony-ericsson-w550i/archive.webp"

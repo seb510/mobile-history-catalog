@@ -11,11 +11,18 @@ connectivity:
   - USB (FastPort)
   - FM
 battery:
+  mah: 900
+  type: Li-Po (BST-37)
   removable: true
 os: Власна платформа Sony Ericsson
 dateAdded: "2026-11-27"
 formFactor: candybar
 weightGrams: 80
+colors:
+  - Hypnotic Black
+  - Electric Black
+  - Ice Blue
+  - Graphic White
 display:
   sizeInches: 1.9
   resolution: 176 × 220 px
@@ -40,4 +47,4 @@ gallery:
 
 Для повідомлення панель відкидали вниз і набирали текст звичайними цифровими клавішами. До комплекту входила картка M2 на 512 МБ, а музику з комп’ютера переносили через USB за допомогою Media Manager.
 
-[Mobile Phone Museum · W350i](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w350i) · [Sony Ericsson · Product Datasheet](https://one.nz/MEDIA_CustomProductCatalog/m300435_Sony_Ericsson_W350i_Datasheet.pdf)
+[Mobile Phone Museum · W350i](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w350i) · [Sony Ericsson · Product Datasheet](https://one.nz/MEDIA_CustomProductCatalog/m300435_Sony_Ericsson_W350i_Datasheet.pdf) · [Mobile-review · W350i](https://mobile-review.com/review/sonyericsson-w350-en.shtml)

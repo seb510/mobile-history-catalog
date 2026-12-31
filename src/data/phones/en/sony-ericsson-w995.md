@@ -13,6 +13,7 @@ storageMb: 118
 storageExpandable: "Memory Stick Micro (M2), up to 16 GB"
 camera:
   rear: "8.1 MP, autofocus, LED flash"
+  front: "Yes, for video calls"
 battery:
   mah: 930
   type: "Li-Polymer (BST-38)"
@@ -22,6 +23,7 @@ connectivity: ["Wi-Fi","Bluetooth (A2DP)","A-GPS","USB 2.0 (Fast Port)","FM radi
 os: "Sony Ericsson proprietary platform"
 dimensionsMm: "97 × 49 × 15"
 weightGrams: 113
+simType: "Mini-SIM"
 colors: ["Progressive Black", "Cosmic Silver", "Energetic Red"]
 image: "/images/phones/sony-ericsson-w995/black-open.webp"
 imageCaption: "A W995 in Progressive Black with the keypad open."
@@ -50,4 +52,4 @@ Next to the [W850i](/en/compare/?a=sony-ericsson-w850i&b=sony-ericsson-w995) it 
 
 [GSMArena](https://www.gsmarena.com/sony_ericsson_w995-2682.php) and [Mobile-review](https://mobile-review.com/review/sonyericsson-w995-en.shtml) both list a 930 mAh BST-38 battery.
 
-Sources: [The Register review](https://www.theregister.com/2009/06/19/review_phone_sony_ericsson_w995_walkman_camera_phone/), [Wikipedia · W995](https://en.wikipedia.org/wiki/Sony_Ericsson_W995), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w995).
+Sources: [The Register review](https://www.theregister.com/2009/06/19/review_phone_sony_ericsson_w995_walkman_camera_phone/), [Wikipedia · W995](https://en.wikipedia.org/wiki/Sony_Ericsson_W995), [Mobile Phone Museum](https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w995), [W995 user guide](https://www-support-downloads.sonymobile.com/w995/userguide_EN_W995_1225-2146.1.pdf).

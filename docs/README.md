@@ -45,6 +45,7 @@
 - [Сім моделей Nokia і Sony Ericsson — 22 грудня](nokia-se-seven-2026-12-22.json): фото, відео й пропущені через розбіжності дані.
 - [Прогалини характеристик Nokia/Siemens — 27 грудня](nokia-siemens-gaps-2026-12-27.json): 224 заповнені поля у 78 моделях і джерела кожного значення.
 - [Характеристики Sony Ericsson — 30 грудня](sony-ericsson-gaps-2026-12-30.json): 99 заповнених і 7 виправлених полів у 32 моделях, джерела й пропущені суперечливі дані.
+- [Характеристики семи Sony Ericsson та Ericsson — 31 грудня](sony-ericsson-seven-gaps-2026-12-31.json): 26 заповнених і 5 виправлених полів, джерела й розбіжності.
 - [Siemens SL10, Nokia 3300, Nokia E70, Samsung Serene і Motorola RIZR Z8 — 31 грудня](unusual-five-2026-12-31.json): фото, відео, джерела й пропущені через розбіжності дані.
 - [Nokia 7650, Xperia Pureness, X10 mini pro](nokia-se-three-2026-12-22.json): фото, відео й пропущені дані.
 - [Google Pixel 9, 11 і 11 Pro — 27 грудня](google-pixel-2026-12-27.json): джерела характеристик, фото, ліцензії й відео.

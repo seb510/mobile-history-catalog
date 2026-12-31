@@ -1,0 +1,402 @@
+{
+ "checkedAt": "2026-12-31",
+ "rule": "Official manufacturer document, or at least two independent agreeing sources",
+ "models": [
+  {
+   "id": "sony-ericsson-w995",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Є, для відеодзвінків",
+     "en": "Yes, for video calls",
+     "sources": [
+      "https://www-support-downloads.sonymobile.com/w995/userguide_EN_W995_1225-2146.1.pdf",
+      "https://mobile-review.com/review/sonyericsson-w995-en.shtml"
+     ]
+    },
+    {
+     "field": "simType",
+     "uk": "Mini-SIM",
+     "en": "Mini-SIM",
+     "sources": [
+      "https://www-support-downloads.sonymobile.com/w995/userguide_EN_W995_1225-2146.1.pdf",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_W995"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w350i",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 900,
+     "en": 900,
+     "sources": [
+      "https://mobile-review.com/review/sonyericsson-w350-en.shtml",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_W350i",
+      "https://news.softpedia.com/news/Sony-Ericsson-W350i-Review-90283.shtml"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-37)",
+     "en": "Li-Po (BST-37)",
+     "sources": [
+      "https://mobile-review.com/review/sonyericsson-w350-en.shtml",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_BST-37"
+     ]
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Hypnotic Black",
+      "Electric Black",
+      "Ice Blue",
+      "Graphic White"
+     ],
+     "en": [
+      "Hypnotic Black",
+      "Electric Black",
+      "Ice Blue",
+      "Graphic White"
+     ],
+     "sources": [
+      "https://news.softpedia.com/news/Sony-Ericsson-W350i-Review-90283.shtml",
+      "https://www.phonesreview.co.uk/2008/01/08/sony-ericsson-w350-full-specifications-and-images-plus-video-featured-at-international-2008-ces/",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_W350i"
+     ]
+    }
+   ],
+   "note": "Softpedia and Phones Review were read through search results only; the pages refuse automated requests or were not opened."
+  },
+  {
+   "id": "sony-ericsson-z610i",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 950,
+     "en": 950,
+     "sources": [
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/z610i/",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_BST-33"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-33)",
+     "en": "Li-Po (BST-33)",
+     "sources": [
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/z610i/",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_BST-33"
+     ]
+    },
+    {
+     "field": "colors",
+     "uk": [
+      "Luster Black",
+      "Rose Pink",
+      "Airy Blue"
+     ],
+     "en": [
+      "Luster Black",
+      "Rose Pink",
+      "Airy Blue"
+     ],
+     "sources": [
+      "https://www.ecoustics.com/products/sony-ericsson-z610-cell-phone/",
+      "https://www.slashgear.com/1094-221094/"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Є, для відеодзвінків",
+     "en": "Yes, for video calls",
+     "sources": [
+      "https://www.ecoustics.com/products/sony-ericsson-z610-cell-phone/",
+      "public/images/phones/sony-ericsson-z610i/2.webp"
+     ]
+    },
+    {
+     "field": "display.sizeInches",
+     "uk": 2,
+     "en": 2,
+     "sources": [
+      "https://www.ecoustics.com/products/sony-ericsson-z610-cell-phone/",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Z610"
+     ],
+     "previous": 1.9
+    },
+    {
+     "field": "display.type",
+     "uk": "TFD, 262 тис. кольорів",
+     "en": "TFD, 262K colours",
+     "sources": [
+      "https://www.ecoustics.com/products/sony-ericsson-z610-cell-phone/"
+     ],
+     "previous": "TFT"
+    }
+   ],
+   "note": "The announcement text is a reprint of the Sony Ericsson press release. It mentions video telephony; the camera above the main screen is visible in the catalogue photo."
+  },
+  {
+   "id": "ericsson-t28s",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 500,
+     "en": 500,
+     "sources": [
+      "https://www.lokety.com/t28faq.html",
+      "https://www.gsmchoice.com/en/catalogue/ericsson/t28s/"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BUS-11)",
+     "en": "Li-Po (BUS-11)",
+     "sources": [
+      "https://www.lokety.com/t28faq.html",
+      "https://lpcwiki.miraheze.org/wiki/Ericsson_T28"
+     ]
+    },
+    {
+     "field": "battery.removable",
+     "uk": true,
+     "en": true,
+     "sources": [
+      "https://www.lokety.com/ericsson_t28s_manual.pdf"
+     ]
+    },
+    {
+     "field": "simType",
+     "uk": "Mini-SIM",
+     "en": "Mini-SIM",
+     "sources": [
+      "https://www.lokety.com/ericsson_t28s_manual.pdf",
+      "https://lpcwiki.miraheze.org/wiki/Ericsson_T28"
+     ]
+    },
+    {
+     "field": "display.resolution",
+     "uk": "101 × 33",
+     "en": "101 × 33",
+     "sources": [
+      "https://serdisplib.sourceforge.net/ser/i2c_ericssont2x.html",
+      "https://lpcwiki.miraheze.org/wiki/Ericsson_T28"
+     ]
+    },
+    {
+     "field": "camera",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "https://www.lokety.com/ericsson_t28s_manual.pdf",
+      "https://lpcwiki.miraheze.org/wiki/Ericsson_T28"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "https://www.lokety.com/ericsson_t28s_manual.pdf",
+      "https://lpcwiki.miraheze.org/wiki/Ericsson_T28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-w550i",
+   "fields": [
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "https://altehandys.de/downloads/wp-se-w550.pdf",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_W550"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sony_Ericsson_W550",
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/w550i/"
+     ]
+    }
+   ],
+   "note": "The white paper describes neither a second camera nor a memory card."
+  },
+  {
+   "id": "sony-ericsson-satio",
+   "fields": [
+    {
+     "field": "battery.mah",
+     "uk": 1000,
+     "en": 1000,
+     "sources": [
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Satio",
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/satio/"
+     ]
+    },
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-33)",
+     "en": "Li-Po (BST-33)",
+     "sources": [
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_BST-33",
+      "https://en.wikipedia.org/wiki/Sony_Ericsson_Satio"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "VGA, для відеодзвінків",
+     "en": "VGA, for video calls",
+     "sources": [
+      "https://www.mforum.ru/arc/091014_WP_Satio_MForum.pdf",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Satio",
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/satio/"
+     ]
+    },
+    {
+     "field": "ramMb",
+     "uk": 256,
+     "en": 256,
+     "sources": [
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Satio",
+      "https://en.wikipedia.org/wiki/Sony_Ericsson_Satio"
+     ]
+    },
+    {
+     "field": "storageExpandable",
+     "uk": "microSD, до 32 ГБ",
+     "en": "microSD, up to 32 GB",
+     "sources": [
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Satio",
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/satio/"
+     ],
+     "previous": "microSD"
+    },
+    {
+     "field": "display.type",
+     "uk": "TFT, 16 млн кольорів",
+     "en": "TFT, 16M colours",
+     "sources": [
+      "https://www.mforum.ru/arc/091014_WP_Satio_MForum.pdf"
+     ],
+     "previous": "TFT"
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "+ FM-радіо",
+      "+ TV-вихід"
+     ],
+     "en": [
+      "+ FM radio",
+      "+ TV out"
+     ],
+     "sources": [
+      "https://www.mforum.ru/arc/091014_WP_Satio_MForum.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sony-ericsson-xperia-x10",
+   "fields": [
+    {
+     "field": "battery.type",
+     "uk": "Li-Po (BST-41)",
+     "en": "Li-Po (BST-41)",
+     "sources": [
+      "https://mobile-review.com/review/sonyericsson-x10.shtml",
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_BST-41",
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/xperiax10/"
+     ]
+    },
+    {
+     "field": "camera.front",
+     "uk": "Немає",
+     "en": "None",
+     "sources": [
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Xperia_X10",
+      "https://en.wikipedia.org/wiki/Sony_Ericsson_Xperia_X10"
+     ]
+    },
+    {
+     "field": "camera.rear",
+     "uk": "8,1 МП",
+     "en": "8.1 MP",
+     "sources": [
+      "https://archive.org/download/sony-white-papers/Xperia%20X10%20X10i%2C%20X10a.pdf"
+     ],
+     "previous": "8"
+    },
+    {
+     "field": "connectivity",
+     "uk": [
+      "+ Аудіороз’єм 3,5 мм"
+     ],
+     "en": [
+      "+ 3.5 mm audio jack"
+     ],
+     "sources": [
+      "https://lpcwiki.miraheze.org/wiki/Sony_Ericsson_Xperia_X10",
+      "https://www.gsmchoice.com/en/catalogue/sonyericsson/xperiax10/"
+     ]
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "id": "sony-ericsson-w350i",
+   "field": "battery.mah",
+   "reason": "Wikipedia gives 750 mAh and databases 780 or 920; two reviews and the BST-37 page agree on 900, which is used"
+  },
+  {
+   "id": "sony-ericsson-w350i",
+   "field": "display.type",
+   "reason": "Colour depth: 262K in catalogues, 65K in the Legacy Portable Computing Wiki"
+  },
+  {
+   "id": "sony-ericsson-w350i",
+   "field": "camera.front",
+   "reason": "No source states its absence explicitly"
+  },
+  {
+   "id": "sony-ericsson-w995",
+   "field": "storageExpandable",
+   "reason": "Maximum card size: 8, 16 or 32 GB depending on the source; existing 16 GB kept"
+  },
+  {
+   "id": "ericsson-t28s",
+   "field": "display.resolution",
+   "reason": "GSMchoice gives 102 × 52; the display driver project and the wiki agree on 101 × 33, which is used"
+  },
+  {
+   "id": "ericsson-t28s",
+   "field": "battery",
+   "reason": "650 mAh and 1400 mAh Li-Ion packs also existed; the ultra-slim one is recorded"
+  },
+  {
+   "id": "sony-ericsson-satio",
+   "field": "battery.type",
+   "reason": "GSMchoice says Li-Ion; the BST-33 page and Wikipedia say Li-Po"
+  },
+  {
+   "id": "sony-ericsson-satio",
+   "field": "storage",
+   "reason": "White paper: up to 68 MB for the user; 128 MB in catalogues is not used"
+  },
+  {
+   "id": "*",
+   "field": "ramMb, chipset",
+   "reason": "Not stated in manufacturer documents for W995, W350i, Z610i, T28s and W550i"
+  }
+ ]
+}
