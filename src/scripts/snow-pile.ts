@@ -43,7 +43,8 @@ export function createSnowPile() {
     const base = settled(x);
     if (blade === null) return base;
     const ahead = (direction === 1 ? x : width - x) - blade;
-    if (ahead < 0) return 0;
+    // On the way back x is computed as width − blade, so rounding can put the blade itself a hair behind.
+    if (ahead < -.01) return 0;
     const gathered = smooth(travelled / (width * .5));
     const top = (BLADE - 5) * size() * (.8 + .2 * gathered);
     const reach = (55 + 60 * gathered) * size();
