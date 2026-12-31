@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import Arrow from './Arrow.astro';
-import Evolution from './Evolution.astro';
+import EvolutionScene from './EvolutionScene.astro';
 import EvolutionIcon from './EvolutionIcon.astro';
 import { evolutionCopy } from '../lib/evolution';
 import PhoneCard from './PhoneCard.astro';
@@ -41,7 +41,7 @@ const eraForYear = (year: number) => eraStarts.findIndex((start, index) =>
   class="evolution-trigger primary-cta motion-ui mb-5">
   {evolutionCopy[locale].title}<EvolutionIcon />
 </button>
-<Evolution locale={locale} phones={phones} allModels />
+<EvolutionScene locale={locale} src={localePath(locale, '/catalog/evolution/')} />
 
 <div class="catalog-layout">
 <section id="catalog-filters" class="catalog-tools mb-5 scroll-mt-20" data-filter-bar data-stories={JSON.stringify(stories)} aria-label={editorial.filters}>

@@ -1,0 +1,10 @@
+---
+import Evolution from '../../../../components/Evolution.astro';
+import { getPhonesForLocale } from '../../../../lib/phones';
+
+// Not a page of its own: the catalog fetches these frames when its Evolution window is opened.
+export const partial = true;
+const phones = await getPhonesForLocale('en');
+phones.sort((a, b) => a.data.year - b.data.year);
+---
+<Evolution locale="en" phones={phones} allModels />

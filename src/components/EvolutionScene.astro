@@ -6,8 +6,12 @@ import { museumImageCredit } from '../lib/image-attribution';
 import { localePath, type Locale } from '../lib/locales';
 import { GALLERY_INTERACTION, t } from '../lib/ui-strings';
 
-interface Props { locale: Locale; stops: EvolutionFrame[]; brand?: string }
-const { locale, stops, brand } = Astro.props;
+// With `src` only the empty window is rendered; its frames are fetched from that page on demand.
+interface Props { locale: Locale; stops?: EvolutionFrame[]; brand?: string; src?: string }
+const { locale, stops = [], brand, src } = Astro.props;
+const loading = locale === 'uk'
+  ? { wait: 'Завантажую моделі…', failed: 'Не вдалося завантажити моделі. Перевір з’єднання.', retry: 'Спробувати ще раз' }
+  : { wait: 'Loading the phones…', failed: 'The phones could not be loaded. Check your connection.', retry: 'Try again' };
 const copy = evolutionCopy[locale];
 const spreadCopy = locale === 'uk'
   ? { details: 'Докладніше про', compare: 'Порівняти з', camera: 'Передня камера праворуч від динаміка.', headline: 'Телефон уже можна тримати екраном до себе' }
@@ -24,7 +28,7 @@ stops.forEach(({ phone }, index) => {
   modelsPerYear.set(phone.year, (modelsPerYear.get(phone.year) ?? 0) + 1);
 });
 // The home scene has one model per year; elsewhere the reader needs a place within the year.
-const everyModel = Boolean(brand) || stops.length > firstFrameByYear.size;
+const everyModel = Boolean(brand || src) || stops.length > firstFrameByYear.size;
 const number = new Intl.NumberFormat(locale);
 const keyFacts = (phone: EvolutionFrame['phone']) => [
   phone.formFactor && strings.formFactors[phone.formFactor],
@@ -43,19 +47,23 @@ const galleryShots: Record<string, string> = {
 ---
 
 <dialog id={id} class="evolution-dialog" data-evolution-dialog aria-labelledby={titleId}>
-  <section class="evolution" data-evolution>
+  <section class="evolution" data-evolution data-evolution-content={src}>
     <div class="scene" data-evolution-scene>
       <header class="scene-heading">
         <div>
           <h2 id={titleId}>{brand ? `${copy.brandTitle} · ${brand}` : copy.title}</h2>
-          {stops.length > 1 && <p>{everyModel ? copy.brandIntro : copy.intro}</p>}
+          {(src || stops.length > 1) && <p>{everyModel ? copy.brandIntro : copy.intro}</p>}
         </div>
         <button class="close-scene" type="button" data-close-evolution aria-label={close} title={close} autofocus>
           <svg stroke-linejoin="round" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><g class="icon-edition-magazine"><path d="m6 6 12 12M18 6 6 18" /></g><g class="icon-edition-modern"><path d="M4 4l16 16M20 4 4 20"/></g></svg>
         </button>
       </header>
 
-      <div class="frames">
+      {src ? <div class="loading" data-evolution-loading data-wait={loading.wait} data-failed={loading.failed}>
+        <p role="status">{loading.wait}</p>
+        <button type="button" data-evolution-retry hidden>{loading.retry}</button>
+      </div> : <Fragment>
+      <div class="frames" data-evolution-frames>
         {stops.map(({ slug, phone, label, description, innovation }, index) => {
           const name = phone.model.startsWith(`${phone.brand} `) ? phone.model : `${phone.brand} ${phone.model}`;
           const shot = phone.evolutionImage ?? phone.gallery?.find(frame => frame.image === galleryShots[slug]);
@@ -131,6 +139,7 @@ const galleryShots: Record<string, string> = {
         </div>
         <button class="arrow" type="button" data-evolution-next aria-label={copy.next} title={copy.next}><Arrow /></button>
       </div>
+      </Fragment>}
       <p class="sr-only" aria-live="polite" data-evolution-status></p>
     </div>
   </section>
@@ -145,6 +154,7 @@ const galleryShots: Record<string, string> = {
     if (!trigger || !timeline) continue;
     let refresh: (() => void) | undefined;
     let pageScroll = 0;
+    let ready: Promise<void> | undefined;
     const allowParallax = matchMedia('(min-width: 48rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
     const resetInspection = () => {
       const button = timeline.querySelector<HTMLButtonElement>('[data-inspect][aria-pressed="true"]');
@@ -152,104 +162,147 @@ const galleryShots: Record<string, string> = {
       button.setAttribute('aria-pressed', 'false');
       button.setAttribute('aria-label', button.dataset.zoomIn!);
     };
-    for (const button of timeline.querySelectorAll<HTMLButtonElement>('[data-inspect]')) {
-      const surface = button.parentElement!;
-      const aim = (x: number, y: number) => {
-        const bounds = surface.getBoundingClientRect();
-        surface.style.setProperty('--inspect-at', `${100 * (x - bounds.left) / bounds.width}% ${100 * (y - bounds.top) / bounds.height}%`);
-      };
-      button.addEventListener('click', event => {
-        const open = button.getAttribute('aria-pressed') === 'false';
-        resetInspection();
-        if (!open) return;
-        if (event.detail) aim(event.clientX, event.clientY);
-        else surface.style.setProperty('--inspect-at', 'center');
-        button.setAttribute('aria-pressed', 'true');
-        button.setAttribute('aria-label', button.dataset.zoomOut!);
-      });
-      button.addEventListener('pointermove', event => {
-        if (event.pointerType !== 'mouse') return;
-        if (button.getAttribute('aria-pressed') === 'true') {
-          aim(event.clientX, event.clientY);
-        } else if (allowParallax.matches) {
+    const bindFrames = () => {
+      for (const button of timeline.querySelectorAll<HTMLButtonElement>('[data-inspect]')) {
+        const surface = button.parentElement!;
+        const aim = (x: number, y: number) => {
           const bounds = surface.getBoundingClientRect();
-          surface.style.setProperty('--depth-x', `${(event.clientX - bounds.left) / bounds.width * 10 - 5}px`);
-          surface.style.setProperty('--depth-y', `${(event.clientY - bounds.top) / bounds.height * 8 - 4}px`);
-        }
-      });
-      button.addEventListener('pointerleave', () => {
-        surface.style.removeProperty('--depth-x');
-        surface.style.removeProperty('--depth-y');
-      });
-    }
+          surface.style.setProperty('--inspect-at', `${100 * (x - bounds.left) / bounds.width}% ${100 * (y - bounds.top) / bounds.height}%`);
+        };
+        button.addEventListener('click', event => {
+          const open = button.getAttribute('aria-pressed') === 'false';
+          resetInspection();
+          if (!open) return;
+          if (event.detail) aim(event.clientX, event.clientY);
+          else surface.style.setProperty('--inspect-at', 'center');
+          button.setAttribute('aria-pressed', 'true');
+          button.setAttribute('aria-label', button.dataset.zoomOut!);
+        });
+        button.addEventListener('pointermove', event => {
+          if (event.pointerType !== 'mouse') return;
+          if (button.getAttribute('aria-pressed') === 'true') {
+            aim(event.clientX, event.clientY);
+          } else if (allowParallax.matches) {
+            const bounds = surface.getBoundingClientRect();
+            surface.style.setProperty('--depth-x', `${(event.clientX - bounds.left) / bounds.width * 10 - 5}px`);
+            surface.style.setProperty('--depth-y', `${(event.clientY - bounds.top) / bounds.height * 8 - 4}px`);
+          }
+        });
+        button.addEventListener('pointerleave', () => {
+          surface.style.removeProperty('--depth-x');
+          surface.style.removeProperty('--depth-y');
+        });
+      }
+      for (const button of timeline.querySelectorAll<HTMLButtonElement>('[data-photo-cycle]')) {
+        const figure = button.closest('figure')!;
+        const photo = figure.querySelector<HTMLImageElement>('img')!;
+        const caption = figure.querySelector('figcaption')!;
+        const originalCaption = [...caption.childNodes];
+        const originalAlt = photo.alt;
+        const originalSrc = photo.dataset.evolutionSrc!;
+        const extra: { image: string; alt: string; caption?: string; imageCredit: string; imageSourceUrl?: string }[] = JSON.parse(button.dataset.photos!);
+        let position = 0;
+        let revision = 0;
+        const fadePhoto = () => {
+          if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            photo.animate([{ opacity: .1 }, { opacity: 1 }], { duration: 220, easing: 'ease-out' });
+          }
+        };
+        const restore = () => {
+          revision++;
+          if (!position) return;
+          position = 0;
+          photo.src = originalSrc;
+          photo.alt = originalAlt;
+          caption.replaceChildren(...originalCaption);
+          button.querySelector('[data-photo-position]')!.textContent = `1/${extra.length + 1}`;
+        };
+        button.addEventListener('click', async () => {
+          resetInspection();
+          const next = (position + 1) % (extra.length + 1);
+          if (!next) { restore(); fadePhoto(); return; }
+          const item = extra[next - 1];
+          const request = ++revision;
+          const preload = new Image();
+          preload.src = item.image;
+          try { await preload.decode(); } catch { return; }
+          if (revision !== request) return;
+          position = next;
+          photo.src = item.image;
+          fadePhoto();
+          photo.alt = item.alt;
+          photo.classList.remove('hidden');
+          figure.querySelector('[data-image-fallback-placeholder]')?.classList.add('hidden');
+          const text = document.createElement('span');
+          text.textContent = item.caption ?? item.alt;
+          const credit = document.createElement('span');
+          credit.className = 'credit';
+          if (item.imageSourceUrl) {
+            const link = document.createElement('a');
+            link.href = item.imageSourceUrl;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = item.imageCredit;
+            credit.append(link);
+          } else credit.textContent = item.imageCredit;
+          caption.replaceChildren(text, credit);
+          button.querySelector('[data-photo-position]')!.textContent = `${next + 1}/${extra.length + 1}`;
+        });
+        timeline.addEventListener('evolution-frame-change', restore);
+        dialog.addEventListener('close', restore);
+      }
+    };
     timeline.addEventListener('evolution-frame-change', resetInspection);
-    for (const button of timeline.querySelectorAll<HTMLButtonElement>('[data-photo-cycle]')) {
-      const figure = button.closest('figure')!;
-      const photo = figure.querySelector<HTMLImageElement>('img')!;
-      const caption = figure.querySelector('figcaption')!;
-      const originalCaption = [...caption.childNodes];
-      const originalAlt = photo.alt;
-      const originalSrc = photo.dataset.evolutionSrc!;
-      const extra: { image: string; alt: string; caption?: string; imageCredit: string; imageSourceUrl?: string }[] = JSON.parse(button.dataset.photos!);
-      let position = 0;
-      let revision = 0;
-      const fadePhoto = () => {
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          photo.animate([{ opacity: .1 }, { opacity: 1 }], { duration: 220, easing: 'ease-out' });
-        }
-      };
-      const restore = () => {
-        revision++;
-        if (!position) return;
-        position = 0;
-        photo.src = originalSrc;
-        photo.alt = originalAlt;
-        caption.replaceChildren(...originalCaption);
-        button.querySelector('[data-photo-position]')!.textContent = `1/${extra.length + 1}`;
-      };
-      button.addEventListener('click', async () => {
-        resetInspection();
-        const next = (position + 1) % (extra.length + 1);
-        if (!next) { restore(); fadePhoto(); return; }
-        const item = extra[next - 1];
-        const request = ++revision;
-        const preload = new Image();
-        preload.src = item.image;
-        try { await preload.decode(); } catch { return; }
-        if (revision !== request) return;
-        position = next;
-        photo.src = item.image;
-        fadePhoto();
-        photo.alt = item.alt;
-        photo.classList.remove('hidden');
-        figure.querySelector('[data-image-fallback-placeholder]')?.classList.add('hidden');
-        const text = document.createElement('span');
-        text.textContent = item.caption ?? item.alt;
-        const credit = document.createElement('span');
-        credit.className = 'credit';
-        if (item.imageSourceUrl) {
-          const link = document.createElement('a');
-          link.href = item.imageSourceUrl;
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
-          link.textContent = item.imageCredit;
-          credit.append(link);
-        } else credit.textContent = item.imageCredit;
-        caption.replaceChildren(text, credit);
-        button.querySelector('[data-photo-position]')!.textContent = `${next + 1}/${extra.length + 1}`;
-      });
-      timeline.addEventListener('evolution-frame-change', restore);
-      dialog.addEventListener('close', restore);
-    }
     dialog.addEventListener('close', resetInspection);
+
+    const source = timeline.dataset.evolutionContent;
+    const loading = timeline.querySelector<HTMLElement>('[data-evolution-loading]');
+    const retry = loading?.querySelector<HTMLButtonElement>('[data-evolution-retry]');
+    const message = loading?.querySelector<HTMLElement>('[role="status"]');
+    const load = async () => {
+      if (source && loading) {
+        const response = await fetch(source);
+        if (!response.ok) throw new Error(`Evolution: ${response.status}`);
+        const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const frames = page.querySelector('[data-evolution-frames]');
+        const controls = page.querySelector('[data-evolution-controls]');
+        if (!frames || !controls) throw new Error('Evolution: no frames');
+        loading.replaceWith(frames, controls);
+      }
+      bindFrames();
+    };
+    // A failed request is forgotten, so the next attempt starts afresh.
+    const prepare = () => ready ??= load().catch(error => { ready = undefined; throw error; });
+    const show = async () => {
+      if (loading && message && retry) {
+        message.textContent = loading.dataset.wait!;
+        retry.hidden = true;
+      }
+      try {
+        await prepare();
+      } catch {
+        if (message && retry) {
+          message.textContent = loading!.dataset.failed!;
+          retry.hidden = false;
+        }
+        return;
+      }
+      if (!dialog.open) return;
+      if (refresh) refresh();
+      else refresh = initEvolution(timeline, dialog);
+    };
+    if (source) trigger.addEventListener('pointerenter', () => prepare().catch(() => {}));
+    retry?.addEventListener('click', () => {
+      dialog.querySelector<HTMLButtonElement>('[data-close-evolution]')?.focus();
+      show();
+    });
     trigger.hidden = false;
     trigger.addEventListener('click', () => {
       if (dialog.open) return;
       pageScroll = window.scrollY;
       dialog.showModal();
       dialog.scrollTop = 0;
-      if (refresh) refresh();
-      else refresh = initEvolution(timeline, dialog);
+      show();
     });
     if (trigger.id && location.hash === `#${trigger.id}`) trigger.scrollIntoView({ block: 'start', behavior: 'instant' });
     dialog.querySelector('[data-close-evolution]')?.addEventListener('click', () => dialog.close());
@@ -354,6 +407,9 @@ const galleryShots: Record<string, string> = {
 
   .scene-heading h2 { font-size: clamp(1rem, 2.4vw, 1.45rem); font-weight: 750; }
   .scene-heading p { color: var(--scene-muted); font-size: .82rem; }
+  .loading { display: grid; place-content: center; justify-items: center; gap: 1rem; color: var(--scene-muted); text-align: center; }
+  .loading button { min-height: 2.75rem; padding-inline: 1.1rem; border: 1px solid var(--scene-accent); color: var(--scene-text); font-weight: 650; cursor: pointer; }
+  .evolution:has(.loading) .scene { grid-template-rows: auto minmax(0, 1fr); }
   .frames { display: grid; gap: 1.5rem; min-block-size: 0; }
   [data-scroll] .frames { grid-template: minmax(0, 1fr) / minmax(0, 1fr); gap: 0; }
 

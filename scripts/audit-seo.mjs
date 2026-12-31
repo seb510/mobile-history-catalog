@@ -21,6 +21,11 @@ for (const file of walk(root).filter((file) => file.endsWith('.html'))) {
     }
     continue;
   }
+  if (pathname.endsWith('/catalog/evolution/')) {
+    // Frames for the catalog's Evolution window: a fragment kept out of search by _headers.
+    if (/<html/i.test(html) || !html.includes('data-evolution-frame')) issues.push(pathname + ': expected a fragment with Evolution frames');
+    continue;
+  }
   if (!canonical || !title || !description || !robots) issues.push(`${pathname}: missing core metadata`);
   if ((html.match(/<h1(?:\s|>)/g) || []).length !== 1) issues.push(`${pathname}: expected exactly one H1`);
   for (const match of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {

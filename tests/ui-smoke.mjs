@@ -22,6 +22,34 @@ try {
       page.on('pageerror', error => errors.push(error.message));
       await page.goto('/catalog/');
       assert.equal(await page.locator('html').getAttribute('data-design') ?? 'magazine', design);
+      // The catalog fetches its Evolution frames on demand; a failed request offers a retry.
+      const catalogScene = page.locator('#phone-evolution');
+      assert.equal(await catalogScene.locator('[data-evolution-frame]').count(), 0);
+      await page.route('**/catalog/evolution/', route => route.abort());
+      await page.locator('button[aria-controls=phone-evolution]').click();
+      const retry = catalogScene.locator('[data-evolution-retry]');
+      await retry.waitFor();
+      assert.ok((await retry.boundingBox()).height >= 44);
+      await page.unroute('**/catalog/evolution/');
+      await retry.click();
+      const catalogFrame = catalogScene.locator('[data-evolution-frame][data-active]');
+      await catalogFrame.waitFor();
+      const firstModel = await catalogFrame.locator('h3').textContent();
+      await catalogScene.locator('[data-evolution-next]').click();
+      await catalogFrame.locator('h3').filter({ hasNotText: firstModel }).waitFor();
+      // Controls inside the fetched frames work too.
+      // The year buttons lead to the first model of a year: take a year whose first model has more photos.
+      const photoYear = await catalogScene.locator('[data-evolution-step]').evaluateAll(steps => {
+        const frames = [...document.querySelectorAll('[data-evolution-frame]')];
+        return steps.find(step => step.dataset.evolutionStep > 1 && frames[step.dataset.evolutionStep].querySelector('[data-photo-cycle]'))?.dataset.evolutionYear;
+      });
+      await catalogScene.locator('[data-evolution-years]').getByRole('button', { name: photoYear, exact: true }).click();
+      const cycle = catalogScene.locator(`[data-evolution-frame][data-active][data-evolution-year="${photoYear}"] [data-photo-cycle]`);
+      await cycle.click();
+      await cycle.locator('[data-photo-position]').filter({ hasText: /^2\// }).waitFor();
+      await page.keyboard.press('Escape');
+      await catalogScene.waitFor({ state: 'hidden' });
+      assert.equal(await page.locator('button[aria-controls=phone-evolution]').evaluate(el => el === document.activeElement), true);
       const filters = page.locator('[data-filter-toggle]');
       if (await filters.isVisible() && await filters.getAttribute('aria-expanded') === 'false') await filters.click();
       const brand = page.locator('[data-select-name="brand"]');
