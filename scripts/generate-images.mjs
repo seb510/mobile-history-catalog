@@ -18,7 +18,11 @@ const handset = faviconSvg.toString().replace(/<rect width="64"[^>]*\/>/, '');
 async function renderFavicons() {
   await sharp(faviconSvg).resize(32, 32).png().toFile(path.join(root, 'public/favicon-32.png'));
   await sharp(Buffer.from(squareSvg)).resize(180, 180).flatten({ background: '#193341' }).png().toFile(path.join(root, 'public/apple-touch-icon.png'));
-  console.log('favicon-32.png, apple-touch-icon.png written');
+  // Installed app (web-manifest.ts). Android cuts the maskable icon to its own shape, so the handset is smaller there.
+  for (const size of [192, 512]) await sharp(faviconSvg, { density: 600 }).resize(size, size).png().toFile(path.join(root, `public/icon-${size}.png`));
+  const maskable = `<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#193341"/>${handset.replace('<svg ', '<svg x="4.8" y="4.8" width="54.4" height="54.4" ')}</svg>`;
+  await sharp(Buffer.from(maskable), { density: 600 }).resize(512, 512).png().toFile(path.join(root, 'public/icon-maskable-512.png'));
+  console.log('favicon-32.png, apple-touch-icon.png, icon-192.png, icon-512.png, icon-maskable-512.png written');
 }
 
 function ogSvg({ siteName, tagline }) {

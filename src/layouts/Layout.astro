@@ -24,7 +24,7 @@ import Footer from '../components/Footer.astro';
 import PrivacyNotice from '../components/PrivacyNotice.astro';
 import ClockWeather from '../components/ClockWeather.astro';
 import { canonicalUrl, ogLocaleOf } from '../lib/seo';
-import type { Locale } from '../lib/locales';
+import { localePath, type Locale } from '../lib/locales';
 import { searchIdentity, searchEnabled } from '../lib/search-index';
 import { searchCopy } from '../lib/search-copy';
 import { getPhone } from '../lib/phones';
@@ -132,6 +132,7 @@ const schema = {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href={localePath(locale, '/manifest.webmanifest')} />
 
     <meta property="og:type" content={type} />
     <meta property="og:title" content={searchTitle} />

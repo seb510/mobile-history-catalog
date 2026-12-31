@@ -4,6 +4,8 @@ import { UPDATES_COPY } from '../lib/updates';
 import { localePath, type Locale } from '../lib/locales';
 import { t, CHROME_COPY } from '../lib/ui-strings';
 import LogoMark from './LogoMark.astro';
+import InstallApp from './InstallApp.astro';
+import { INSTALL_COPY } from '../lib/install-copy';
 import { PRIVACY_COPY } from '../lib/privacy-copy';
 import { OS_COPY, OS_PATH } from '../lib/operating-systems';
 import { AFTER_BUTTONS_COPY, AFTER_BUTTONS_PATH } from '../lib/after-buttons';
@@ -38,6 +40,10 @@ const links = [
         </a>
         <p class="mt-3 text-sm font-semibold text-orange-500">{strings.brandLine}</p>
         <p class="mt-3 text-sm leading-relaxed text-neutral-400">{strings.footer.about}</p>
+        <button type="button" hidden data-install-open class="install-button control-button mt-5 text-sm font-semibold">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g class="icon-edition-magazine"><path d="M17.5 13v5.5a2.25 2.25 0 0 1-2.25 2.25h-6.5A2.25 2.25 0 0 1 6.5 18.5v-13A2.25 2.25 0 0 1 8.75 3.25H11"/><path d="M17 3v6.5M14 6.75l3 3 3-3M10.5 17.5h3"/></g><g class="icon-edition-modern"><path d="M18 13v8H6V3h6M17 2.5V10M13.5 6.5 17 10l3.5-3.5M10 17.5h4"/></g></svg>
+          {INSTALL_COPY[locale].button}
+        </button>
       </div>
 
       <nav class="footer-directory border-t border-neutral-800 pt-5 md:border-t-0 md:pt-1" aria-label={strings.footer.navigation}>
@@ -76,3 +82,4 @@ const links = [
     </div>
   </div>
 </footer>
+<InstallApp locale={locale} />

@@ -1,0 +1,58 @@
+---
+// Installing the site as an app. The button is in the footer (Footer.astro) and shows only where it can work:
+// Chrome, Edge and Samsung Internet hand over an event that opens the system dialog;
+// iPhone and iPad have no such event, so there the button opens the steps below.
+import type { Locale } from '../lib/locales';
+import { INSTALL_COPY } from '../lib/install-copy';
+
+interface Props { locale: Locale }
+const copy = INSTALL_COPY[Astro.props.locale];
+---
+<dialog data-install-dialog class="feedback-dialog" aria-labelledby="install-title" aria-describedby="install-intro">
+  <header class="feedback-heading">
+    <div><h2 id="install-title">{copy.title}</h2><p id="install-intro">{copy.intro}</p></div>
+    <button type="button" data-install-close class="control-button" aria-label={copy.close} title={copy.close}>
+      <svg stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><g class="icon-edition-magazine"><path d="m6 6 12 12M18 6 6 18"/></g><g class="icon-edition-modern"><path d="M4 4l16 16M20 4 4 20"/></g></svg>
+    </button>
+  </header>
+  <ol class="install-steps">{copy.steps.map((step) => <li>{step}</li>)}</ol>
+  <p class="feedback-hint">{copy.note}</p>
+</dialog>
+
+<script>
+  type InstallEvent = Event & { prompt: () => Promise<unknown> };
+  const button = document.querySelector<HTMLButtonElement>('[data-install-open]');
+  const dialog = document.querySelector<HTMLDialogElement>('[data-install-dialog]');
+  if (button && dialog) {
+    const { userAgent, platform, maxTouchPoints } = navigator;
+    const installed = matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true;
+    // iPads call themselves Macs. Browsers inside other apps cannot add to the Home Screen; their name has no "Safari/".
+    const ios = (/iPhone|iPad|iPod/.test(userAgent) || (platform === 'MacIntel' && maxTouchPoints > 1)) && /Safari\//.test(userAgent);
+    let offer: InstallEvent | null = null;
+
+    if (!installed && ios) button.hidden = false;
+    addEventListener('beforeinstallprompt', (event) => {
+      // No banner over the page: the footer button is enough.
+      event.preventDefault();
+      offer = event as InstallEvent;
+      button.hidden = false;
+    });
+    addEventListener('appinstalled', () => { offer = null; button.hidden = true; });
+
+    button.addEventListener('click', () => {
+      if (!offer) { dialog.showModal(); return; }
+      // The event works once; the browser sends a new one if the visitor changes their mind.
+      offer.prompt().catch(() => {});
+      offer = null;
+      button.hidden = true;
+    });
+    dialog.querySelector('[data-install-close]')?.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+  }
+</script>
+
+<style>
+  .install-steps { display: grid; gap: .75rem; margin: 1.25rem 0; padding: 0; list-style: none; counter-reset: step; }
+  .install-steps li { display: flex; gap: .75rem; font-size: .9375rem; line-height: 1.5; counter-increment: step; }
+  .install-steps li::before { content: counter(step); flex: none; width: 1.25rem; color: var(--color-orange-500); font-family: var(--font-data); font-weight: 700; }
+</style>

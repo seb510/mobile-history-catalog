@@ -187,6 +187,20 @@ try {
         await page.locator('nav:visible a[href="#version-' + id + '"]').click();
         assert.equal(new URL(page.url()).hash, '#version-' + id);
       }
+      // The install button appears only when the browser offers installation, and opens its dialog.
+      const install = page.locator('[data-install-open]');
+      await page.goto('/about/');
+      await page.evaluate(() => {
+        const event = new Event('beforeinstallprompt', { cancelable: true });
+        event.prompt = async () => { window.installPrompted = true; };
+        window.dispatchEvent(event);
+      });
+      await install.waitFor();
+      assert.ok((await install.boundingBox()).height >= 44);
+      await install.click();
+      assert.equal(await page.evaluate(() => window.installPrompted), true);
+      assert.equal(await install.isVisible(), false);
+
       // A tab left open while a new version was published offers to update, once per version.
       const notice = page.locator('[data-update-notice]');
       const checked = () => page.waitForResponse('**/version.json');

@@ -194,6 +194,7 @@
   text-transform: uppercase;
 }
 
+.control-button[hidden] { display: none; }
 .control-button {
   display: inline-flex;
   min-height: 2.75rem;
