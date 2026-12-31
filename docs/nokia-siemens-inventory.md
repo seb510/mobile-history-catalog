@@ -1,6 +1,6 @@
 # Інвентаризація Nokia та Siemens
 
-Згенеровано командою `node scripts/audit-phone-data.mjs`. Моделей: 106.
+Згенеровано командою `node scripts/audit-phone-data.mjs`. Моделей: 109.
 Це список полів для ручної перевірки, а не оцінка достовірності заповнених характеристик.
 Відсутні поля не заповнювати здогадками: підтверджену відсутність функції позначати текстом,
 невідомі RAM/чипсет залишати порожніми. Числова пам’ять означає доступний користувачу обсяг.
@@ -12,6 +12,7 @@
 | Nokia 1200 | chipset, ramMb, storage, connectivity, os, simType | ru, en | є | не задана |
 | Nokia 3210 | display.resolution, chipset, ramMb, storage, connectivity | ru, en | є | не задана |
 | Nokia 3250 | — | ru, en | є | не задана |
+| Nokia 3300 | chipset, ramMb, storage | en | є | не задана |
 | Nokia 3310 (2017) | chipset | ru, en | є | не задана |
 | Nokia 3310 | ramMb | ru, en | є | не задана |
 | Nokia 3650 | chipset, ramMb | ru, en | є | не задана |
@@ -65,6 +66,7 @@
 | Nokia 9 PureView | display.resolution, storageExpandable, camera.front, battery.type, connectivity, simType | ru, en | є | не задана |
 | Nokia 9210 Communicator | chipset, ramMb | en | є | не задана |
 | Nokia Asha 311 | simType | ru, en | є | не задана |
+| Nokia E70 | ramMb, storage | en | є | не задана |
 | Nokia E71 | — | ru, en | є | не задана |
 | Nokia E90 Communicator | — | ru, en | є | не задана |
 | Nokia Lumia 520 | — | ru, en | є | прихована: без джерела |
@@ -108,6 +110,7 @@
 | Siemens S55 | chipset, ramMb, storage | ru, en | є | не задана |
 | Siemens S65 | chipset, ramMb | ru, en | є | не задана |
 | Siemens SK65 | chipset, ramMb | ru, en | є | не задана |
+| Siemens SL10 | chipset, ramMb, storage, os | en | є | не задана |
 | Siemens SL45i | chipset, ramMb, storage, battery.mah, simType | ru, en | є | не задана |
 | Siemens SL55 | chipset, ramMb, storageExpandable | ru, en | є | не задана |
 | Siemens SXG75 | chipset, ramMb, storage | ru, en | є | не задана |

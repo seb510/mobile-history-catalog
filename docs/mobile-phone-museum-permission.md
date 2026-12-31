@@ -144,3 +144,7 @@ Source pages: <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-w850
 ## Nokia 7650, Sony Ericsson Xperia Pureness and Xperia X10 mini pro
 
 Source pages: <https://www.mobilephonemuseum.com/phone-detail/nokia-7650> (six views), <https://www.mobilephonemuseum.com/phone-detail/sony-ericsson-xperia-pureness> (three views), <https://www.mobilephonemuseum.com/phone-detail/xperia-x10-mini-pro> (side view; the other three were replaced with Commons photos on 2026-12-27). Added 2026-12-22 as quality-90 WebP without resizing, cropping, retouching or AI. The file list is in [nokia-se-three-2026-12-22.json](nokia-se-three-2026-12-22.json).
+
+## Siemens SL10, Nokia 3300, Nokia E70, Samsung Serene and Motorola RIZR Z8
+
+Source pages: <https://www.mobilephonemuseum.com/phone-detail/siemens-sl10> (four views), <https://www.mobilephonemuseum.com/phone-detail/nokia-3300a> (three views), <https://www.mobilephonemuseum.com/phone-detail/e70> (four views), <https://www.mobilephonemuseum.com/phone-detail/serene> (four views), <https://www.mobilephonemuseum.com/phone-detail/motorizr-z8> (three views). Added 2026-12-31 as quality-90 WebP without resizing, cropping, retouching or AI. Original image URLs and sizes are in [unusual-five-2026-12-31.json](unusual-five-2026-12-31.json).

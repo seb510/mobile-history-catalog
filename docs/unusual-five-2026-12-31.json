@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-31",
+  "note": "WebP quality 90, original size, no upscaling, cropping, retouching or AI. Museum photos are used under the permission recorded in mobile-phone-museum-permission.md. Videos checked via YouTube oEmbed (HTTP 200) on 2026-12-31.",
+  "images": [
+    {
+      "slug": "siemens-sl10",
+      "file": "public/images/phones/siemens-sl10/museum-open.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/siemens-sl10",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/2a8c6160-755c-47ba-ba03-61581620335c_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "siemens-sl10",
+      "file": "public/images/phones/siemens-sl10/museum-front.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/siemens-sl10",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/73178756-d91f-4958-8c39-43229bb0a8ce_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "siemens-sl10",
+      "file": "public/images/phones/siemens-sl10/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/siemens-sl10",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/89e1e021-3cd3-4955-a92c-59a0d938bffb_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "siemens-sl10",
+      "file": "public/images/phones/siemens-sl10/museum-side.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/siemens-sl10",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/a64b14ae-7c6a-40d2-b437-60f103dd7d72_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "nokia-3300",
+      "file": "public/images/phones/nokia-3300/museum-front.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/nokia-3300a",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/fd1a8251-d70e-4ffc-a3ff-0819c9d17a16_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "900x600"
+    },
+    {
+      "slug": "nokia-3300",
+      "file": "public/images/phones/nokia-3300/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/nokia-3300a",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/c230ec36-c60e-4736-b01c-ff8cce08f13f_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "900x600"
+    },
+    {
+      "slug": "nokia-3300",
+      "file": "public/images/phones/nokia-3300/museum-side.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/nokia-3300a",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/d3862039-27d0-467d-8621-3efdef2b9107_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "900x600"
+    },
+    {
+      "slug": "nokia-e70",
+      "file": "public/images/phones/nokia-e70/museum-open.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/e70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/8f91c142-ffdf-43e5-8f3c-2bc10f7007aa_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "900x600"
+    },
+    {
+      "slug": "nokia-e70",
+      "file": "public/images/phones/nokia-e70/museum-front.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/e70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/f9a590f8-578b-423a-8a83-3a2968804239_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "nokia-e70",
+      "file": "public/images/phones/nokia-e70/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/e70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/c3e55baa-af8f-464d-befd-478996456bd6_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "nokia-e70",
+      "file": "public/images/phones/nokia-e70/museum-side.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/e70",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/eaf00192-e58e-46d4-a11a-f4891950aa8b_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "nokia-e70",
+      "file": "public/images/phones/nokia-e70/commons-open.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_e70_auki.jpg",
+      "license": "CC BY 2.5",
+      "author": "Bror Heinola",
+      "originalSize": "400x193"
+    },
+    {
+      "slug": "nokia-e70",
+      "file": "public/images/phones/nokia-e70/commons-front-back.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nokia_e70.jpg",
+      "license": "CC BY 2.5",
+      "author": "Bror Heinola",
+      "originalSize": "426x400"
+    },
+    {
+      "slug": "samsung-serene",
+      "file": "public/images/phones/samsung-serene/museum-open.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/serene",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/4ddb809b-ecb2-4a08-8d3f-4b8b5456f68a_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "samsung-serene",
+      "file": "public/images/phones/samsung-serene/museum-closed.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/serene",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/0c2818e9-b069-4da0-bd82-69e4191a4bdd_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "samsung-serene",
+      "file": "public/images/phones/samsung-serene/museum-side.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/serene",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/1d67f9ee-2adc-402c-8415-6a642d39815a_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "samsung-serene",
+      "file": "public/images/phones/samsung-serene/museum-dock.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/serene",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/22ec4259-5311-4244-b6c0-7ddcfebbcea5_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "motorola-rizr-z8",
+      "file": "public/images/phones/motorola-rizr-z8/museum-front.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorizr-z8",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/ccf53896-da76-4755-ad8c-5f2981e8b871_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "motorola-rizr-z8",
+      "file": "public/images/phones/motorola-rizr-z8/museum-side.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorizr-z8",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/53aeeba7-2435-4b2a-8b81-80d51f72769c_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    },
+    {
+      "slug": "motorola-rizr-z8",
+      "file": "public/images/phones/motorola-rizr-z8/museum-back.webp",
+      "source": "https://www.mobilephonemuseum.com/phone-detail/motorizr-z8",
+      "originalImage": "https://static-mpm-optimized.s3.eu-west-2.amazonaws.com/37fac4ca-fc14-42b1-aadb-0d8aaf733219_large.png",
+      "license": "Permission reported by the project owner; not an open licence",
+      "author": "Mobile Phone Museum",
+      "originalSize": "400x600"
+    }
+  ],
+  "notUsed": {
+    "nokia-3300": "https://commons.wikimedia.org/wiki/File:Nokia_3300.jpg (Shritwod, CC0, 3013x1663) is a free photo; Wikimedia answered HTTP 429 on 2026-12-31, so it was not downloaded.",
+    "siemens-sl10": "Videos h02RrRxFwSg and QVpFUPPxzqg show the SL 10 D variant and were rejected.",
+    "samsung-serene": "Free Commons photos exist (Samsung_Serene_Cell_Phone,_Open.jpg and _Closed.jpg); not downloaded on 2026-12-31 because Wikimedia had answered HTTP 429. Licences not checked yet.",
+    "motorola-rizr-z8": "Commons has Motorola_RIZR_Z8_Side.jpg; not downloaded for the same reason. Licence not checked yet."
+  },
+  "videos": [
+    {
+      "slug": "siemens-sl10",
+      "id": "IkXPCU82kYM",
+      "title": "Siemens SL10 phone - retro",
+      "author": "wrathgar11"
+    },
+    {
+      "slug": "nokia-3300",
+      "id": "bM6RHoEjpv4",
+      "title": "Nokia 3300 — When Phones Were Fun",
+      "author": "Retro Mobile"
+    },
+    {
+      "slug": "nokia-e70",
+      "id": "sjO4o5SA86c",
+      "title": "Compact QWERTY Business Phone - Nokia E70",
+      "author": "Mobile Memories"
+    },
+    {
+      "slug": "samsung-serene",
+      "id": "iyAGcqZhPz8",
+      "title": "I Bought A Bang & Olufsen/Samsung Serene | Lets Take A Look! | Ultra Rare Phone",
+      "author": "Techformative"
+    },
+    {
+      "slug": "motorola-rizr-z8",
+      "id": "nKTDRojqu4Y",
+      "title": "Remember When Motorola Made A Banana Phone?",
+      "author": "MrMobile [Michael Fisher]"
+    }
+  ],
+  "dataNotes": {
+    "siemens-sl10": {
+      "year": "Announced 1998-03-10 (Mobile Phone Museum); on sale 1999 (altehandys.de, skyynet); adverts dated 1999 (AdsSpot)",
+      "dimensionsMm": "129 × 50 × 26 (Siemens service manual V1.1, 05/98); catalogues also list 127 × 49 × 26",
+      "battery.mah": "550 (service manual, GSMchoice); catalogues also list 500 and 1800",
+      "display.sizeInches": "omitted, no source"
+    },
+    "nokia-3300": {
+      "battery.mah": "720, BLD-3 (Nokia specifications for 3300a, Mobile-review, GSMchoice); 780 in Wikipedia and in Phone Scoop for 3300b",
+      "storageMb": "omitted: 4.5 MB (GSMchoice) vs 5 MB total, 4333 KB free (Mobile-review)"
+    },
+    "nokia-e70": {
+      "storageMb": "omitted: up to 64 MB (Nokia), 65 MB (LPC Wiki), 75 MB (Mobile-review, GSMchoice, Phone Scoop)",
+      "ramMb": "omitted: 45 MB (Wikipedia) vs 64 MB (LPC Wiki)",
+      "display.type": "colour count omitted: 262K (Nokia specifications) vs 16M (Mobile-review, Phone Scoop)"
+    },
+    "samsung-serene": {
+      "storageMb": "omitted: 27 MB (Mobile-review) vs 31 MB (Wikipedia)",
+      "display.sizeInches": "omitted: 2.1 inches found only in Mobile-review",
+      "price": "about EUR 1000 / 1100 (Mobile Phone Museum) in the text only; no agreed USD price"
+    },
+    "motorola-rizr-z8": {
+      "storageMb": "omitted: about 80 MB free (Motorola), 70-72 MB (Mobile-review), 77 MB (PhonesData), 90 MB (Wikipedia), 16 MB (GSMchoice)",
+      "ramMb": "omitted: about 50 MB (Mobile-review) vs 48 MB (GSMchoice)",
+      "chipset": "clock omitted: 300 MHz (Mobile-review) vs 330 MHz (GSMchoice)",
+      "camera.rear": "video frame rate omitted: 30 fps (Motorola) vs 15 fps (Mobile-review)"
+    }
+  },
+  "sources": [
+    "http://altehandys.de/downloads/ser-man-si-sl10.pdf",
+    "https://www.mobilephonemuseum.com/phone-detail/siemens-sl10",
+    "http://altehandys.de/phones/phones-s/siemens---benq/sl10.html",
+    "https://www.skyynet.de/en_db/siemens/sl10",
+    "https://adsspot.me/media/tv-commercials/siemens-sl10-mobile-phone-be-inspired-vanessa-mae-d314b20eaf02",
+    "https://www.nokiamuseum.net/nokia-3300a---2003",
+    "https://www.mobilephonemuseum.com/phone-detail/nokia-3300a",
+    "https://mobile-review.com/review/nokia-3300-en.shtml",
+    "https://www.phonescoop.com/phones/phone.php?p=282",
+    "https://www.gsmchoice.com/en/catalogue/nokia/3300/",
+    "https://www.nokiamuseum.net/nokia-e70-1---2005",
+    "https://www.mobilephonemuseum.com/phone-detail/e70",
+    "https://mobile-review.com/review/nokia-e70-en.shtml",
+    "https://lpcwiki.miraheze.org/wiki/Nokia_E70",
+    "https://www.gsmchoice.com/en/catalogue/nokia/e70/",
+    "https://en.wikipedia.org/wiki/Nokia_E70",
+    "https://www.mobilephonemuseum.com/phone-detail/serene",
+    "https://mobile-review.com/review/samsung-e910-serene.shtml",
+    "https://mobile-review.com/phonemodels/samsung/samsung-e910-en.shtml",
+    "https://www.gsmchoice.com/en/catalogue/samsung/serene/",
+    "https://en.wikipedia.org/wiki/Serene_(phone)",
+    "https://www.mobilephonemuseum.com/phone-detail/motorizr-z8",
+    "https://www.ecoustics.com/products/motorola-moto-z8-cell-phone/",
+    "https://mobile-review.com/review/motorola-z8-en.shtml",
+    "https://www.digitimes.com/news/a20070702PR204.html?mod=0",
+    "https://www.gsmchoice.com/en/catalogue/motorola/rizrz8/",
+    "https://phonesdata.com/en/smartphones/motorola/rizr-z8-904/",
+    "https://en.wikipedia.org/wiki/Motorola_Rizr_Z8"
+  ]
+}

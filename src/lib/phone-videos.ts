@@ -1,5 +1,25 @@
 import type { Localized } from './locales';
 export const PHONE_VIDEOS: Record<string, { id: string; author: string; label: string; year?: number; retrospective?: boolean; demonstration?: boolean; promo?: boolean; walkthrough?: boolean; description: Localized<string> }> = {
+ 'samsung-serene': {
+   id: 'iyAGcqZhPz8', author: 'Techformative', label: 'SAMSUNG · SERENE', retrospective: true,
+   description: { uk: 'Techformative показує Samsung Serene: корпус, екран, круглу клавіатуру й зарядну підставку.', en: 'Techformative shows the Samsung Serene: its body, screen, round keypad and charging stand.' },
+ },
+ 'motorola-rizr-z8': {
+   id: 'nKTDRojqu4Y', author: 'MrMobile [Michael Fisher]', label: 'MOTOROLA · RIZR Z8', retrospective: true,
+   description: { uk: 'Ретроогляд Motorola RIZR Z8 від MrMobile: вигнутий слайдер у руках і під час розмови.', en: 'A MrMobile retro review of the Motorola RIZR Z8: the bending slider in the hand and on a call.' },
+ },
+ 'siemens-sl10': {
+   id: 'IkXPCU82kYM', author: 'wrathgar11', label: 'SIEMENS · SL10', demonstration: true,
+   description: { uk: 'Коротке відео з робочим Siemens SL10: увімкнення, екран і висувна клавіатура.', en: 'A short video of a working Siemens SL10: power-on, the screen and the sliding keypad.' },
+ },
+ 'nokia-3300': {
+   id: 'bM6RHoEjpv4', author: 'Retro Mobile', label: 'NOKIA · 3300', retrospective: true,
+   description: { uk: 'Ретроогляд Nokia 3300 від Retro Mobile: коробка, меню та ігри.', en: 'A Retro Mobile look back at the Nokia 3300: the box, the menus and games.' },
+ },
+ 'nokia-e70': {
+   id: 'sjO4o5SA86c', author: 'Mobile Memories', label: 'NOKIA · E70', retrospective: true,
+   description: { uk: 'Mobile Memories розпаковує Nokia E70 і показує розкладну клавіатуру.', en: 'Mobile Memories unboxes a Nokia E70 and shows its fold-out keyboard.' },
+ },
  'sony-ericsson-w850i': {
    id: 'WDRWfEj4BZA', author: 'Eddie Charles', label: 'SONY ERICSSON · W850I', retrospective: true,
    description: { uk: 'Випуск The Phone Box про Sony Ericsson W850i у 2025 році.', en: 'An episode of The Phone Box about the Sony Ericsson W850i in 2025.' },
