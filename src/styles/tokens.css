@@ -87,7 +87,7 @@ html[data-design="modern"] {
   --tick: #e39a6a;
   --tick-size: 12px;
   --font-sans: 'Inter Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-data: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --font-data: 'IBM Plex Mono', 'Plex Mono Stand-in', ui-monospace, 'Cascadia Mono', Consolas, monospace;
   --icon-stroke: 1.25;
   /* «Креслення»: синя плашка логотипа як колір секцій-смуг (шапка, герой, роки, штамп моделі,
      футер). Не залежить від теми: усередині смуг нейтральна шкала перевизначається на світлу. */
@@ -163,3 +163,7 @@ html[data-design="modern"][data-theme="light"] {
     --lcd-line: #aab78a;
   }
 }
+
+/* Consolas, widened to the letter width of IBM Plex Mono (0.55 → 0.6 em): it stands in until the web font
+   arrives, so the menu and labels do not move. Menlo and Roboto Mono on other systems are 0.6 em already. */
+@font-face { font-family: 'Plex Mono Stand-in'; src: local('Consolas'); size-adjust: 109.13%; }

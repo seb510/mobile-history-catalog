@@ -83,17 +83,29 @@ try {
       // Після входу знак акаунта не має закривати кількість телефонів у меню.
       assert.deepEqual(await page.evaluate(() => {
         const signs = [...document.querySelectorAll('[data-account-indicator]')];
-        const before = signs.map(sign => [sign.hidden, sign.dataset.state]);
-        signs.forEach(sign => { sign.hidden = false; sign.dataset.state = 'in'; });
+        const before = signs.map(sign => sign.dataset.state);
+        signs.forEach(sign => { sign.dataset.state = 'in'; });
         const covered = signs.filter(sign => {
           const count = sign.parentElement.querySelector('[data-favorite-count]');
           if (!count.checkVisibility() || !sign.checkVisibility()) return false;
           const a = count.getBoundingClientRect(), b = sign.getBoundingClientRect();
           return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
         }).length;
-        signs.forEach((sign, i) => { sign.hidden = before[i][0]; if (before[i][1]) sign.dataset.state = before[i][1]; else delete sign.dataset.state; });
+        signs.forEach((sign, i) => { if (before[i]) sign.dataset.state = before[i]; else delete sign.dataset.state; });
         return covered;
       }), 0, 'account sign covers the phone count');
+      // Знак акаунта й кількість з’являються без зсуву пунктів меню.
+      assert.equal(await page.evaluate(() => {
+        const places = () => [...document.querySelectorAll('.header-nav-link')].map(link => link.getBoundingClientRect().x).join();
+        const signs = [...document.querySelectorAll('[data-account-indicator]')];
+        const states = signs.map(sign => sign.dataset.state);
+        signs.forEach(sign => { delete sign.dataset.state; });
+        const waiting = places();
+        signs.forEach(sign => { sign.dataset.state = 'in'; });
+        const ready = places();
+        signs.forEach((sign, i) => { if (states[i]) sign.dataset.state = states[i]; else delete sign.dataset.state; });
+        return waiting === ready;
+      }), true, 'the menu moves when the account sign appears');
       // Name the elements past the right edge, since fonts differ between systems.
       assert.deepEqual(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth ? [] : [...document.querySelectorAll('body *')]
         .filter(el => el.getBoundingClientRect().right > innerWidth + 0.5)
@@ -128,17 +140,16 @@ try {
           await page.locator('[data-evolution-years]').getByRole('button', { name: String(year), exact: true }).click();
           const active = page.locator(`[data-evolution-frame][data-active][data-announcement^="${year}"]`);
           await active.waitFor();
-          const description = await active.locator('.description').boundingBox();
+          const heading = await active.locator('h3').boundingBox();
           const art = await active.locator('.artwork').boundingBox();
           const controls = await page.locator('[data-evolution-controls]').boundingBox();
-          assert.ok(art.height > 0 && art.y + art.height <= description.y, String(year));
-          // The story scrolls on small screens; its links must be reachable above the year controls.
+          assert.ok(art.height > 0 && art.y + art.height <= heading.y, String(year));
+          // The whole story is in view: nothing to scroll inside a frame, nothing cut at the side.
           const story = active.locator('.story');
           const panel = await story.boundingBox();
           assert.ok(panel.y + panel.height <= controls.y + 1 && controls.y + controls.height <= 569, String(year));
-          await story.hover();
-          await page.mouse.wheel(0, 2000);
-          await page.waitForFunction(el => el.scrollTop + el.clientHeight >= el.scrollHeight - 1, await story.elementHandle());
+          const hidden = await story.evaluate(el => [el.scrollHeight - el.clientHeight, el.scrollWidth - el.clientWidth]);
+          assert.ok(hidden.every(size => size <= 1), `${year}: ${hidden} px out of view`);
           const links = await active.locator('.scene-links').boundingBox();
           assert.ok(links.y >= panel.y - 1 && links.y + links.height <= controls.y + 1, String(year));
           assert.ok(links.x >= 0 && links.x + links.width <= 321, String(year));

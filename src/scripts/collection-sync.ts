@@ -68,8 +68,8 @@ function renderAccount(message = '') {
     name.hidden = !owner || !givenName;
   }
   for (const indicator of indicators) {
-    indicator.hidden = !available;
-    indicator.dataset.state = owner ? 'in' : 'out';
+    if (available) indicator.dataset.state = owner ? 'in' : 'out';
+    else delete indicator.dataset.state;
     indicator.title = label;
     indicator.firstElementChild!.textContent = label;
   }

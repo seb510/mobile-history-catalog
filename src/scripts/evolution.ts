@@ -101,7 +101,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
       frame.inert = index !== current;
       frame.toggleAttribute('data-active', index === current);
     });
-    markOverflow(frames[current].querySelector<HTMLElement>('.story'));
+    fit(frames[current]);
     const currentYear = frames[current].dataset.evolutionYear;
     let yearButton: HTMLButtonElement | undefined;
     for (const button of steps) {
@@ -121,6 +121,19 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
 
   function schedule() {
     if (!request) request = window.requestAnimationFrame(render);
+  }
+
+  /** Tightens a frame only as far as its text needs; scrolling stays the last resort. */
+  function fit(frame?: HTMLElement) {
+    const story = frame?.querySelector<HTMLElement>('.story');
+    if (!frame || !story) return;
+    delete frame.dataset.fit;
+    story.removeAttribute('data-overflow');
+    for (const level of ['1', '2', '3']) {
+      if (story.scrollHeight <= story.clientHeight + 1) return;
+      frame.dataset.fit = level;
+    }
+    markOverflow(story);
   }
 
   function markOverflow(story?: HTMLElement | null) {
@@ -147,7 +160,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     } else {
       const storyHeight = Math.ceil(Math.max(...stories.map((story) => story.getBoundingClientRect().height)));
       timeline.style.setProperty('--story-height', `${storyHeight}px`);
-      stories.forEach(markOverflow);
+      fit(frames[active]);
     }
     schedule();
   }

@@ -52,7 +52,7 @@ const links: { path: string; label: string; title?: string; icon: 'catalog' | 'b
           <a href={localePath(locale, link.path)} class="header-nav-link" title={link.title} aria-label={link.title} aria-current={isActive(link.path) ? 'page' : undefined}>
             <HeaderNavIcon icon={link.icon} /><span>{link.label}</span>
             {link.path === '/favorites/' && <span data-favorite-count hidden class="favorite-count ml-1.5"></span>}
-            {link.path === '/favorites/' && <span class="account-indicator" data-account-indicator hidden><span class="sr-only"></span></span>}
+            {link.path === '/favorites/' && <span class="account-indicator" data-account-indicator><span class="sr-only"></span></span>}
           </a>
         ))}
       </nav>
@@ -99,7 +99,7 @@ const links: { path: string; label: string; title?: string; icon: 'catalog' | 'b
           <HeaderNavIcon icon={link.icon} />
           <span>{link.label}</span>
           {link.path === '/favorites/' && <span data-favorite-count hidden class="favorite-count"></span>}
-          {link.path === '/favorites/' && <span class="account-indicator" data-account-indicator hidden><span class="sr-only"></span></span>}
+          {link.path === '/favorites/' && <span class="account-indicator" data-account-indicator><span class="sr-only"></span></span>}
           <Arrow direction="right" class="ml-auto text-neutral-500" />
         </a>))}
       </nav>
@@ -117,9 +117,19 @@ const links: { path: string; label: string; title?: string; icon: 'catalog' | 'b
     </div>
   </div>
 </header>
+{/* The phone count is drawn before the first paint; favorites.ts keeps it up to date afterwards. */}
+<script is:inline>
+  try {
+    var owned = JSON.parse(localStorage.getItem('mobile-history:owned-phones') || '[]');
+    var ownedCount = Array.isArray(owned) ? new Set(owned.filter(function (slug) { return typeof slug === 'string'; })).size : 0;
+    if (ownedCount) document.querySelectorAll('#site-header [data-favorite-count]').forEach(function (el) { el.textContent = ownedCount; el.hidden = false; });
+  } catch (e) {}
+</script>
 <style>
   .header-brand-line { display:none; }
   .account-indicator { position: relative; flex: none; width: .5rem; height: .5rem; margin-inline-start: .375rem; }
+  /* The sign keeps its place while the server answers, so the menu does not move when it appears. */
+  .account-indicator:not([data-state]) { visibility: hidden; }
   .account-indicator::before { content: ''; position: absolute; inset: 0; border: 1px solid var(--color-neutral-500); border-radius: 50%; }
   .account-indicator[data-state="in"]::before { border-color: var(--color-orange-500); background: var(--color-orange-500); }
 </style>

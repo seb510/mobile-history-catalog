@@ -14,8 +14,8 @@ const loading = locale === 'uk'
   : { wait: 'Loading the phones…', failed: 'The phones could not be loaded. Check your connection.', retry: 'Try again' };
 const copy = evolutionCopy[locale];
 const spreadCopy = locale === 'uk'
-  ? { details: 'Докладніше про', compare: 'Порівняти з', camera: 'Передня камера праворуч від динаміка.', headline: 'Телефон уже можна тримати екраном до себе' }
-  : { details: 'Explore', compare: 'Compare with', camera: 'The front camera sits to the right of the earpiece.', headline: 'You could face the screen during a call' };
+  ? { details: 'Докладніше', about: 'про ', compare: 'Порівняти з', camera: 'Передня камера праворуч від динаміка.', headline: 'Телефон уже можна тримати екраном до себе' }
+  : { details: 'Explore', about: '', compare: 'Compare with', camera: 'The front camera sits to the right of the earpiece.', headline: 'You could face the screen during a call' };
 const id = brand ? 'brand-evolution' : 'phone-evolution';
 const titleId = `${id}-title`;
 const close = t(locale).gallery.close;
@@ -118,7 +118,7 @@ const galleryShots: Record<string, string> = {
                   <div>{innovation[1]}</div>
                 </aside>}
                 <div class="scene-links"><a class="details" href={localePath(locale, `/phones/${slug}/`)}>
-                  {spreadCopy.details} {phone.model}<span aria-hidden="true">→</span>
+                  {spreadCopy.details} <span class="subject">{spreadCopy.about}{phone.model}</span><span aria-hidden="true">→</span>
                 </a>
                   {index > 0 && <a class="details" href={`${localePath(locale, '/compare/')}?${new URLSearchParams({ a: stops[index - 1].slug, b: slug })}`}>{spreadCopy.compare} {priorName}</a>}
                 </div>
@@ -458,7 +458,7 @@ const galleryShots: Record<string, string> = {
   }
   [data-scroll] .frame[data-active] .artwork :is(img, [data-image-fallback-placeholder]) { opacity: var(--frame-opacity, 1); }
 
-  .story { grid-area: story; display: grid; align-content: center; gap: .4rem; min-inline-size: 0; }
+  .story { grid-area: story; display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; gap: .4rem; min-inline-size: 0; }
   [data-scroll] .story { align-content: start; min-block-size: var(--story-height, 0px); }
   [data-scroll] .frame:not([data-active]) .story { visibility: hidden; }
   [data-scroll] .frame[data-active] .story { opacity: var(--frame-caption, 1); }
@@ -598,7 +598,8 @@ const galleryShots: Record<string, string> = {
     .evolution[data-scroll] .frames { touch-action: auto; }
     .evolution[data-scroll] .photo-surface,
     .evolution[data-scroll] .frame .story:not([data-overflow]) { touch-action: pinch-zoom; }
-    .evolution[data-scroll] .frame { grid-template-rows: minmax(6rem,.95fr) minmax(0,1.15fr); }
+    /* The story gets the height it needs, the photo the rest: nothing to scroll inside a frame. */
+    .evolution[data-scroll] .frame { grid-template-rows: minmax(8rem, 1fr) minmax(52%, auto); }
     .evolution[data-scroll] .frame .story { min-block-size: 0; align-self: stretch; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
   }
   @media (min-width: 40rem) and (max-height: 43rem) {
@@ -672,8 +673,20 @@ const galleryShots: Record<string, string> = {
   @media (max-width: 39.99rem) {
     .scene-heading p { display: none; }
     .scene-heading > div:first-child { flex: 1 1 8rem; }
-    .evolution .photo-cycle { gap: .35rem; padding-inline: .6rem; }
+    .evolution .photo-cycle { inset: .4rem .4rem auto auto; gap: .35rem; padding-inline: .6rem; }
+    .photo-inspect svg { right: .4rem; bottom: .4rem; width: 20px; height: 20px; padding: .45rem; }
     .evolution .photo-cycle > span:not([data-photo-position]) { display: none; }
+    .evolution .artwork { grid-template-rows: minmax(0, 1fr) 2.4rem; }
+    .evolution figcaption { padding-top: .25rem; font-size: .75rem; line-height: 1.35; }
+    .evolution figcaption > :global(span) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .evolution .frame .story { gap: .4rem; }
+    .evolution .story h3 { font-size: 1.5rem; line-height: 1.1; }
+    .evolution .milestone { font-size: .9375rem; line-height: 1.3; }
+    .evolution .story .description { font-size: .875rem; line-height: 1.4; }
+    .year-innovation { padding: .15rem 0 .15rem .75rem; }
+    .year-innovation h4 { margin-block: .1rem; font-size: .9375rem; line-height: 1.3; }
+    .year-innovation div { font-size: .8125rem; line-height: 1.4; }
+    .evolution[data-scroll] .frame[data-fit="3"] { grid-template-rows: minmax(5.5rem, 1fr) minmax(52%, auto); }
   }
   /* A phone on its side: height is scarce, so the heading, photo caption and gaps give way to the story. */
   @media (min-width: 40rem) and (max-height: 30rem) {
@@ -684,7 +697,33 @@ const galleryShots: Record<string, string> = {
     .evolution .frame .story h3 { font-size: 1.5rem; }
     .evolution .artwork { grid-template-rows: minmax(0, 1fr) 1.6rem; }
     .evolution .photo-cycle > span:not([data-photo-position]) { display: none; }
-    .year-innovation { padding-block: .25rem; }
+    .year-innovation { padding: .15rem 0 .15rem .75rem; }
+    .year-innovation h4 { margin-block: .1rem; font-size: .875rem; line-height: 1.3; }
+    .year-innovation div { font-size: .8125rem; line-height: 1.35; }
+    .evolution .story .description { font-size: .8125rem; line-height: 1.35; }
+    .evolution .frame[data-fit] .story h3 { font-size: 1.25rem; }
+    .evolution .frame[data-fit="3"] .story { gap: .1rem; }
+    .evolution .frame[data-fit="3"] .story:has(.year-innovation) .facts { display: none; }
     .evolution .frames .frame { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; }
+  }
+  /* A phone, upright or on its side. */
+  @media (max-width: 39.99rem), (min-width: 40rem) and (max-height: 30rem) {
+    /* Both links share one row; the model is named right above them. */
+    .evolution .scene-links { flex-wrap: nowrap; gap: .85rem; }
+    .evolution .details { min-width: 0; }
+    .evolution .details:first-child { flex: none; }
+    .evolution .details:not(:first-child) { display: block; line-height: 2.75rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .subject { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    /* Long texts on low screens: evolution.ts sets data-fit step by step until everything is in view. */
+    .evolution [data-fit] .artwork { grid-template-rows: minmax(0, 1fr) 1.4rem; }
+    .evolution [data-fit] figcaption > :global(span:not(.credit):not(:only-child)) { display: none; }
+    .evolution [data-fit] .story { gap: .25rem; }
+    .evolution [data-fit] .story h3 { font-size: 1.25rem; }
+    .evolution [data-fit] :is(.facts, .milestone, .story .description, .year-innovation h4) { font-size: .8125rem; line-height: 1.3; }
+    .evolution [data-fit] .year-innovation div { font-size: .75rem; line-height: 1.35; }
+    .evolution [data-fit="2"] .story:has(.year-innovation) .description { display: none; }
+    /* fit() reads sizes right after changing them. The global reduced-motion rule gives everything a tiny transition,
+       and with it the old size would be read. */
+    .evolution .frame, .evolution .frame :is(.artwork, .story, .story :not(a)) { transition: none !important; }
   }
 </style>
