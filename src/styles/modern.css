@@ -157,8 +157,7 @@ html[data-design="modern"] .site-header :is(.language-dropdown summary, .design-
   html[data-design="modern"] .header-nav-link .account-indicator { position: absolute; top: .5rem; inset-inline: auto calc(50% + .875rem); margin: 0; }
   html[data-design="modern"] body { padding-bottom: calc(3.5rem + 3px + env(safe-area-inset-bottom)); }
   /* Кнопки стоять над нижньою панеллю, а не під нею. */
-  html[data-design="modern"] .feedback-launch { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
-  html[data-design="modern"] .site-float-actions { bottom: calc(8.1rem + env(safe-area-inset-bottom)); }
+  html[data-design="modern"] { --float-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
   /* Розділи вже внизу — у меню лишаються налаштування. */
   html[data-design="modern"] .mobile-menu-panel nav { display: none; }
 }

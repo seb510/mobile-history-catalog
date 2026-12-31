@@ -1,0 +1,20 @@
+---
+import BrandEvolution from '../../../components/BrandEvolution.astro';
+import { getAllBrandSlugs, getBrand } from '../../../lib/brands';
+import { getPhonesForLocale } from '../../../lib/phones';
+
+// Not a page of its own: the brand page fetches these frames when its Evolution window is opened.
+export const partial = true;
+
+export async function getStaticPaths() {
+  const locale = 'uk' as const;
+  const phones = await getPhonesForLocale(locale);
+  const brands = await Promise.all((await getAllBrandSlugs()).map(async (slug) => ({ slug, name: (await getBrand(locale, slug))?.data.name })));
+  // A brand with a single model keeps its only frame in the page.
+  return brands.flatMap(({ slug, name }) => name && phones.filter((phone) => phone.data.brand === name).length > 1
+    ? [{ params: { slug }, props: { name } }] : []);
+}
+
+const { name } = Astro.props;
+---
+<BrandEvolution brand={name} locale="uk" />

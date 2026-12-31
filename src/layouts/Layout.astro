@@ -1,6 +1,8 @@
 ---
 // Шрифти сучасної редакції: локальні файли; браузер завантажує їх лише коли modern їх використовує.
 import '@fontsource-variable/inter';
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import interCyrillic from '@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2?url';
 import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/500.css';
 import '../styles/global.css';
@@ -86,7 +88,7 @@ const schema = {
 
 <html lang={locale}>
   <head>
-    <script is:inline>
+    <script is:inline define:vars={{ modernFonts: [interLatin, interCyrillic] }}>
       // Apply a stored theme choice before first paint, so there's no flash of the wrong theme.
       // No stored choice = no attribute set = CSS falls through to the prefers-color-scheme rule.
       try {
@@ -94,9 +96,23 @@ const schema = {
         var valid = choice?.version === 1 && choice.theme === true && typeof choice.at === 'number' && choice.at <= Date.now() && Date.now() - choice.at < 15552000000;
         var stored = valid ? localStorage.getItem('theme') : null;
         if (stored === 'light' || stored === 'dark') document.documentElement.dataset.theme = stored;
-        if (valid && localStorage.getItem('mobile-history:design') === 'modern') document.documentElement.dataset.design = 'modern';
+        if (valid && localStorage.getItem('mobile-history:design') === 'modern') {
+          document.documentElement.dataset.design = 'modern';
+          // Ask for the edition's font at once, before the styles name it: the text then moves less when it arrives.
+          modernFonts.forEach(function (href) {
+            document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: 'anonymous', href: href }));
+          });
+        }
       } catch (e) {}
+      // Winter season: 1 December – 14 January, by the visitor's local date. Set before first paint,
+      // so the room for the garland is there from the start and the page does not jump.
+      var today = new Date();
+      if (today.getMonth() === 11 || (today.getMonth() === 0 && today.getDate() <= 14)) document.documentElement.dataset.season = 'winter';
     </script>
+    {/* The first paint waits for the whole header, so it never appears half-built. */}
+    <link rel="expect" href="#global-info-bar" blocking="render" />
+    {/* Controls that need JavaScript keep their place from the first paint. */}
+    <noscript><style is:inline>.evolution-trigger, .design-switch, [data-brand-sort] { display: none; }</style></noscript>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />

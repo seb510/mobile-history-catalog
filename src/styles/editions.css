@@ -7,7 +7,6 @@
 @media (hover: hover) and (pointer: fine) {
   .design-switch button:hover { color: var(--color-orange-500); }
 }
-.design-switch[hidden] { display: none; }
 /* Compact icon editions and desktop language disclosure. */
 .icon-edition-modern { display: none; }
 .design-switch button { display:flex; align-items:center; justify-content:center; }

@@ -5,8 +5,12 @@
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 /images/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
-# Frames for the catalog Evolution window, not a page for search.
+# Frames for the Evolution windows, not pages for search.
 /catalog/evolution/
   X-Robots-Tag: noindex
 /en/catalog/evolution/
+  X-Robots-Tag: noindex
+/brands/*/evolution/
+  X-Robots-Tag: noindex
+/en/brands/*/evolution/
   X-Robots-Tag: noindex

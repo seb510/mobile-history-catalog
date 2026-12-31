@@ -1,0 +1,20 @@
+---
+import EvolutionScene from './EvolutionScene.astro';
+import { evolutionStops, type EvolutionFrame } from '../lib/evolution';
+import { getPhonesForLocale, slugOf } from '../lib/phones';
+import type { Locale } from '../lib/locales';
+import { t } from '../lib/ui-strings';
+
+interface Props { brand: string; locale: Locale }
+const { brand, locale } = Astro.props;
+const strings = t(locale);
+const phones = (await getPhonesForLocale(locale)).filter((entry) => entry.data.brand === brand).sort((a, b) => a.data.year - b.data.year);
+const stops: EvolutionFrame[] = phones.map((entry) => {
+  const phone = entry.data;
+  const slug = slugOf(entry);
+  const curated = evolutionStops.find((stop) => stop.slug === slug)?.copy[locale];
+  return { slug, phone, label: curated?.[0], description: curated?.[1] ?? phone.milestone ?? phone.os ?? (phone.formFactor ? strings.formFactors[phone.formFactor] : undefined) };
+});
+---
+
+<EvolutionScene brand={brand} locale={locale} stops={stops} />

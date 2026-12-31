@@ -52,24 +52,24 @@ const stats = [
 <section class="home-cover border-b border-neutral-800 pb-6 pt-0 sm:pb-10 sm:pt-2">
   <div class="home-cover-grid grid items-center gap-8 sm:gap-10 lg:grid-cols-[1fr_0.82fr]">
     <div class="home-cover-intro">
-    <p class="editorial-kicker animate-fade-up mb-5 inline-flex items-center gap-2 text-orange-500">
+    <p class="editorial-kicker mb-5 inline-flex items-center gap-2 text-orange-500">
       <span class="h-2 w-2 bg-orange-500"></span>{strings.hero.eyebrow}
     </p>
-    <h1 class="animate-fade-up max-w-xl text-[2.5rem] font-extrabold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-7xl" style="animation-delay:0.05s">
+    <h1 class="max-w-xl text-[2.5rem] font-extrabold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
       {copy.title}
     </h1>
-    <p class="animate-fade-up mt-4 max-w-lg text-base leading-relaxed text-neutral-400 sm:mt-5 sm:text-lg" style="animation-delay:0.1s">
+    <p class="mt-4 max-w-lg text-base leading-relaxed text-neutral-400 sm:mt-5 sm:text-lg">
       {coverCopy.intro}
     </p>
 
-    <div class="home-cover-actions animate-fade-up mt-6 grid grid-cols-1 gap-2 sm:mt-7 sm:flex sm:flex-wrap sm:gap-3" style="animation-delay:0.15s">
+    <div class="home-cover-actions mt-6 grid grid-cols-1 gap-2 sm:mt-7 sm:flex sm:flex-wrap sm:gap-3">
       <a
         href={localePath(locale, '/catalog/')}
         class="primary-cta inline-flex min-h-11 items-center justify-center gap-2 rounded-sm bg-orange-500 px-3 py-3 text-center text-sm font-bold text-neutral-950 transition-colors motion-ui sm:px-5"
       >
         {strings.hero.cta}<Arrow direction="right" size={16} />
       </a>
-      <button id="evolution" type="button" hidden aria-haspopup="dialog" aria-controls="phone-evolution"
+      <button id="evolution" type="button" aria-haspopup="dialog" aria-controls="phone-evolution"
         class="evolution-trigger primary-cta motion-ui scroll-mt-24">
         {evolutionCopy[locale].title}<EvolutionIcon />
       </button>
@@ -80,7 +80,7 @@ const stats = [
     </div>
 
   <div class="home-cover-overview">
-  <div class="home-cover-stats animate-fade-up mt-6 grid max-w-lg divide-neutral-800 border-y border-neutral-800 max-sm:divide-y sm:grid-cols-3 sm:divide-x sm:py-3 lg:mt-7" style="animation-delay:0.2s">
+  <div class="home-cover-stats mt-6 grid max-w-lg divide-neutral-800 border-y border-neutral-800 max-sm:divide-y sm:grid-cols-3 sm:divide-x sm:py-3 lg:mt-7">
     {stats.map((stat, index) => {
       const Stat = stat.href ? 'a' : 'div';
       return (

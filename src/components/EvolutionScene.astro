@@ -296,7 +296,6 @@ const galleryShots: Record<string, string> = {
       dialog.querySelector<HTMLButtonElement>('[data-close-evolution]')?.focus();
       show();
     });
-    trigger.hidden = false;
     trigger.addEventListener('click', () => {
       if (dialog.open) return;
       pageScroll = window.scrollY;

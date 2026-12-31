@@ -6,8 +6,8 @@ export const UPDATES_COPY = {
 // Curated public changelog. Add completed changes only; no speculative release dates.
 export const UPDATES = [{
   date: "2026-12-31", phones: ["siemens-sl10", "nokia-3300", "nokia-e70", "samsung-serene", "motorola-rizr-z8"], changes: {
-    uk: ["П’ять телефонів незвичної форми: слайдер Siemens SL10 (1999) із чотириколірним екраном, музичний Nokia 3300 (2003), який тримають боком, Nokia E70 (2006), що розкривається у QWERTY обабіч екрана, Samsung Serene (2005) з круглою клавіатурою та Motorola RIZR Z8 (2007), що вигинається за формою обличчя. Усі мають фото, відео й джерела."],
-    en: ["Five phones with unusual shapes: the Siemens SL10 slider (1999) with its four-colour screen, the musical Nokia 3300 (2003) held sideways, the Nokia E70 (2006), which unfolds into QWERTY on both sides of the screen, the Samsung Serene (2005) with its round keypad, and the Motorola RIZR Z8 (2007), which bends to follow your face. All come with photos, video and sources."]
+    uk: ["П’ять телефонів незвичної форми: слайдер Siemens SL10 (1999) із чотириколірним екраном, музичний Nokia 3300 (2003), який тримають боком, Nokia E70 (2006), що розкривається у QWERTY обабіч екрана, Samsung Serene (2005) з круглою клавіатурою та Motorola RIZR Z8 (2007), що вигинається за формою обличчя. Усі мають фото, відео й джерела.", "Сторінки відкриваються спокійніше: вміст більше не стрибає під час завантаження. Каталог і сторінки брендів стали легшими, бо моделі для вікна «Еволюція» завантажуються лише тоді, коли воно потрібне."],
+    en: ["Five phones with unusual shapes: the Siemens SL10 slider (1999) with its four-colour screen, the musical Nokia 3300 (2003) held sideways, the Nokia E70 (2006), which unfolds into QWERTY on both sides of the screen, the Samsung Serene (2005) with its round keypad, and the Motorola RIZR Z8 (2007), which bends to follow your face. All come with photos, video and sources.", "Pages open more calmly: the content no longer jumps while loading. The catalog and brand pages are lighter, because the phones in the Evolution window load only when it is needed."]
   }
 }, {
   date: "2026-12-30", phones: [], changes: {

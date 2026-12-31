@@ -21,8 +21,8 @@ for (const file of walk(root).filter((file) => file.endsWith('.html'))) {
     }
     continue;
   }
-  if (pathname.endsWith('/catalog/evolution/')) {
-    // Frames for the catalog's Evolution window: a fragment kept out of search by _headers.
+  if (/\/(catalog|brands\/[^/]+)\/evolution\/$/.test(pathname)) {
+    // Frames for the Evolution window of the catalog or a brand: a fragment kept out of search by _headers.
     if (/<html/i.test(html) || !html.includes('data-evolution-frame')) issues.push(pathname + ': expected a fragment with Evolution frames');
     continue;
   }

@@ -59,7 +59,6 @@
   cursor: pointer;
   transition: background-color var(--motion-ui) var(--motion-easing);
 }
-.evolution-trigger[hidden] { display: none; }
 .evolution-trigger:focus-visible { outline: 2px solid var(--color-orange-500); outline-offset: 3px; }
 @media (min-width: 640px) { .evolution-trigger { padding-inline: 1.25rem; } }
 
@@ -82,7 +81,7 @@
 .clock-weather { gap: .375rem; border-left: 1px solid var(--color-neutral-800); padding-left: .625rem; }
 .weather-icon { width: 1rem; height: 1rem; flex: none; color: var(--color-orange-400); }
 .weather-icon .weather-symbol-hidden { display: none; }
-.weather-temp { color: var(--color-neutral-200); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.weather-temp { min-width: 3ch; color: var(--color-neutral-200); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .weather-city { overflow: hidden; max-width: 8rem; text-overflow: ellipsis; white-space: nowrap; }
 .weather-credit { color: var(--color-neutral-500); font-size: .75rem; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
 .weather-unavailable { overflow: hidden; min-width: 0; color: var(--color-neutral-500); text-overflow: ellipsis; white-space: nowrap; }
@@ -418,10 +417,6 @@ html[data-header-hidden="true"] .compare-table-head { top: 0; }
       opacity: 1;
       transform: translateY(0);
     }
-  }
-
-  .animate-fade-up {
-    animation: fade-up var(--motion-enter) var(--motion-easing) both;
   }
 }
 

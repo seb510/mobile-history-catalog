@@ -10,7 +10,7 @@ const unavailable = {
 }[locale];
 ---
 
-<div class="global-info-bar" data-clock-weather data-locale={locale}>
+<div id="global-info-bar" class="global-info-bar" data-clock-weather data-locale={locale}>
   <div class="mx-auto flex max-w-6xl items-center justify-end gap-2 px-4 sm:px-6">
     <div class="clock-main">
       <time class="clock-time" data-local-clock>--:--:--</time>
@@ -32,6 +32,14 @@ const unavailable = {
   </div>
 </div>
 
+<script is:inline>
+  // Fill the clock before first paint: the placeholder is narrower and would shift the row.
+  (function () {
+    var bar = document.currentScript.previousElementSibling, now = new Date(), zone = 'Europe/Kyiv', locale = bar.dataset.locale;
+    bar.querySelector('[data-local-clock]').textContent = new Intl.DateTimeFormat(locale, { timeZone: zone, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).format(now);
+    bar.querySelector('[data-local-date]').textContent = new Intl.DateTimeFormat(locale, { timeZone: zone, weekday: 'short', day: 'numeric', month: 'short' }).format(now);
+  })();
+</script>
 <script>
   const widget = document.querySelector<HTMLElement>('[data-clock-weather]');
 

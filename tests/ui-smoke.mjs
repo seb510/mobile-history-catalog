@@ -150,8 +150,10 @@ try {
       for (const brand of ['nokia', 'siemens']) {
         await page.goto('/brands/' + brand + '/');
         const open = page.locator('button[aria-controls="brand-evolution"]');
+        assert.equal(await page.locator('#brand-evolution [data-evolution-frame]').count(), 0);
         await open.click();
         const scene = page.locator('#brand-evolution');
+        await scene.locator('[data-evolution-frame][data-active]').waitFor();
         const frames = await scene.locator('[data-evolution-frame]').evaluateAll(items => items.map(el => ({
           year: el.dataset.evolutionYear,
           model: el.querySelector('h3').textContent,

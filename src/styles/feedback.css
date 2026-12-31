@@ -1,4 +1,5 @@
-.feedback-launch { position:fixed; right:max(1rem,env(safe-area-inset-right)); bottom:max(1rem,env(safe-area-inset-bottom)); z-index:35; display:grid; place-items:center; width:3rem; height:3rem; border:1px solid var(--color-neutral-600); border-radius:50%; background:var(--color-neutral-950); color:var(--color-orange-500); box-shadow:0 2px 8px #0002; }
+:root { --float-bottom:max(1rem,env(safe-area-inset-bottom)); }
+.feedback-launch { position:fixed; right:max(1rem,env(safe-area-inset-right)); bottom:var(--float-bottom); z-index:35; display:grid; place-items:center; width:2.75rem; height:2.75rem; border:1px solid var(--color-neutral-600); border-radius:50%; background:var(--color-neutral-950); color:var(--color-orange-500); box-shadow:0 2px 8px #0002; }
 .feedback-launch[hidden],.feedback-dialog [hidden] { display:none; }
 body:has(.privacy-notice:not([hidden])) .feedback-launch,body:has(#mobile-menu:not([hidden])) .feedback-launch,body:has(dialog[open]) .feedback-launch { visibility:hidden; }
 .feedback-dialog { width:min(36rem,calc(100% - 2rem)); max-width:none; max-height:calc(100dvh - 2rem); margin:auto; padding:1.5rem; overflow-y:auto; overscroll-behavior:contain; border:1px solid var(--color-neutral-700); border-radius:.75rem; background:var(--color-neutral-950); color:var(--color-neutral-100); }

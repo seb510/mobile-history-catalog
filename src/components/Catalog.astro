@@ -37,7 +37,7 @@ const eraForYear = (year: number) => eraStarts.findIndex((start, index) =>
   year === years.find((candidate) => candidate >= start && candidate < (eraStarts[index + 1] ?? Infinity)));
 ---
 
-<button type="button" hidden aria-haspopup="dialog" aria-controls="phone-evolution"
+<button type="button" aria-haspopup="dialog" aria-controls="phone-evolution"
   class="evolution-trigger primary-cta motion-ui mb-5">
   {evolutionCopy[locale].title}<EvolutionIcon />
 </button>

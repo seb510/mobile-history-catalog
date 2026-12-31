@@ -39,7 +39,7 @@ const sorted = brands.slice().sort((a, b) => a.data.name.localeCompare(b.data.na
   href: localePath(locale, `/brands/${slugOfBrand(brand)}/`),
   years: phones.filter(phone => phone.data.brand === brand.data.name).map(phone => phone.data.year),
 }))} />
-<div class="mb-4 w-full sm:w-64" data-brand-sort hidden>
+<div class="mb-4 w-full sm:w-64" data-brand-sort>
   <FilterSelect name="brand-order" label={copy.sort.label} options={[
     { value: 'name', label: copy.sort.name },
     { value: 'count', label: copy.sort.count },
@@ -94,7 +94,6 @@ const sorted = brands.slice().sort((a, b) => a.data.name.localeCompare(b.data.na
       const cards = order.value === 'count' ? byCount : order.value === 'year' ? byYear : alphabetical;
       grid.append(...cards);
     };
-    sort.hidden = false;
     order.addEventListener('change', sortCards);
     window.addEventListener('pageshow', sortCards);
     sortCards();

@@ -13,18 +13,19 @@ const copy = locale === 'en'
 <svg class="site-garland" data-garland aria-hidden="true" focusable="false"></svg>
 <canvas class="site-snow" data-snow aria-hidden="true"></canvas>
 
+{/* Stacked on the feedback button as one panel; "back to top" comes and goes, so it sits on top and moves nothing. */}
 <div class="site-float-actions">
+  <button type="button" class="site-float-button site-scroll-top" data-scroll-top hidden aria-label={copy.top} title={copy.top}>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path class="icon-edition-magazine" d="M12 19V5M5.5 11.5 12 5l6.5 6.5" />
+      <path class="icon-edition-modern" d="M12 21V9M8.5 9 12 3.5 15.5 9z" />
+    </svg>
+  </button>
   <button type="button" class="site-float-button site-snow-toggle" data-snow-toggle hidden aria-pressed="true"
     data-label-on={copy.snowOff} data-label-off={copy.snowOn} aria-label={copy.snowOff} title={copy.snowOff}>
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <g class="icon-edition-magazine"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9" />
       <path d="m9.5 4.5 2.5 2 2.5-2M9.5 19.5l2.5-2 2.5 2M4.5 10.3l3-.8-.8-3M19.5 13.7l-3 .8.8 3M4.5 13.7l3 .8-.8 3M19.5 10.3l-3-.8.8-3" /></g><g class="icon-edition-modern"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6M12 8.5l3 1.75v3.5l-3 1.75-3-1.75v-3.5z"/></g>
-    </svg>
-  </button>
-  <button type="button" class="site-float-button site-scroll-top" data-scroll-top hidden aria-label={copy.top} title={copy.top}>
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path class="icon-edition-magazine" d="M12 19V5M5.5 11.5 12 5l6.5 6.5" />
-      <path class="icon-edition-modern" d="M12 21V9M8.5 9 12 3.5 15.5 9z" />
     </svg>
   </button>
 </div>
@@ -121,15 +122,13 @@ const copy = locale === 'en'
       : `${line}<path class="garland-needles" d="${needles[0].join('')}"/><path class="garland-needles garland-needles-light" d="${needles[1].join('')}"/>${lights.join('')}<g class="garland-berries">${hooks.join('')}</g>`);
   }
 
-  // Winter season: 1 December – 14 January, by the visitor's local date.
-  const now = new Date();
-  const winter = (now.getMonth() === 11) || (now.getMonth() === 0 && now.getDate() <= 14);
+  // Layout.astro sets the season before first paint.
+  const winter = root.dataset.season === 'winter';
   const canvas = document.querySelector<HTMLCanvasElement>('[data-snow]');
   const toggle = document.querySelector<HTMLButtonElement>('[data-snow-toggle]');
   const SNOW_KEY = 'mobile-history:snow';
 
   if (winter && canvas && toggle) {
-    root.dataset.season = 'winter';
     const header = document.getElementById('site-header');
     if (header) {
       // While reading, the garland is put away: it must not cover the section menu.
@@ -283,8 +282,8 @@ const copy = locale === 'en'
   .site-float-actions {
     position: fixed; z-index: 34;
     right: max(1rem, env(safe-area-inset-right));
-    bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 3.6rem);
-    display: grid; gap: .6rem; justify-items: center;
+    bottom: calc(var(--float-bottom) + 2.75rem - 1px);
+    display: grid;
   }
   .site-float-button {
     display: grid; place-items: center; width: 2.75rem; height: 2.75rem;
@@ -292,6 +291,8 @@ const copy = locale === 'en'
     background: var(--color-neutral-950); color: var(--color-orange-500);
     box-shadow: 0 2px 8px #0002; cursor: pointer;
   }
+  .site-float-button + .site-float-button { margin-top: -1px; }
+  .site-float-button:is(:hover, :focus-visible) { position: relative; z-index: 1; }
   .site-float-button[hidden] { display: none; }
   .site-snow-toggle[aria-pressed="false"] { color: var(--color-neutral-500); }
   .site-float-button:focus-visible { outline: 2px solid var(--color-orange-500); outline-offset: 3px; }

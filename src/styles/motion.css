@@ -3,11 +3,12 @@
    без підтримки окремих можливостей браузер просто показує зміни миттєво. */
 
 @media (prefers-reduced-motion: no-preference) {
-  /* Плавний перехід між сторінками (cross-document View Transitions). */
+  /* Плавний перехід між сторінками (cross-document View Transitions): нова сторінка проявляється
+     поверх старої. Без зсуву й без згасання старої, інакше перехід блимає, як перезавантаження. */
   @view-transition { navigation: auto; }
 
-  ::view-transition-old(root) { animation: motion-page-out 180ms var(--motion-easing) both; }
-  ::view-transition-new(root) { animation: motion-page-in 320ms var(--motion-easing) both; }
+  ::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
+  ::view-transition-new(root) { animation: motion-fade-in 200ms var(--motion-easing) both; mix-blend-mode: normal; }
 
   /* Шапка лишається на місці, поки змінюється сторінка. */
   #site-header { view-transition-name: site-header; }
@@ -99,6 +100,4 @@
   img.motion-img-loaded { animation: motion-fade-in var(--motion-image) var(--motion-easing); }
 }
 
-@keyframes motion-page-out { to { opacity: 0; } }
-@keyframes motion-page-in { from { opacity: 0; translate: 0 10px; } }
 @keyframes motion-fade-in { from { opacity: 0; } }
