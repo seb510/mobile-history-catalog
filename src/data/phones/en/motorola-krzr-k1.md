@@ -25,7 +25,7 @@ os: Proprietary Motorola platform
 dimensionsMm: 103 × 42 × 16
 weightGrams: 102
 colors: ["Black", "Silver", "Pink"]
-image: https://upload.wikimedia.org/wikipedia/commons/a/a8/Motorola_KRZR_K1_%28Black%29_-_Back_%28Closed%29.jpg
+image: /images/phones/motorola-krzr-k1/commons-main.webp
 imageCredit: "Photo: Beamish4 · CC BY-SA 4.0 · Wikimedia Commons"
 imageSourceUrl: https://commons.wikimedia.org/wiki/File:Motorola_KRZR_K1_(Black)_-_Back_(Closed).jpg
 imageCaption: The KRZR K1 closed, in black.

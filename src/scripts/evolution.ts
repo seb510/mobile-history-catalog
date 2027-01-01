@@ -13,6 +13,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const touch = window.matchMedia('(pointer: coarse)');
   const shortViewport = window.matchMedia('(max-height: 22rem), (max-width: 39.99rem) and (max-height: 28rem)');
+  const upright = window.matchMedia('(max-width: 39.99rem)');
   const last = frames.length - 1;
   let active = -1;
   let stepDistance = 1;
@@ -136,6 +137,28 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     markOverflow(story);
   }
 
+  /** On an upright phone all frames share one text height, so the photo never changes its size. */
+  function shareStoryRow() {
+    timeline.style.removeProperty('--story-row');
+    if (!upright.matches) return;
+    const room = frames[0].clientHeight;
+    const needed = (story: HTMLElement) => story.scrollHeight;
+    const set = (height: number) => timeline.style.setProperty('--story-row', `${Math.ceil(height)}px`);
+    for (const frame of frames) delete frame.dataset.fit;
+    // Longer texts are tightened first; the photo gives way only to what is still left.
+    set(0);
+    const heights = stories.map(needed);
+    let row = Math.min(Math.max(...heights), room * .58);
+    const long = frames.filter((_, index) => heights[index] > row);
+    for (const level of ['1', '2']) {
+      for (const frame of long) frame.dataset.fit = level;
+      const tallest = Math.max(0, ...long.map(frame => needed(frame.querySelector<HTMLElement>('.story')!)));
+      if (tallest <= row || level === '2') { row = Math.max(row, Math.min(tallest, room * .7)); break; }
+    }
+    for (const frame of long) delete frame.dataset.fit;
+    set(row);
+  }
+
   function markOverflow(story?: HTMLElement | null) {
     story?.toggleAttribute('data-overflow', story.scrollHeight > story.clientHeight + 1);
   }
@@ -160,6 +183,7 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     } else {
       const storyHeight = Math.ceil(Math.max(...stories.map((story) => story.getBoundingClientRect().height)));
       timeline.style.setProperty('--story-height', `${storyHeight}px`);
+      shareStoryRow();
       fit(frames[active]);
     }
     schedule();
@@ -253,6 +277,13 @@ export function initEvolution(timeline: HTMLElement, dialog: HTMLDialogElement) 
     touchStart = undefined;
   });
   window.addEventListener('resize', measure);
+  // The window height in CSS can settle after the resize event, so the rows follow the frames themselves.
+  const list = frames[0].parentElement;
+  if (list) new ResizeObserver(() => {
+    if (!dialog.open || shortViewport.matches) return;
+    shareStoryRow();
+    fit(frames[active]);
+  }).observe(list);
   document.fonts?.ready.then(measure);
   reduced.addEventListener('change', schedule);
   measure();

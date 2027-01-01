@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "method": "Offline Ukrainian canonical inventory; attribution presence and local-file decoding, not remote availability or license verification",
   "summary": {
     "models": 218,
-    "localPrimary": 164,
-    "remotePrimary": 54,
+    "localPrimary": 166,
+    "remotePrimary": 52,
     "missingPrimary": [],
     "issues": []
   },
@@ -235,9 +235,9 @@
     },
     {
       "slug": "motorola-krzr-k1",
-      "primary": "remote",
+      "primary": "local",
       "frames": 2,
-      "remoteFrames": 2,
+      "remoteFrames": 1,
       "issues": []
     },
     {
@@ -249,9 +249,9 @@
     },
     {
       "slug": "motorola-moto-g",
-      "primary": "remote",
+      "primary": "local",
       "frames": 1,
-      "remoteFrames": 1,
+      "remoteFrames": 0,
       "issues": []
     },
     {

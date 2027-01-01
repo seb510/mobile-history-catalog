@@ -598,8 +598,9 @@ const galleryShots: Record<string, string> = {
     .evolution[data-scroll] .frames { touch-action: auto; }
     .evolution[data-scroll] .photo-surface,
     .evolution[data-scroll] .frame .story:not([data-overflow]) { touch-action: pinch-zoom; }
-    /* The story gets the height it needs, the photo the rest: nothing to scroll inside a frame. */
-    .evolution[data-scroll] .frame { grid-template-rows: minmax(8rem, 1fr) minmax(52%, auto); }
+    /* Every frame has the same rows, so the photo keeps its height from phone to phone.
+       evolution.ts sets --story-row to the room the longest text needs. */
+    .evolution[data-scroll] .frame { grid-template-rows: minmax(0, 1fr) var(--story-row, 54%); }
     .evolution[data-scroll] .frame .story { min-block-size: 0; align-self: stretch; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
   }
   @media (min-width: 40rem) and (max-height: 43rem) {
@@ -686,7 +687,6 @@ const galleryShots: Record<string, string> = {
     .year-innovation { padding: .15rem 0 .15rem .75rem; }
     .year-innovation h4 { margin-block: .1rem; font-size: .9375rem; line-height: 1.3; }
     .year-innovation div { font-size: .8125rem; line-height: 1.4; }
-    .evolution[data-scroll] .frame[data-fit="3"] { grid-template-rows: minmax(5.5rem, 1fr) minmax(52%, auto); }
   }
   /* A phone on its side: height is scarce, so the heading, photo caption and gaps give way to the story. */
   @media (min-width: 40rem) and (max-height: 30rem) {
@@ -706,6 +706,15 @@ const galleryShots: Record<string, string> = {
     .evolution .frame[data-fit="3"] .story:has(.year-innovation) .facts { display: none; }
     .evolution .frames .frame { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; }
   }
+  /* A low phone screen: one caption line, the author; the photo needs the room more. */
+  @media (max-width: 39.99rem) and (max-height: 37rem) {
+    .evolution .scene { gap: .35rem; padding: .5rem .8rem; }
+    .evolution .scene-heading { padding-block-end: .3rem; }
+    .evolution[data-scroll] .frame { gap: .35rem; }
+    .evolution .controls:not([hidden]) { padding-block-start: .25rem; }
+    .evolution .artwork { grid-template-rows: minmax(0, 1fr) 1.4rem; }
+    .evolution figcaption > :global(span:not(.credit):not(:only-child)) { display: none; }
+  }
   /* A phone, upright or on its side. */
   @media (max-width: 39.99rem), (min-width: 40rem) and (max-height: 30rem) {
     /* Both links share one row; the model is named right above them. */
@@ -715,8 +724,6 @@ const galleryShots: Record<string, string> = {
     .evolution .details:not(:first-child) { display: block; line-height: 2.75rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .subject { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     /* Long texts on low screens: evolution.ts sets data-fit step by step until everything is in view. */
-    .evolution [data-fit] .artwork { grid-template-rows: minmax(0, 1fr) 1.4rem; }
-    .evolution [data-fit] figcaption > :global(span:not(.credit):not(:only-child)) { display: none; }
     .evolution [data-fit] .story { gap: .25rem; }
     .evolution [data-fit] .story h3 { font-size: 1.25rem; }
     .evolution [data-fit] :is(.facts, .milestone, .story .description, .year-innovation h4) { font-size: .8125rem; line-height: 1.3; }

@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-01",
+  "note": "Two remote primary photos saved locally as WebP quality 90, fitted within 1440 px without upscaling, cropping, retouching or AI. Same Commons files as before (1280 px rendition, or the original when it is smaller); credits and imageSourceUrl unchanged. Commons answered 429 after the second file, so the other 52 stay remote.",
+  "files": [
+    {
+      "slug": "motorola-krzr-k1",
+      "file": "public/images/phones/motorola-krzr-k1/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Motorola_KRZR_K1_%28Black%29_-_Back_%28Closed%29.jpg/1280px-Motorola_KRZR_K1_%28Black%29_-_Back_%28Closed%29.jpg",
+      "originalSha1": "a353133a84fe66849e4090f1cd50355d4f4eb551",
+      "size": "1079x1440",
+      "replacedRefs": 2
+    },
+    {
+      "slug": "motorola-moto-g",
+      "file": "public/images/phones/motorola-moto-g/commons-main.webp",
+      "from": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Motorola_MotoG_front.jpg/1280px-Motorola_MotoG_front.jpg",
+      "originalSha1": "9c47aa4609870c46ba924c5bfdc69cb0cacb702d",
+      "size": "1280x1280",
+      "replacedRefs": 2
+    }
+  ]
+}

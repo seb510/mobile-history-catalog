@@ -25,7 +25,7 @@ os: "Android 4.3 (Jelly Bean), updated to 4.4 and later 5.0.2"
 dimensionsMm: "129.9 × 65.9 × 11.6 mm"
 weightGrams: 143
 simType: Micro-SIM
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Motorola_MotoG_front.jpg/960px-Motorola_MotoG_front.jpg"
+image: "/images/phones/motorola-moto-g/commons-main.webp"
 imageCredit: "Photo: Rüdiger müller, CC BY-SA 4.0, via Wikimedia Commons"
 imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Motorola_MotoG_front.jpg"
 ---

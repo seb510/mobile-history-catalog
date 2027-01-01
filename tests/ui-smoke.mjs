@@ -136,6 +136,7 @@ try {
       assert.equal(params.get('b'), (await frame.locator('.scene-links a[href*="/phones/"]').getAttribute('href')).split('/').at(-2));
       if (width === 320) {
         await page.setViewportSize({ width, height: 568 });
+        const photoHeights = new Set();
         for (let year = 1997; year <= 2026; year++) {
           await page.locator('[data-evolution-years]').getByRole('button', { name: String(year), exact: true }).click();
           const active = page.locator(`[data-evolution-frame][data-active][data-announcement^="${year}"]`);
@@ -148,12 +149,14 @@ try {
           const story = active.locator('.story');
           const panel = await story.boundingBox();
           assert.ok(panel.y + panel.height <= controls.y + 1 && controls.y + controls.height <= 569, String(year));
+          photoHeights.add(Math.round((await active.locator('.photo-surface').boundingBox()).height));
           const hidden = await story.evaluate(el => [el.scrollHeight - el.clientHeight, el.scrollWidth - el.clientWidth]);
           assert.ok(hidden.every(size => size <= 1), `${year}: ${hidden} px out of view`);
           const links = await active.locator('.scene-links').boundingBox();
           assert.ok(links.y >= panel.y - 1 && links.y + links.height <= controls.y + 1, String(year));
           assert.ok(links.x >= 0 && links.x + links.width <= 321, String(year));
         }
+        assert.equal(photoHeights.size, 1, `photo height changes between phones: ${[...photoHeights]}`);
       }
       await page.keyboard.press('Escape');
       await page.locator('#phone-evolution').waitFor({ state: 'hidden' });

@@ -247,7 +247,7 @@ html[data-design="modern"] .home-feature-meta { border-color: var(--line); }
 html[data-design="modern"] .home-cover .secondary-cta { border-color: var(--frame); color: #fff; }
 /* Одна головна дія на обкладинці; решта — контурні, однаковий кегль у всіх трьох. */
 html[data-design="modern"] .home-cover-actions > * { padding-inline: .75rem !important; font-size: .8125rem !important; font-weight: 600 !important; letter-spacing: 0; text-transform: uppercase; }
-html[data-design="modern"] .home-cover-actions > .evolution-trigger { border-color: var(--frame); background: var(--bp-950); box-shadow: none; }
+html[data-design="modern"] .home-cover-actions > .evolution-trigger { border-color: var(--frame); background: var(--bp-950); color: #fff; box-shadow: none; }
 @media (hover: hover) and (pointer: fine) { html[data-design="modern"] .home-cover-actions > .evolution-trigger:hover { border-color: var(--color-orange-500); background: var(--bp-900); } }
 
 /* ═══ Картки моделей: паспорт у креслярській рамці ═══ */
